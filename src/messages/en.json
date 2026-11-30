@@ -1,0 +1,679 @@
+{
+  "Metadata": {
+    "title": "BotX Robotics | Commercial Service Robots",
+    "description": "Commercial service robots for cleaning, delivery, industrial, and groundskeeping applications.",
+    "et1Title": "PUDU ET1",
+    "et1Description": "Explore the PUDU ET1 AI-native compact scrubber-dryer robot, available with deployment and support from BotX Robotics."
+  },
+  "Common": {
+    "skipToContent": "Skip to content",
+    "language": "Language",
+    "toggleTheme": "Toggle theme",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "bookDemo": "Book a Demo",
+    "close": "Close",
+    "loading": "Loading…",
+    "primaryNavigation": "Primary navigation",
+    "mobileNavigation": "Mobile navigation",
+    "footerNavigation": "Footer navigation"
+  },
+  "Nav": {
+    "products": "Products",
+    "industries": "Industries",
+    "about": "About Us"
+  },
+  "HomeHero": {
+    "ariaLabel": "Featured BotX robots",
+    "chooseSlide": "Choose a slide",
+    "previousSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "playCarousel": "Play carousel",
+    "pauseCarousel": "Pause carousel",
+    "slidePosition": "{current} of {total}",
+    "showSlide": "Show {title}",
+    "slides": {
+      "et1": {
+        "title": "ET1-Series",
+        "description": "AI-Native Compact Scrubber-Dryer Robot",
+        "primaryLabel": "Explore ET1 Robot",
+        "secondaryLabel": "Request a Quote",
+        "imageAlt": "ET1-Series commercial cleaning robots"
+      },
+      "mp2000": {
+        "title": "PUDU MP 2000",
+        "description": "Autonomous Mobile Robot",
+        "primaryLabel": "Explore MP 2000",
+        "secondaryLabel": "Request a Quote",
+        "imageAlt": "PUDU MP 2000 autonomous mobile robots"
+      },
+      "gt": {
+        "title": "PUDU GT SERIES",
+        "description": "Commercial Robotic Mowers",
+        "primaryLabel": "Explore GT Series",
+        "secondaryLabel": "Request a Quote",
+        "imageAlt": "PUDU GT Series commercial robotic mowers"
+      }
+    }
+  },
+  "Categories": {
+    "label": "Robot Categories",
+    "title": "Find the right robot for the work.",
+    "items": {
+      "delivery": {
+        "name": "Delivery Robots",
+        "description": "Reliable service for restaurants, hotels, and shared spaces."
+      },
+      "cleaning": {
+        "name": "Cleaning Robots",
+        "description": "Autonomous floor care for demanding commercial environments."
+      },
+      "industrial": {
+        "name": "Industrial Robots",
+        "description": "Flexible transport and material handling for modern facilities."
+      },
+      "groundskeeping": {
+        "name": "Groundskeeping Robots",
+        "description": "Consistent outdoor maintenance across large properties."
+      }
+    }
+  },
+  "Brands": {
+    "title": "Businesses Grow with PUDU Robotics",
+    "ariaLabel": "Brands using PUDU Robotics products",
+    "previousSlide": "Previous client logos",
+    "nextSlide": "Next client logos",
+    "playSlider": "Play client logo slider",
+    "pauseSlider": "Pause client logo slider",
+    "slidePosition": "Slide {current} of {total}",
+    "showSlide": "Show slide {current} of {total}",
+    "names": [
+      "Walmart",
+      "Dunkin'",
+      "M&M's",
+      "Panasonic",
+      "Sheraton",
+      "Pizza Hut",
+      "Carrefour",
+      "MediaMarkt",
+      "Haidilao",
+      "Tim Ho Wan",
+      "Bar-B-Q Plaza",
+      "Black Canyon",
+      "Saizeriya",
+      "Jollibee",
+      "MK Restaurants",
+      "Gami Chicken & Beer",
+      "Shell",
+      "Maxim's",
+      "Marriott",
+      "China Southern Airlines",
+      "Coca-Cola",
+      "Johnny's Restaurants",
+      "PappaRich",
+      "Din Tai Fung",
+      "Joyfull",
+      "Syabu-Yo",
+      "Pepsi",
+      "KFC",
+      "Giovanni L.",
+      "Café de Coral"
+    ]
+  },
+  "WhyBotx": {
+    "label": "Why BotX",
+    "title": "Robotics, delivered as a complete service.",
+    "description": "From choosing the right platform to deployment and ongoing support, BotX helps teams put automation to work with confidence.",
+    "cta": "Talk to our robotics team",
+    "services": {
+      "selection": {
+        "title": "Product Selection",
+        "description": "Match the robot, workflow, and environment before you invest."
+      },
+      "deployment": {
+        "title": "Deployment",
+        "description": "Site planning, setup, mapping, testing, and team training."
+      },
+      "support": {
+        "title": "After-Sales Support",
+        "description": "Responsive service that keeps your operation moving."
+      }
+    }
+  },
+  "Featured": {
+    "label": "Featured Robots",
+    "title": "Proven platforms for everyday operations.",
+    "description": "Explore a focused selection of commercial robots from PUDU Robotics.",
+    "viewRobot": "View Robot",
+    "viewAll": "View All Products",
+    "products": {
+      "mt1": {
+        "name": "PUDU MT1 MAX",
+        "category": "Cleaning Robots",
+        "description": "A high-capacity sweeper designed for complex, large-scale commercial environments."
+      },
+      "cc1": {
+        "name": "PUDU CC1",
+        "category": "Cleaning Robots",
+        "description": "Scrubbing, sweeping, vacuuming, and mopping in one compact platform."
+      },
+      "t300": {
+        "name": "PUDU T300",
+        "category": "Industrial Robots",
+        "description": "An agile industrial delivery robot built for flexible material movement."
+      },
+      "bellabot": {
+        "name": "BellaBot Pro",
+        "category": "Delivery Robots",
+        "description": "A refined delivery experience for hospitality and food service operations."
+      }
+    }
+  },
+  "Industries": {
+    "label": "Industries",
+    "title": "Robotics for the way your industry works.",
+    "description": "Explore practical applications across ten operating environments, from service and delivery to cleaning and material movement.",
+    "carouselLabel": "Industry applications",
+    "pauseCarousel": "Pause industry carousel",
+    "playCarousel": "Play industry carousel",
+    "position": "{current} of {total}",
+    "showIndustry": "Show {industry}",
+    "items": {
+      "foodAndBeverage": {
+        "name": "Food & Beverage",
+        "description": "Support food delivery, dish return, guest reception, and routine floor cleaning so teams can focus on service.",
+        "imageAlt": "Service robot operating in a food and beverage environment"
+      },
+      "retail": {
+        "name": "Retail",
+        "description": "Improve customer-facing service and back-of-house flow with greeting, promotion, delivery, and consistent floor cleaning.",
+        "imageAlt": "Service robot operating in a retail environment"
+      },
+      "hospitality": {
+        "name": "Hospitality",
+        "description": "Coordinate greeting, room delivery, restaurant service, and floor care across busy guest environments.",
+        "imageAlt": "Service robot operating in a hospitality environment"
+      },
+      "industrialLogistics": {
+        "name": "Industrial & Logistics",
+        "description": "Automate material feeding, internal transport, distribution, and cleaning across factories, warehouses, and logistics sites.",
+        "imageAlt": "Industrial robot operating in a warehouse or logistics facility"
+      },
+      "healthcare": {
+        "name": "Healthcare",
+        "description": "Reduce repetitive work with delivery, heavy-load transport, reception support, and consistent floor cleaning in care environments.",
+        "imageAlt": "Service robot operating in a healthcare facility"
+      },
+      "transportation": {
+        "name": "Transportation",
+        "description": "Support airports, stations, terminals, and service areas with cleaning, delivery, and information assistance.",
+        "imageAlt": "Service robot operating in a transportation hub"
+      },
+      "entertainmentSports": {
+        "name": "Entertainment & Sports",
+        "description": "Help venues manage food delivery, cleaning, and mobile promotion while staff stay focused on the guest experience.",
+        "imageAlt": "Service robot operating in an entertainment or sports venue"
+      },
+      "propertyServices": {
+        "name": "Property Services",
+        "description": "Connect floors and teams through automated delivery, routine cleaning, and heavy-load movement in offices and managed properties.",
+        "imageAlt": "Service robot operating in an office or managed property"
+      },
+      "education": {
+        "name": "Education",
+        "description": "Support campuses with floor cleaning, building delivery, and guided reception while meeting demanding hygiene standards.",
+        "imageAlt": "Service robot operating in an education facility"
+      },
+      "publicService": {
+        "name": "Public Service",
+        "description": "Bring automated cleaning, guided tours, and mobile information services to museums, galleries, stadiums, and civic venues.",
+        "imageAlt": "Service robot operating in a public venue"
+      }
+    }
+  },
+  "Process": {
+    "label": "How We Work",
+    "title": "A practical path from evaluation to operation.",
+    "steps": {
+      "assess": {
+        "title": "Assess",
+        "description": "We review the site, goals, traffic patterns, and daily workflow."
+      },
+      "deploy": {
+        "title": "Deploy",
+        "description": "We configure the robot, map the environment, and train the team."
+      },
+      "support": {
+        "title": "Support",
+        "description": "We provide service and guidance after the robot goes to work."
+      }
+    }
+  },
+  "HomeCta": {
+    "title": "Ready to put robots to work?",
+    "description": "Tell us about your operation. We will help you identify the right solution."
+  },
+  "Products": {
+    "metadata": {
+      "title": "Products",
+      "description": "Explore commercial cleaning, industrial delivery, and groundskeeping robots available from BotX Robotics."
+    },
+    "hero": {
+      "label": "Products",
+      "title": "Robots built for real work.",
+      "description": "Explore proven robotic platforms for commercial cleaning, industrial delivery, and groundskeeping."
+    },
+    "viewProduct": "View Product",
+    "products": {
+      "gt7": {
+        "name": "PUDU GT7",
+        "category": "Commercial Robotic Mower",
+        "description": "Precision-cut robotic reel mower for professional groundskeeping.",
+        "imageAlt": "PUDU GT7 commercial robotic reel mower"
+      },
+      "gt5": {
+        "name": "PUDU GT5",
+        "category": "Commercial Robotic Mower",
+        "description": "Commercial robotic mower built for efficient large-area maintenance.",
+        "imageAlt": "PUDU GT5 commercial robotic mower"
+      },
+      "gt3": {
+        "name": "PUDU GT3",
+        "category": "Commercial Robotic Mower",
+        "description": "Compact commercial robotic mower for precise, autonomous lawn care.",
+        "imageAlt": "PUDU GT3 compact commercial robotic mower"
+      },
+      "mp2000": {
+        "name": "PUDU MP2000",
+        "category": "Industrial Delivery Robot",
+        "description": "AI-native pallet handling robot for flexible material movement.",
+        "imageAlt": "PUDU MP2000 pallet handling robot"
+      },
+      "mt1": {
+        "name": "PUDU MT1",
+        "category": "Commercial Cleaning Robot",
+        "description": "AI-powered robotic sweeper for autonomous commercial floor care.",
+        "imageAlt": "PUDU MT1 commercial robotic sweeper"
+      },
+      "mt1Max": {
+        "name": "PUDU MT1 Max",
+        "category": "Commercial Cleaning Robot",
+        "description": "AI-powered 3D perception robotic sweeper for demanding spaces.",
+        "imageAlt": "PUDU MT1 Max commercial robotic sweeper"
+      },
+      "mt1Vac": {
+        "name": "PUDU MT1 Vac",
+        "category": "Commercial Cleaning Robot",
+        "description": "AI-powered robotic sweeper and vacuum for versatile floor care.",
+        "imageAlt": "PUDU MT1 Vac commercial cleaning robot"
+      },
+      "d5": {
+        "name": "PUDU D5",
+        "category": "Embodied AI Robot",
+        "description": "Industry-grade autonomous quadruped robot for complex environments.",
+        "imageAlt": "PUDU D5 autonomous quadruped robot"
+      },
+      "sh1": {
+        "name": "PUDU SH1",
+        "category": "Commercial Cleaning Robot",
+        "description": "Smart upright scrubber dryer for efficient manual cleaning.",
+        "imageAlt": "PUDU SH1 smart upright scrubber dryer"
+      },
+      "et1": {
+        "name": "PUDU ET1",
+        "category": "Commercial Cleaning Robot",
+        "description": "AI-native compact scrubber-dryer robot for flexible, automated floor care.",
+        "imageAlt": "PUDU ET1 compact commercial cleaning robot"
+      },
+      "t150": {
+        "name": "PUDU T150",
+        "category": "Industrial Delivery Robot",
+        "description": "Light-payload industrial delivery robot for agile material transport.",
+        "imageAlt": "PUDU T150 industrial delivery robot"
+      },
+      "t300": {
+        "name": "PUDU T300",
+        "category": "Industrial Delivery Robot",
+        "description": "Agile industrial delivery robot for flexible material movement.",
+        "imageAlt": "PUDU T300 industrial delivery robot"
+      },
+      "t600": {
+        "name": "PUDU T600",
+        "category": "Industrial Delivery Robot",
+        "description": "Heavy-payload industrial delivery robot for demanding operations.",
+        "imageAlt": "PUDU T600 heavy-payload industrial delivery robot"
+      },
+      "t600Underride": {
+        "name": "PUDU T600 Underride",
+        "category": "Industrial Delivery Robot",
+        "description": "Flexible and efficient industrial delivery platform for load handling.",
+        "imageAlt": "PUDU T600 Underride industrial delivery platform"
+      },
+      "bg1": {
+        "name": "PUDU BG1",
+        "category": "Commercial Cleaning Robot",
+        "description": "AI-native large scrubber-dryer robot for expansive floor areas.",
+        "imageAlt": "PUDU BG1 large commercial cleaning robot"
+      },
+      "bg1Pro": {
+        "name": "PUDU BG1 Pro",
+        "category": "Commercial Cleaning Robot",
+        "description": "AI-native large scrubber-dryer robot for high-demand environments.",
+        "imageAlt": "PUDU BG1 Pro large commercial cleaning robot"
+      },
+      "cc1": {
+        "name": "PUDU CC1",
+        "category": "Commercial Cleaning Robot",
+        "description": "Four-in-one commercial robot for sweeping, scrubbing, vacuuming, and mopping.",
+        "imageAlt": "PUDU CC1 intelligent commercial cleaning robot"
+      },
+      "cc1Pro": {
+        "name": "PUDU CC1 Pro",
+        "category": "Commercial Cleaning Robot",
+        "description": "AI-powered autonomous cleaning robot for consistent daily floor care.",
+        "imageAlt": "PUDU CC1 Pro autonomous commercial cleaning robot"
+      }
+    }
+  },
+  "Et1": {
+    "hero": {
+      "eyebrow": "Commercial Cleaning Robot",
+      "title": "PUDU ET1",
+      "lead": "AI-Native Compact Scrubber-Dryer Robot",
+      "watchVideo": "Watch Video",
+      "video": "https://cdn.pudutech.com/ET_1_En_cb773c5eee.mp4",
+      "imageAlt": "PUDU ET1 compact scrubber-dryer robot and docking station"
+    },
+    "overview": {
+      "label": "ET1 at a glance",
+      "title": "Compact by design. Comprehensive by capability.",
+      "description": "A focused cleaning platform for commercial teams that need consistent results, simpler operation, and less daily maintenance."
+    },
+    "highlights": [
+      { "title": "4-in-1 Versatile Cleaning", "description": "Sweep, scrub, vacuum, and dust-mop.", "icon": "https://cdn.pudutech.com/s2_1_e3e0396818.svg" },
+      { "title": "Real-time Roller Self-cleaning", "description": "Cleans the roller continuously while working.", "icon": "https://cdn.pudutech.com/s2_2_01b9b73844.svg" },
+      { "title": "Streak-Free in One Pass", "description": "Recovers dirty water for fast-drying floors.", "icon": "https://cdn.pudutech.com/s2_6_cd838c57d9.svg" },
+      { "title": "8-in-1 Self-Cleaning Station", "description": "Automates routine charging and maintenance.", "icon": "https://cdn.pudutech.com/s2_4_110154324a.svg" },
+      { "title": "AI Magic Cleaning", "description": "Adapts its cleaning decisions to the environment.", "icon": "https://cdn.pudutech.com/s2_5_c9681f231d.svg" },
+      { "title": "Compact, Agile Navigation", "description": "Moves through narrow and complex spaces.", "icon": "https://cdn.pudutech.com/s2_7_36bf526238.svg" },
+      { "title": "21.5-inch Advertising Display", "description": "Adds an optional platform for dynamic messaging.", "icon": "https://cdn.pudutech.com/s2_3_4ed0b739df.svg" },
+      { "title": "Auto Mapping, One-click Start", "description": "Simplifies setup for faster deployment.", "icon": "https://cdn.pudutech.com/s2_8_59985d7328.svg" }
+    ],
+    "features": [
+      {
+        "eyebrow": "One robot, four cleaning modes",
+        "title": "Clean more floor types in a single pass.",
+        "description": "PUDU ET1 combines front sweeping with rear scrubbing to collect dry debris and remove wet stains at the same time. The same compact platform also supports vacuuming and dust-mopping for flexible daily operation.",
+        "media": { "type": "video", "src": "https://cdn.pudutech.com/S4_EN_6ab082c9c7.mp4", "alt": "PUDU ET1 demonstrating its four cleaning modes" },
+        "stats": [{ "value": "800 rpm", "label": "maximum roller speed" }, { "value": "5,000 Pa", "label": "downward pressure" }]
+      },
+      {
+        "eyebrow": "Hot water scrubbing",
+        "title": "Tackle grease while leaving floors ready to use.",
+        "description": "The docking station supplies hot water and the onboard system maintains its temperature during operation. Immediate dirty-water recovery helps reduce residue, water marks, and slip risk on surfaces such as hardwood and marble.",
+        "media": { "type": "video", "src": "https://cdn.pudutech.com/s5_36783cb2c9.mp4", "alt": "PUDU ET1 hot-water scrubbing and water recovery system" },
+        "stats": [{ "value": "85°C", "label": "maximum water temperature" }, { "value": "1 pass", "label": "scrub and water recovery" }]
+      },
+      {
+        "eyebrow": "Automated maintenance",
+        "title": "Return, recharge, and prepare for the next task.",
+        "description": "After each cleaning run, ET1 can return to its docking station for a coordinated maintenance cycle that reduces daily hands-on work and keeps the cleaning system ready for repeat use.",
+        "media": { "type": "video", "src": "https://cdn.pudutech.com/s7_9_78362ce2cd.mp4", "alt": "PUDU ET1 using its automated self-cleaning station" },
+        "bullets": ["Automatic charging and clean-water refill", "Roller cleaning, squeegee rinsing, and spin-drying", "Waste-water drainage, agent dosing, and water heating"]
+      },
+      {
+        "eyebrow": "AI Magic Cleaning",
+        "title": "Make cleaning decisions from real-time conditions.",
+        "description": "ET1 brings perception, motion control, and cleaning systems into one decision loop. It can build a map, identify changing conditions, and refine cleaning behaviour to improve consistency across repeated tasks.",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s10_EN_c09ca45caf.webp", "alt": "Diagram of the PUDU ET1 intelligent cleaning decision loop" },
+        "bullets": ["Automatic mapping without complex pre-configuration", "Cleaning heatmaps and adaptive task execution", "Floor-surface and stain recognition"]
+      },
+      {
+        "eyebrow": "Surface-aware operation",
+        "title": "Respond to carpet edges, spills, and stubborn stains.",
+        "description": "The robot adjusts its cleaning mode as floor materials and stain conditions change. It can lift the scrubbing roller at carpet edges and raise the sweeping brushes over liquid spills to help prevent secondary contamination.",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s11_1_7a66d2f9a3.webp", "alt": "PUDU ET1 recognizing carpet edges during cleaning" },
+        "bullets": ["Protects carpeted areas by lifting the scrubbing roller", "Avoids spreading liquid with automatic brush lifting", "Balances cleaning performance with battery runtime"]
+      },
+      {
+        "eyebrow": "AI adaptive scrubbing",
+        "title": "Apply more cleaning power where it is needed.",
+        "description": "When ET1 recognizes a stubborn stain, it can coordinate three responses: increase roller speed, slow travel speed, and raise water output. The result is a more concentrated cleaning pass without changing the operator workflow.",
+        "media": { "type": "video", "src": "https://cdn.pudutech.com/s12_4_15e8bf88c7.mp4", "alt": "PUDU ET1 adapting its scrubbing settings to a stubborn stain" },
+        "stats": [{ "value": "+", "label": "roller speed and water output" }, { "value": "−", "label": "travel speed over stains" }]
+      },
+      {
+        "eyebrow": "Commercial flexibility",
+        "title": "Turn a cleaning platform into a brand touchpoint.",
+        "description": "An optional 21.5-inch HD display can present promotions, event content, or operational information. Large, flat body surfaces also support custom wraps for brand campaigns and site-specific identification.",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s13_1_037fc04df3.webp", "alt": "PUDU ET1 with the optional advertising display" },
+        "stats": [{ "value": "21.5 in", "label": "optional HD display" }, { "value": "Custom", "label": "body-wrap support" }]
+      },
+      {
+        "eyebrow": "Compact navigation",
+        "title": "Keep cleaning while the space stays open.",
+        "description": "A compact footprint and agile mobility help ET1 move through narrow aisles and active commercial environments. It is designed to work around normal operations with less disruption to staff and visitors.",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s14_f0ca78b380.webp", "alt": "PUDU ET1 navigating a narrow commercial aisle" },
+        "stats": [{ "value": "50 cm", "label": "minimum passage width" }, { "value": "60 cm", "label": "minimum passage height" }]
+      },
+      {
+        "eyebrow": "Simple daily operation",
+        "title": "Give managers control and operators clarity.",
+        "description": "Dedicated Admin and User modes separate advanced configuration from daily cleaning tasks. Built-in guidance and proactive maintenance alerts make the system easier to hand over and support over time.",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s15_1_EN_95ab883d5b.webp", "alt": "PUDU ET1 operation interface with administrator and user modes" },
+        "bullets": ["Separate Admin and User operating modes", "Built-in training support", "Proactive maintenance alerts"]
+      }
+    ],
+    "specifications": {
+      "label": "Product Overview",
+      "title": "ET1 specifications",
+      "description": "Core dimensions, performance figures, and operating requirements for site evaluation.",
+      "imageAlt": "PUDU ET1 product view",
+      "caption": "PUDU ET1 product specifications",
+      "rows": [
+        ["Dimensions (L × W × H)", "500 × 380 × 580 mm (19.69 × 14.96 × 22.83 in)"],
+        ["Weight", "Approximately 45 kg (99.2 lb)"],
+        ["Maximum cruise speed", "1.0 m/s (3.28 ft/s)"],
+        ["Cleaning efficiency", "300–720 m²/h (3,229–7,750 ft²/h)"],
+        ["Cleaning width", "Scrub / dust-mop: 30 cm; sweep / vacuum: 39 cm"],
+        ["Water tank capacity", "Clean water: 8 L; waste water: 7.2 L"],
+        ["Dust box capacity", "2.5 L (0.66 gal)"],
+        ["Minimum clearance", "Width: 50 cm; height: 60 cm"],
+        ["Run time", "2.5–4 hours"],
+        ["Battery capacity", "35 Ah"],
+        ["Charging time", "Approximately 3 hours"]
+      ]
+    },
+    "cta": {
+      "title": "See how ET1 fits your facility.",
+      "description": "Talk with BotX about floor conditions, traffic, cleaning goals, and deployment requirements."
+    },
+    "videoFallback": "Your browser does not support embedded video."
+  },
+  "About": {
+    "metadata": {
+      "title": "About BOTX",
+      "description": "BOTX helps Canadian businesses evaluate, deploy, and support robots for commercial cleaning, material handling, and grounds care."
+    },
+    "hero": {
+      "label": "About BOTX",
+      "title": "Robotics that works for Canadian businesses.",
+      "description": "BOTX helps businesses choose, deploy, and support robots for commercial cleaning, material handling, and grounds care.",
+      "location": {
+        "title": "Based in Toronto",
+        "description": "Our Canadian team works with organizations that want a practical path from evaluating automation to operating it with confidence.",
+        "serviceArea": "Serving business customers across Canada"
+      }
+    },
+    "company": {
+      "label": "What we do",
+      "title": "From evaluation to everyday operation.",
+      "intro": "We work with customers to understand their operations, demonstrate the equipment, and identify a solution that fits the site, workflow, and team.",
+      "details": "After a robot is selected, we support setup, training, and ongoing use so teams can move from exploring automation to putting it to work with confidence.",
+      "services": {
+        "understand": {
+          "title": "Understand the operation",
+          "description": "We review the environment, workflow, priorities, and practical deployment requirements."
+        },
+        "demonstrate": {
+          "title": "Demonstrate the equipment",
+          "description": "Teams can evaluate how the robot performs and whether it fits the intended application."
+        },
+        "support": {
+          "title": "Support the team",
+          "description": "Setup, training, service, and troubleshooting help keep the solution useful after deployment."
+        }
+      }
+    },
+    "proof": {
+      "label": "Why BOTX",
+      "title": "We make robotics easier to evaluate, deploy, and operate.",
+      "description": "BOTX combines proven robotic platforms with local guidance, helping businesses reduce uncertainty and move forward with a solution designed around real operations.",
+      "metrics": {
+        "robots": {
+          "value": "130,000+",
+          "title": "Robots shipped globally",
+          "description": "The technology behind our solutions is backed by large-scale deployments across commercial and industrial environments."
+        },
+        "countries": {
+          "value": "85+",
+          "title": "Countries reached",
+          "description": "Proven robotic platforms support organizations across a wide range of markets and operating conditions."
+        }
+      }
+    },
+    "local": {
+      "eyebrow": "Local expert",
+      "title": "A Canadian team that stays accountable.",
+      "description": "Our role continues after the equipment reaches your floor. From Toronto, BOTX supports Canadian customers through deployment, training, service, and troubleshooting.",
+      "capabilities": {
+        "assessment": {
+          "title": "Site assessment and planning",
+          "description": "Evaluate the application, site conditions, and rollout requirements before deployment."
+        },
+        "training": {
+          "title": "Setup and team training",
+          "description": "Help operators understand the workflow and use the equipment with confidence."
+        },
+        "service": {
+          "title": "Ongoing service and troubleshooting",
+          "description": "Provide a local point of contact when questions or operating issues arise."
+        }
+      }
+    },
+    "care": {
+      "label": "BOTX Care",
+      "title": "Choose the right level of coverage for your operation.",
+      "description": "Speak with BOTX Sales to compare Care plans and select the service and support coverage that fits your team.",
+      "cta": "Speak with BOTX Sales"
+    }
+  },
+  "PrivacyPolicy": {
+    "metadata": {
+      "title": "Privacy Policy",
+      "description": "Learn how BOTX handles information provided through its website and communications."
+    },
+    "label": "Legal",
+    "title": "Privacy Policy",
+    "intro": "This policy explains how BOTX may collect, use, and protect information when you visit our website or contact our team.",
+    "lastUpdated": "Last updated: November 30, 2026",
+    "sections": {
+      "collection": {
+        "title": "Information we collect",
+        "body": "We may collect information you choose to provide, such as your name, business contact details, organization, and the content of an inquiry. Technical information may also be processed by our hosting, security, and analytics services when those tools are enabled."
+      },
+      "use": {
+        "title": "How information is used",
+        "body": "Information may be used to respond to inquiries, provide product and service information, arrange demonstrations, improve our website, maintain security, and send updates when you ask to receive them."
+      },
+      "sharing": {
+        "title": "Service providers and disclosure",
+        "body": "BOTX may work with service providers that support website hosting, communications, analytics, and business operations. Information may also be disclosed when required by law or when necessary to protect our rights, users, or services."
+      },
+      "cookies": {
+        "title": "Cookies and analytics",
+        "body": "The website may use essential cookies and, where enabled, analytics technologies to understand site performance and usage. Browser settings can be used to limit or block cookies, although some features may not function as intended."
+      },
+      "retention": {
+        "title": "Retention and security",
+        "body": "We retain information only for as long as reasonably needed for the purposes described in this policy, legal requirements, and legitimate business records. Reasonable safeguards are used, but no online system can guarantee absolute security."
+      },
+      "rights": {
+        "title": "Your choices",
+        "body": "You may contact BOTX to ask about the personal information we hold, request a correction, or ask that marketing communications stop. Some information may need to be retained where required by law or for legitimate business purposes."
+      }
+    },
+    "contact": {
+      "title": "Privacy questions",
+      "description": "For questions or requests related to this policy, contact BOTX in Toronto, Ontario, Canada."
+    }
+  },
+  "TermsOfUse": {
+    "metadata": {
+      "title": "Terms of Use",
+      "description": "Review the terms that apply when using the BOTX website."
+    },
+    "label": "Legal",
+    "title": "Terms of Use",
+    "intro": "These terms apply to your use of the BOTX website. By using the site, you agree to use it lawfully and in accordance with these terms.",
+    "lastUpdated": "Last updated: November 30, 2026",
+    "sections": {
+      "websiteUse": {
+        "title": "Website use",
+        "body": "You may use this website for legitimate informational and business purposes. You must not interfere with the operation or security of the site, attempt unauthorized access, or use its content in a way that violates applicable law."
+      },
+      "information": {
+        "title": "Product and service information",
+        "body": "Website content is provided for general information. Product availability, specifications, pricing, demonstrations, service coverage, and Care plan details should be confirmed directly with BOTX before making a business decision."
+      },
+      "intellectualProperty": {
+        "title": "Intellectual property",
+        "body": "Unless otherwise stated, website content, branding, graphics, and written materials are owned by or licensed to BOTX and may not be reproduced or distributed without permission. Third-party product names and marks belong to their respective owners."
+      },
+      "thirdParty": {
+        "title": "Third-party links",
+        "body": "The website may link to third-party websites or services. BOTX does not control those resources and is not responsible for their content, availability, security, or privacy practices."
+      },
+      "liability": {
+        "title": "Availability and liability",
+        "body": "We aim to keep website information useful and current, but do not guarantee uninterrupted access or that all content is complete or error-free. To the extent permitted by law, BOTX is not liable for losses resulting solely from reliance on general website content."
+      },
+      "changes": {
+        "title": "Changes and governing law",
+        "body": "BOTX may update the website or these terms from time to time. These terms are governed by the applicable laws of Ontario and Canada, without limiting rights that cannot legally be excluded."
+      }
+    },
+    "contact": {
+      "title": "Questions about these terms",
+      "description": "Contact BOTX if you have questions about website use, product information, or these terms."
+    }
+  },
+  "Footer": {
+    "description": "Practical robotic solutions for commercial cleaning, material handling, and grounds care across Canada.",
+    "location": "Toronto, Ontario, Canada",
+    "explore": "Explore",
+    "solutions": "Solutions",
+    "socialMedia": "Social Media",
+    "solutionLinks": {
+      "cleaning": "Commercial Cleaning",
+      "materialHandling": "Material Handling",
+      "groundsCare": "Grounds Care"
+    },
+    "subscribe": {
+      "title": "Stay updated",
+      "description": "Get BOTX product, deployment, and service updates.",
+      "emailLabel": "Business email",
+      "placeholder": "Business email",
+      "button": "Subscribe",
+      "pending": "Subscriptions are not connected yet. Email info@botx.com to stay updated."
+    },
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "rights": "All rights reserved."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for doesn't exist or has moved.",
+    "backHome": "Back to home"
+  }
+}

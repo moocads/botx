@@ -1,0 +1,679 @@
+{
+  "Metadata": {
+    "title": "BotX Robotics | 商用服务机器人",
+    "description": "面向清洁、配送、工业运输和场地养护场景的商用服务机器人解决方案。",
+    "et1Title": "PUDU ET1",
+    "et1Description": "了解 PUDU ET1 AI 原生紧凑型洗地机器人，以及 BotX Robotics 提供的部署与支持服务。"
+  },
+  "Common": {
+    "skipToContent": "跳至主要内容",
+    "language": "语言",
+    "toggleTheme": "切换主题",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "bookDemo": "预约演示",
+    "close": "关闭",
+    "loading": "正在加载…",
+    "primaryNavigation": "主导航",
+    "mobileNavigation": "移动端导航",
+    "footerNavigation": "页脚导航"
+  },
+  "Nav": {
+    "products": "产品",
+    "industries": "行业",
+    "about": "关于我们"
+  },
+  "HomeHero": {
+    "ariaLabel": "BotX 精选机器人",
+    "chooseSlide": "选择轮播内容",
+    "previousSlide": "上一张",
+    "nextSlide": "下一张",
+    "playCarousel": "播放轮播",
+    "pauseCarousel": "暂停轮播",
+    "slidePosition": "第 {current} 张，共 {total} 张",
+    "showSlide": "显示 {title}",
+    "slides": {
+      "et1": {
+        "title": "ET1 系列",
+        "description": "AI 原生紧凑型洗地机器人",
+        "primaryLabel": "探索 ET1 机器人",
+        "secondaryLabel": "索取报价",
+        "imageAlt": "ET1 系列商用清洁机器人"
+      },
+      "mp2000": {
+        "title": "PUDU MP 2000",
+        "description": "自主移动机器人",
+        "primaryLabel": "探索 MP 2000",
+        "secondaryLabel": "索取报价",
+        "imageAlt": "PUDU MP 2000 自主移动机器人"
+      },
+      "gt": {
+        "title": "PUDU GT 系列",
+        "description": "商用机器人割草机",
+        "primaryLabel": "探索 GT 系列",
+        "secondaryLabel": "索取报价",
+        "imageAlt": "PUDU GT 系列商用机器人割草机"
+      }
+    }
+  },
+  "Categories": {
+    "label": "机器人类别",
+    "title": "为工作找到合适的机器人。",
+    "items": {
+      "delivery": {
+        "name": "配送机器人",
+        "description": "为餐厅、酒店和共享空间提供可靠服务。"
+      },
+      "cleaning": {
+        "name": "清洁机器人",
+        "description": "满足高要求商业环境的自主地面清洁需求。"
+      },
+      "industrial": {
+        "name": "工业机器人",
+        "description": "为现代设施提供灵活运输和物料搬运。"
+      },
+      "groundskeeping": {
+        "name": "场地养护机器人",
+        "description": "为大型物业提供稳定一致的户外维护。"
+      }
+    }
+  },
+  "Brands": {
+    "title": "众多企业与 PUDU Robotics 一同成长",
+    "ariaLabel": "使用 PUDU Robotics 产品的品牌",
+    "previousSlide": "上一组客户标志",
+    "nextSlide": "下一组客户标志",
+    "playSlider": "播放客户标志轮播",
+    "pauseSlider": "暂停客户标志轮播",
+    "slidePosition": "第 {current} 组，共 {total} 组",
+    "showSlide": "显示第 {current} 组，共 {total} 组",
+    "names": [
+      "Walmart",
+      "Dunkin'",
+      "M&M's",
+      "Panasonic",
+      "Sheraton",
+      "Pizza Hut",
+      "Carrefour",
+      "MediaMarkt",
+      "Haidilao",
+      "Tim Ho Wan",
+      "Bar-B-Q Plaza",
+      "Black Canyon",
+      "Saizeriya",
+      "Jollibee",
+      "MK Restaurants",
+      "Gami Chicken & Beer",
+      "Shell",
+      "Maxim's",
+      "Marriott",
+      "China Southern Airlines",
+      "Coca-Cola",
+      "Johnny's Restaurants",
+      "PappaRich",
+      "Din Tai Fung",
+      "Joyfull",
+      "Syabu-Yo",
+      "Pepsi",
+      "KFC",
+      "Giovanni L.",
+      "Café de Coral"
+    ]
+  },
+  "WhyBotx": {
+    "label": "为什么选择 BotX",
+    "title": "从选型到支持的一站式机器人服务。",
+    "description": "从选择合适的平台，到部署和持续支持，BotX 帮助团队更有信心地将自动化投入实际运营。",
+    "cta": "与我们的机器人团队交流",
+    "services": {
+      "selection": {
+        "title": "产品选型",
+        "description": "在投资前匹配机器人、工作流程与使用环境。"
+      },
+      "deployment": {
+        "title": "部署实施",
+        "description": "现场规划、设置、建图、测试和团队培训。"
+      },
+      "support": {
+        "title": "售后支持",
+        "description": "以快速响应的服务保障日常运营持续进行。"
+      }
+    }
+  },
+  "Featured": {
+    "label": "精选机器人",
+    "title": "适用于日常运营的成熟平台。",
+    "description": "探索精选的 PUDU Robotics 商用机器人。",
+    "viewRobot": "查看机器人",
+    "viewAll": "查看全部产品",
+    "products": {
+      "mt1": {
+        "name": "PUDU MT1 MAX",
+        "category": "清洁机器人",
+        "description": "面向复杂大型商业环境设计的高容量清扫机器人。"
+      },
+      "cc1": {
+        "name": "PUDU CC1",
+        "category": "清洁机器人",
+        "description": "在紧凑平台中集成洗地、清扫、吸尘和拖地功能。"
+      },
+      "t300": {
+        "name": "PUDU T300",
+        "category": "工业机器人",
+        "description": "为灵活物料运输打造的敏捷型工业配送机器人。"
+      },
+      "bellabot": {
+        "name": "BellaBot Pro",
+        "category": "配送机器人",
+        "description": "为酒店与餐饮服务提供更完善的配送体验。"
+      }
+    }
+  },
+  "Industries": {
+    "label": "行业应用",
+    "title": "适配不同行业运营方式的机器人方案。",
+    "description": "探索机器人在十类运营环境中的实际应用，覆盖服务、配送、清洁与物料搬运。",
+    "carouselLabel": "行业应用轮播",
+    "pauseCarousel": "暂停行业轮播",
+    "playCarousel": "播放行业轮播",
+    "position": "第 {current} 项，共 {total} 项",
+    "showIndustry": "查看{industry}",
+    "items": {
+      "foodAndBeverage": {
+        "name": "餐饮",
+        "description": "支持送餐、餐具回收、迎宾与日常地面清洁，让团队将更多精力投入顾客服务。",
+        "imageAlt": "机器人在餐饮环境中提供服务"
+      },
+      "retail": {
+        "name": "零售",
+        "description": "通过迎宾、推广、配送与稳定的地面清洁，优化顾客服务和门店后场流程。",
+        "imageAlt": "机器人在零售环境中提供服务"
+      },
+      "hospitality": {
+        "name": "酒店",
+        "description": "在繁忙的酒店环境中协助迎宾、客房配送、餐饮服务与地面养护。",
+        "imageAlt": "机器人在酒店环境中提供服务"
+      },
+      "industrialLogistics": {
+        "name": "工业与物流",
+        "description": "在工厂、仓库和物流场地中自动执行物料供给、内部运输、配送与清洁任务。",
+        "imageAlt": "工业机器人在仓库或物流设施中运行"
+      },
+      "healthcare": {
+        "name": "医疗健康",
+        "description": "通过配送、重载运输、接待支持与稳定清洁，减少医疗护理环境中的重复工作。",
+        "imageAlt": "机器人在医疗设施中提供服务"
+      },
+      "transportation": {
+        "name": "交通运输",
+        "description": "为机场、车站、客运枢纽和服务区提供清洁、配送与信息引导支持。",
+        "imageAlt": "机器人在交通枢纽中提供服务"
+      },
+      "entertainmentSports": {
+        "name": "娱乐与体育",
+        "description": "协助场馆完成餐饮配送、清洁和移动推广，让员工专注于提升访客体验。",
+        "imageAlt": "机器人在娱乐或体育场馆中提供服务"
+      },
+      "propertyServices": {
+        "name": "物业服务",
+        "description": "通过自动配送、日常清洁和重载搬运，连接办公楼与物业空间中的楼层和团队。",
+        "imageAlt": "机器人在办公楼或物业空间中提供服务"
+      },
+      "education": {
+        "name": "教育",
+        "description": "为校园提供地面清洁、楼宇配送与接待引导，同时满足高标准的卫生要求。",
+        "imageAlt": "机器人在教育设施中提供服务"
+      },
+      "publicService": {
+        "name": "公共服务",
+        "description": "为博物馆、展馆、体育场和公共设施提供自动清洁、导览与移动信息服务。",
+        "imageAlt": "机器人在公共场馆中提供服务"
+      }
+    }
+  },
+  "Process": {
+    "label": "我们的工作方式",
+    "title": "从评估到运营的务实路径。",
+    "steps": {
+      "assess": {
+        "title": "评估",
+        "description": "我们评估现场、目标、客流模式和日常工作流程。"
+      },
+      "deploy": {
+        "title": "部署",
+        "description": "我们配置机器人、建立地图并培训团队。"
+      },
+      "support": {
+        "title": "支持",
+        "description": "机器人投入运行后，我们继续提供服务与指导。"
+      }
+    }
+  },
+  "HomeCta": {
+    "title": "准备好让机器人投入工作了吗？",
+    "description": "告诉我们你的运营需求，我们会帮助你确定合适的解决方案。"
+  },
+  "Products": {
+    "metadata": {
+      "title": "产品",
+      "description": "探索由 BotX Robotics 提供的商用清洁、工业配送与场地养护机器人。"
+    },
+    "hero": {
+      "label": "产品",
+      "title": "为实际工作而生的机器人。",
+      "description": "探索适用于商用清洁、工业配送与场地养护的成熟机器人平台。"
+    },
+    "viewProduct": "查看产品",
+    "products": {
+      "gt7": {
+        "name": "PUDU GT7",
+        "category": "商用机器人割草机",
+        "description": "面向专业场地养护的精密剪草型机器人滚刀割草机。",
+        "imageAlt": "PUDU GT7 商用机器人滚刀割草机"
+      },
+      "gt5": {
+        "name": "PUDU GT5",
+        "category": "商用机器人割草机",
+        "description": "适用于大面积高效养护的商用机器人割草机。",
+        "imageAlt": "PUDU GT5 商用机器人割草机"
+      },
+      "gt3": {
+        "name": "PUDU GT3",
+        "category": "商用机器人割草机",
+        "description": "面向精准自主草坪养护的紧凑型商用机器人割草机。",
+        "imageAlt": "PUDU GT3 紧凑型商用机器人割草机"
+      },
+      "mp2000": {
+        "name": "PUDU MP2000",
+        "category": "工业配送机器人",
+        "description": "面向灵活物料搬运的 AI 原生托盘搬运机器人。",
+        "imageAlt": "PUDU MP2000 托盘搬运机器人"
+      },
+      "mt1": {
+        "name": "PUDU MT1",
+        "category": "商用清洁机器人",
+        "description": "面向商用地面自动化清洁的 AI 智能机器人清扫机。",
+        "imageAlt": "PUDU MT1 商用机器人清扫机"
+      },
+      "mt1Max": {
+        "name": "PUDU MT1 Max",
+        "category": "商用清洁机器人",
+        "description": "适用于高要求空间的 AI 驱动 3D 感知机器人清扫机。",
+        "imageAlt": "PUDU MT1 Max 商用机器人清扫机"
+      },
+      "mt1Vac": {
+        "name": "PUDU MT1 Vac",
+        "category": "商用清洁机器人",
+        "description": "灵活应对多种地面的 AI 驱动机器人清扫吸尘一体机。",
+        "imageAlt": "PUDU MT1 Vac 商用清洁机器人"
+      },
+      "d5": {
+        "name": "PUDU D5",
+        "category": "具身智能机器人",
+        "description": "适用于复杂环境的工业级自主四足机器人。",
+        "imageAlt": "PUDU D5 自主四足机器人"
+      },
+      "sh1": {
+        "name": "PUDU SH1",
+        "category": "商用清洁机器人",
+        "description": "提升人工清洁效率的智能立式洗地机。",
+        "imageAlt": "PUDU SH1 智能立式洗地机"
+      },
+      "et1": {
+        "name": "PUDU ET1",
+        "category": "商用清洁机器人",
+        "description": "AI 原生紧凑型洗地机器人，灵活实现自动化地面清洁。",
+        "imageAlt": "PUDU ET1 紧凑型商用清洁机器人"
+      },
+      "t150": {
+        "name": "PUDU T150",
+        "category": "工业配送机器人",
+        "description": "面向敏捷物料运输的轻载工业配送机器人。",
+        "imageAlt": "PUDU T150 工业配送机器人"
+      },
+      "t300": {
+        "name": "PUDU T300",
+        "category": "工业配送机器人",
+        "description": "面向灵活物料搬运的敏捷型工业配送机器人。",
+        "imageAlt": "PUDU T300 工业配送机器人"
+      },
+      "t600": {
+        "name": "PUDU T600",
+        "category": "工业配送机器人",
+        "description": "适用于高要求运营环境的重载工业配送机器人。",
+        "imageAlt": "PUDU T600 重载工业配送机器人"
+      },
+      "t600Underride": {
+        "name": "PUDU T600 Underride",
+        "category": "工业配送机器人",
+        "description": "面向载荷搬运的灵活高效工业配送平台。",
+        "imageAlt": "PUDU T600 Underride 工业配送平台"
+      },
+      "bg1": {
+        "name": "PUDU BG1",
+        "category": "商用清洁机器人",
+        "description": "面向大面积地面清洁的 AI 原生大型洗地机器人。",
+        "imageAlt": "PUDU BG1 大型商用清洁机器人"
+      },
+      "bg1Pro": {
+        "name": "PUDU BG1 Pro",
+        "category": "商用清洁机器人",
+        "description": "适用于高强度环境的 AI 原生大型洗地机器人。",
+        "imageAlt": "PUDU BG1 Pro 大型商用清洁机器人"
+      },
+      "cc1": {
+        "name": "PUDU CC1",
+        "category": "商用清洁机器人",
+        "description": "集清扫、洗地、吸尘和拖地于一体的四合一商用机器人。",
+        "imageAlt": "PUDU CC1 智能商用清洁机器人"
+      },
+      "cc1Pro": {
+        "name": "PUDU CC1 Pro",
+        "category": "商用清洁机器人",
+        "description": "面向稳定日常地面养护的 AI 驱动自主清洁机器人。",
+        "imageAlt": "PUDU CC1 Pro 自主商用清洁机器人"
+      }
+    }
+  },
+  "Et1": {
+    "hero": {
+      "eyebrow": "商用清洁机器人",
+      "title": "PUDU ET1",
+      "lead": "AI 原生紧凑型洗地机器人",
+      "watchVideo": "观看视频",
+      "video": "https://cdn.pudutech.com/ET_1_En_cb773c5eee.mp4",
+      "imageAlt": "PUDU ET1 紧凑型洗地机器人和工作站"
+    },
+    "overview": {
+      "label": "ET1 核心亮点",
+      "title": "紧凑设计，全面能力。",
+      "description": "面向需要稳定清洁效果、更简单操作和更少日常维护的商业团队打造。"
+    },
+    "highlights": [
+      { "title": "四合一多功能清洁", "description": "集清扫、洗地、吸尘和尘推于一体。", "icon": "https://cdn.pudutech.com/s2_1_e3e0396818.svg" },
+      { "title": "滚刷实时自清洁", "description": "工作过程中持续清洁滚刷。", "icon": "https://cdn.pudutech.com/s2_2_01b9b73844.svg" },
+      { "title": "单次通过，不留水痕", "description": "同步回收污水，让地面快速干燥。", "icon": "https://cdn.pudutech.com/s2_6_cd838c57d9.svg" },
+      { "title": "八合一自清洁工作站", "description": "自动完成日常充电与维护。", "icon": "https://cdn.pudutech.com/s2_4_110154324a.svg" },
+      { "title": "AI 智能清洁", "description": "根据环境自主调整清洁决策。", "icon": "https://cdn.pudutech.com/s2_5_c9681f231d.svg" },
+      { "title": "紧凑灵活的导航", "description": "在狭窄和复杂空间中顺畅移动。", "icon": "https://cdn.pudutech.com/s2_7_36bf526238.svg" },
+      { "title": "21.5 英寸广告屏", "description": "可选配动态内容展示平台。", "icon": "https://cdn.pudutech.com/s2_3_4ed0b739df.svg" },
+      { "title": "自动建图，一键启动", "description": "简化设置，加快部署。", "icon": "https://cdn.pudutech.com/s2_8_59985d7328.svg" }
+    ],
+    "features": [
+      {
+        "eyebrow": "一台机器人，四种清洁模式",
+        "title": "一次通过，清洁更多地面类型。",
+        "description": "PUDU ET1 将前端清扫与后端洗地结合，可同时收集干燥杂物并清除湿污渍。紧凑的平台还支持吸尘和尘推，灵活应对日常清洁。",
+        "media": { "type": "video", "src": "https://cdn.pudutech.com/S4_EN_6ab082c9c7.mp4", "alt": "PUDU ET1 展示四种清洁模式" },
+        "stats": [{ "value": "800 rpm", "label": "滚刷最高转速" }, { "value": "5,000 Pa", "label": "向下压力" }]
+      },
+      {
+        "eyebrow": "热水洗地",
+        "title": "清除油污，让地面快速恢复使用。",
+        "description": "工作站提供热水，机载系统在作业时维持水温。污水即时回收，有助于减少木地板和大理石等表面的残留、水痕和滑倒风险。",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s6_b4c3c424cf.webp", "alt": "PUDU ET1 热水洗地与污水回收系统" },
+        "stats": [{ "value": "85°C", "label": "最高水温" }, { "value": "1 次", "label": "完成洗地和污水回收" }]
+      },
+      {
+        "eyebrow": "自动化维护",
+        "title": "自动返回、充电并准备下一项任务。",
+        "description": "每次清洁结束后，ET1 可返回工作站完成协调维护流程，减少日常人工操作，并让清洁系统随时准备再次工作。",
+        "media": { "type": "video", "src": "https://cdn.pudutech.com/s7_9_78362ce2cd.mp4", "alt": "PUDU ET1 使用自动自清洁工作站" },
+        "bullets": ["自动充电与清水补给", "滚刷清洁、刮水条冲洗与甩干", "污水排放、清洁剂投放与水加热"]
+      },
+      {
+        "eyebrow": "AI 智能清洁",
+        "title": "根据实时环境作出清洁决策。",
+        "description": "ET1 将感知、运动控制和清洁系统整合到同一决策闭环中。它可以建立地图、识别环境变化，并持续优化清洁行为，提高重复任务的一致性。",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s10_EN_c09ca45caf.webp", "alt": "PUDU ET1 智能清洁决策闭环示意图" },
+        "bullets": ["无需复杂预配置即可自动建图", "清洁热力图与自适应任务执行", "地面材质与污渍识别"]
+      },
+      {
+        "eyebrow": "感知地面的作业方式",
+        "title": "应对地毯边缘、液体和顽固污渍。",
+        "description": "机器人会根据地面材质和污渍情况调整清洁模式。在地毯边缘可抬起洗地滚刷，遇到液体时抬起清扫刷，帮助避免二次污染。",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s11_1_7a66d2f9a3.webp", "alt": "PUDU ET1 在清洁时识别地毯边缘" },
+        "bullets": ["抬起洗地滚刷以保护地毯区域", "自动抬刷，避免液体扩散", "平衡清洁效果与电池续航"]
+      },
+      {
+        "eyebrow": "AI 自适应洗地",
+        "title": "在需要的位置投入更多清洁能力。",
+        "description": "识别到顽固污渍时，ET1 可协同提高滚刷转速、降低行驶速度并增加出水量，在不改变操作流程的情况下进行更集中的清洁。",
+        "media": { "type": "video", "src": "https://cdn.pudutech.com/s12_4_15e8bf88c7.mp4", "alt": "PUDU ET1 针对顽固污渍自适应调整洗地设置" },
+        "stats": [{ "value": "+", "label": "滚刷转速与出水量" }, { "value": "−", "label": "经过污渍时的行驶速度" }]
+      },
+      {
+        "eyebrow": "灵活的商业应用",
+        "title": "让清洁平台成为品牌触点。",
+        "description": "可选配的 21.5 英寸高清屏可展示促销、活动或运营信息。大面积平整机身也支持定制贴膜，满足品牌推广和现场识别需求。",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s13_1_037fc04df3.webp", "alt": "配备可选广告屏的 PUDU ET1" },
+        "stats": [{ "value": "21.5 英寸", "label": "可选高清显示屏" }, { "value": "定制", "label": "机身贴膜支持" }]
+      },
+      {
+        "eyebrow": "紧凑型导航",
+        "title": "空间保持开放，清洁持续进行。",
+        "description": "紧凑机身和灵活移动能力帮助 ET1 穿行于狭窄通道和繁忙商业环境，在日常运营中工作，同时减少对员工和访客的干扰。",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s14_f0ca78b380.webp", "alt": "PUDU ET1 在狭窄商业通道中导航" },
+        "stats": [{ "value": "50 cm", "label": "最小通过宽度" }, { "value": "60 cm", "label": "最小通过高度" }]
+      },
+      {
+        "eyebrow": "简单的日常操作",
+        "title": "管理者拥有控制，操作员清晰易用。",
+        "description": "独立的管理员和用户模式将高级设置与日常清洁任务分开。内置指导和主动维护提醒让交接与长期支持更加简单。",
+        "media": { "type": "image", "src": "https://cdn.pudutech.com/s15_1_EN_95ab883d5b.webp", "alt": "PUDU ET1 管理员与用户操作界面" },
+        "bullets": ["独立的管理员与用户操作模式", "内置培训支持", "主动维护提醒"]
+      }
+    ],
+    "specifications": {
+      "label": "产品概览",
+      "title": "ET1 规格参数",
+      "description": "用于现场评估的核心尺寸、性能数据和运行要求。",
+      "imageAlt": "PUDU ET1 产品视图",
+      "caption": "PUDU ET1 产品规格",
+      "rows": [
+        ["尺寸（长 × 宽 × 高）", "500 × 380 × 580 mm（19.69 × 14.96 × 22.83 in）"],
+        ["重量", "约 45 kg（99.2 lb）"],
+        ["最高巡航速度", "1.0 m/s（3.28 ft/s）"],
+        ["清洁效率", "300–720 m²/h（3,229–7,750 ft²/h）"],
+        ["清洁宽度", "洗地／尘推：30 cm；清扫／吸尘：39 cm"],
+        ["水箱容量", "清水：8 L；污水：7.2 L"],
+        ["尘盒容量", "2.5 L（0.66 gal）"],
+        ["最小通行空间", "宽度：50 cm；高度：60 cm"],
+        ["运行时间", "2.5–4 小时"],
+        ["电池容量", "35 Ah"],
+        ["充电时间", "约 3 小时"]
+      ]
+    },
+    "cta": {
+      "title": "了解 ET1 如何适配你的设施。",
+      "description": "与 BotX 交流地面状况、客流、清洁目标和部署要求。"
+    },
+    "videoFallback": "你的浏览器不支持嵌入式视频。"
+  },
+  "About": {
+    "metadata": {
+      "title": "关于 BOTX",
+      "description": "BOTX 帮助加拿大企业评估、部署并持续使用商业清洁、物料搬运和户外场地维护机器人。"
+    },
+    "hero": {
+      "label": "关于 BOTX",
+      "title": "让机器人真正服务于加拿大企业。",
+      "description": "BOTX 帮助企业选择、部署并持续使用适用于商业清洁、物料搬运和户外场地维护的机器人。",
+      "location": {
+        "title": "总部位于多伦多",
+        "description": "我们的加拿大团队为希望采用自动化的企业提供一条清晰、务实的路径，从前期评估到日常运营都更有信心。",
+        "serviceArea": "服务加拿大各地企业客户"
+      }
+    },
+    "company": {
+      "label": "我们的工作",
+      "title": "从评估设备到投入日常运营。",
+      "intro": "我们与客户一起了解实际运营，演示设备，并根据场地、工作流程和团队需求确定合适的解决方案。",
+      "details": "设备选定后，我们继续提供设置、培训与持续使用支持，帮助团队从了解自动化顺利走向落地应用。",
+      "services": {
+        "understand": {
+          "title": "理解实际运营",
+          "description": "评估场地环境、工作流程、业务重点与部署要求。"
+        },
+        "demonstrate": {
+          "title": "现场演示设备",
+          "description": "让团队了解机器人的实际表现，并判断是否适合目标应用。"
+        },
+        "support": {
+          "title": "持续支持团队",
+          "description": "通过设置、培训、服务和故障排查，让方案在部署后持续发挥作用。"
+        }
+      }
+    },
+    "proof": {
+      "label": "为什么选择 BOTX",
+      "title": "让机器人更容易评估、部署和运营。",
+      "description": "BOTX 将经过验证的机器人平台与加拿大本地服务相结合，降低企业采用自动化过程中的不确定性。",
+      "metrics": {
+        "robots": {
+          "value": "130,000+",
+          "title": "机器人已在全球交付",
+          "description": "我们解决方案背后的技术已在大量商业与工业环境中得到部署验证。"
+        },
+        "countries": {
+          "value": "85+",
+          "title": "覆盖国家和地区",
+          "description": "成熟的机器人平台服务于不同市场、行业和运营环境中的企业。"
+        }
+      }
+    },
+    "local": {
+      "eyebrow": "加拿大本地专家",
+      "title": "持续负责，而不止于设备交付。",
+      "description": "设备进入客户场地后，我们的工作仍在继续。BOTX 从多伦多出发，为加拿大客户提供部署、培训、服务和故障排查支持。",
+      "capabilities": {
+        "assessment": {
+          "title": "场地评估与部署规划",
+          "description": "在部署前评估应用需求、现场条件和落地要求。"
+        },
+        "training": {
+          "title": "设备设置与团队培训",
+          "description": "帮助操作人员理解工作流程，并能够有信心地使用设备。"
+        },
+        "service": {
+          "title": "持续服务与故障排查",
+          "description": "当客户遇到使用问题时，提供可直接联系的加拿大本地团队。"
+        }
+      }
+    },
+    "care": {
+      "label": "BOTX Care",
+      "title": "为你的运营选择合适的保障方案。",
+      "description": "联系 BOTX 销售团队，比较不同 Care 方案，选择符合团队需求的服务与支持范围。",
+      "cta": "联系 BOTX 销售团队"
+    }
+  },
+  "PrivacyPolicy": {
+    "metadata": {
+      "title": "隐私政策",
+      "description": "了解 BOTX 如何处理通过网站和沟通渠道提供的信息。"
+    },
+    "label": "法律信息",
+    "title": "隐私政策",
+    "intro": "本政策说明你在访问 BOTX 网站或联系我们时，我们可能如何收集、使用和保护相关信息。",
+    "lastUpdated": "最后更新：2026 年 11 月 30 日",
+    "sections": {
+      "collection": {
+        "title": "我们收集的信息",
+        "body": "我们可能收集你主动提供的信息，例如姓名、企业联系方式、所属机构和咨询内容。当网站启用托管、安全或分析工具时，相关服务也可能处理必要的技术信息。"
+      },
+      "use": {
+        "title": "信息的使用方式",
+        "body": "相关信息可能用于回复咨询、提供产品与服务信息、安排设备演示、改进网站、维护安全，以及在你主动选择接收时发送更新。"
+      },
+      "sharing": {
+        "title": "服务提供商与信息披露",
+        "body": "BOTX 可能使用支持网站托管、沟通、分析和业务运营的服务提供商。若法律要求，或为保护我们的权利、用户和服务，相关信息也可能依法披露。"
+      },
+      "cookies": {
+        "title": "Cookie 与网站分析",
+        "body": "网站可能使用必要的 Cookie，并在启用时使用分析技术来了解网站表现与使用情况。你可以通过浏览器设置限制或阻止 Cookie，但部分功能可能无法正常运行。"
+      },
+      "retention": {
+        "title": "信息保留与安全",
+        "body": "我们只会在实现本政策所述目的、符合法律要求和保留合理业务记录所需的期限内保存信息。我们会采取合理保护措施，但任何线上系统都无法保证绝对安全。"
+      },
+      "rights": {
+        "title": "你的选择",
+        "body": "你可以联系 BOTX，了解我们持有的个人信息、要求更正，或停止接收营销信息。在法律要求或具有合理业务需要的情况下，部分信息可能仍需保留。"
+      }
+    },
+    "contact": {
+      "title": "隐私相关问题",
+      "description": "如对本政策有任何问题或请求，请联系位于加拿大安大略省多伦多的 BOTX。"
+    }
+  },
+  "TermsOfUse": {
+    "metadata": {
+      "title": "使用条款",
+      "description": "查看使用 BOTX 网站时适用的条款。"
+    },
+    "label": "法律信息",
+    "title": "使用条款",
+    "intro": "本条款适用于 BOTX 网站的使用。使用本网站即表示你同意以合法方式并依照本条款访问和使用网站。",
+    "lastUpdated": "最后更新：2026 年 11 月 30 日",
+    "sections": {
+      "websiteUse": {
+        "title": "网站使用",
+        "body": "你可以出于合法的信息查询和商业目的使用本网站。你不得干扰网站的运行或安全、尝试未经授权的访问，或以违反适用法律的方式使用网站内容。"
+      },
+      "information": {
+        "title": "产品与服务信息",
+        "body": "网站内容仅供一般信息参考。在作出商业决定前，请直接与 BOTX 确认产品供应、规格、价格、演示、服务范围和 Care 方案详情。"
+      },
+      "intellectualProperty": {
+        "title": "知识产权",
+        "body": "除非另有说明，网站内容、品牌、图形和文字材料均由 BOTX 拥有或经授权使用，未经许可不得复制或传播。第三方产品名称与商标归其各自权利人所有。"
+      },
+      "thirdParty": {
+        "title": "第三方链接",
+        "body": "网站可能包含指向第三方网站或服务的链接。BOTX 无法控制这些资源，也不对其内容、可用性、安全性或隐私做法负责。"
+      },
+      "liability": {
+        "title": "网站可用性与责任",
+        "body": "我们会努力保持网站信息实用且及时，但不保证网站始终可用，也不保证所有内容完整无误。在法律允许的范围内，BOTX 不对仅因依赖一般网站信息而产生的损失承担责任。"
+      },
+      "changes": {
+        "title": "条款更新与适用法律",
+        "body": "BOTX 可能不时更新网站或本条款。本条款适用安大略省和加拿大的相关法律，但不限制依法不能排除的权利。"
+      }
+    },
+    "contact": {
+      "title": "条款相关问题",
+      "description": "如对网站使用、产品信息或本条款有任何问题，请联系 BOTX。"
+    }
+  },
+  "Footer": {
+    "description": "为加拿大企业提供适用于商业清洁、物料搬运和户外场地维护的实用机器人解决方案。",
+    "location": "加拿大安大略省多伦多",
+    "explore": "浏览网站",
+    "solutions": "解决方案",
+    "socialMedia": "社交媒体",
+    "solutionLinks": {
+      "cleaning": "商业清洁",
+      "materialHandling": "物料搬运",
+      "groundsCare": "户外场地维护"
+    },
+    "subscribe": {
+      "title": "获取最新信息",
+      "description": "接收 BOTX 产品、部署与服务信息。",
+      "emailLabel": "企业邮箱",
+      "placeholder": "企业邮箱",
+      "button": "订阅",
+      "pending": "订阅服务尚未连接。如需获取更新，请发送邮件至 info@botx.com。"
+    },
+    "privacyPolicy": "隐私政策",
+    "termsOfUse": "使用条款",
+    "rights": "版权所有。"
+  },
+  "NotFound": {
+    "title": "页面不存在",
+    "description": "你访问的页面不存在或已被移动。",
+    "backHome": "返回首页"
+  }
+}

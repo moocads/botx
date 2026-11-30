@@ -1,0 +1,27 @@
+import type { MetadataRoute } from "next";
+import { routing } from "@/i18n/routing";
+import { siteConfig } from "@/lib/site-config";
+
+const STATIC_ROUTES = ["/", "/about", "/products/et1", "/privacy-policy", "/terms-of-use"];
+
+function localizedUrl(route: string, locale: string) {
+  const prefix = locale === routing.defaultLocale ? "" : `/${locale}`;
+  const path = route === "/" ? prefix || "/" : `${prefix}${route}`;
+  return new URL(path, siteConfig.url).toString();
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return STATIC_ROUTES.map((route) => ({
+    url: localizedUrl(route, routing.defaultLocale),
+    changeFrequency: "monthly",
+    priority: route === "/" ? 1 : 0.7,
+    alternates: {
+      languages: Object.fromEntries(
+        [
+          ...routing.locales.map((locale) => [locale, localizedUrl(route, locale)]),
+          ["x-default", localizedUrl(route, routing.defaultLocale)],
+        ],
+      ),
+    },
+  }));
+}
