@@ -44,7 +44,7 @@ export async function FeaturedProductsSection({ locale }: { locale: Locale }) {
         ))}
       </div>
       <Link
-        href="/#products"
+        href="/products"
         locale={locale === routing.defaultLocale ? undefined : locale}
         className={buttonVariants({ variant: "outline", size: "lg", className: "mt-8" })}
       >
