@@ -11,10 +11,10 @@ export const siteConfig = {
   contact: {
     phoneDisplay: "1888888888",
     phoneHref: "tel:1888888888",
-    email: "info@botx.com",
+    email: "info@botx.ca",
   },
   nav: [
-    { key: "products", href: "/#products" },
+    { key: "products", href: "/products" },
     { key: "industries", href: "/#industries" },
     { key: "about", href: "/about" },
   ],
