@@ -30,7 +30,7 @@ type ClientsSliderProps = {
 const AUTOPLAY_INTERVAL_MS = 4500;
 const SWIPE_THRESHOLD_PX = 50;
 /** Desktop: 6 columns × 2 rows */
-const DESKTOP_ITEMS_PER_PAGE = 12;
+const DESKTOP_ITEMS_PER_PAGE = 15;
 const TABLET_ITEMS_PER_PAGE = 6;
 const MOBILE_ITEMS_PER_PAGE = 4;
 
@@ -43,7 +43,7 @@ export function ClientsSlider({ clients, labels }: ClientsSliderProps) {
   const pageCount = Math.max(1, Math.ceil(clients.length / itemsPerPage));
   const activePage = Math.min(currentPage, pageCount - 1);
   // Always 2 rows: 12→6 cols, 6→3 cols, 4→2 cols
-  const columnsPerRow = itemsPerPage / 2;
+  const columnsPerRow = itemsPerPage / 3;
 
   const goTo = useCallback(
     (page: number) => {
