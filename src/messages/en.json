@@ -285,7 +285,7 @@
       "contactConsent": "By submitting this request, you agree that BOTX may contact you to arrange and confirm the demonstration."
     },
     "steps": {
-      "personal": "Your details",
+      "personal": "Contact Information",
       "business": "Demo details"
     },
     "fields": {

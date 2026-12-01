@@ -2,7 +2,12 @@ import {
   createDemoBooking,
   demoBookingSchema,
   DemoBookingConfigurationError,
+  updateDemoBookingNotification,
 } from "@/lib/demo-booking.server";
+import {
+  getDemoBookingEmailFailureReason,
+  sendDemoBookingNotification,
+} from "@/lib/demo-booking-email.server";
 
 export async function POST(request: Request) {
   let body: unknown;
@@ -23,8 +28,34 @@ export async function POST(request: Request) {
   }
 
   try {
-    await createDemoBooking(result.data);
-    return Response.json({ ok: true }, { status: 201 });
+    const booking = await createDemoBooking(result.data);
+    let notificationStatus: "sent" | "failed" = "failed";
+
+    try {
+      const notification = await sendDemoBookingNotification(result.data);
+      notificationStatus = "sent";
+
+      try {
+        await updateDemoBookingNotification(booking.documentId, {
+          status: "sent",
+          messageId: notification.messageId,
+          sentAt: new Date().toISOString(),
+        });
+      } catch {
+        // The booking and email are already complete. Leave the CMS record pending for review.
+      }
+    } catch (error) {
+      try {
+        await updateDemoBookingNotification(booking.documentId, {
+          status: "failed",
+          error: getDemoBookingEmailFailureReason(error),
+        });
+      } catch {
+        // The booking is saved even if the notification status update is unavailable.
+      }
+    }
+
+    return Response.json({ ok: true, notificationStatus }, { status: 201 });
   } catch (error) {
     if (error instanceof DemoBookingConfigurationError) {
       return Response.json({ ok: false, code: "service_unavailable" }, { status: 503 });

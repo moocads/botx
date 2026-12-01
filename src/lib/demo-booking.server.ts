@@ -35,13 +35,36 @@ export type DemoBookingInput = z.infer<typeof demoBookingSchema>;
 export class DemoBookingConfigurationError extends Error {}
 export class DemoBookingServiceError extends Error {}
 
-export async function createDemoBooking(input: DemoBookingInput) {
+const demoBookingResponseSchema = z.object({
+  data: z.object({
+    documentId: z.string().min(1),
+  }),
+});
+
+type NotificationUpdate =
+  | {
+      status: "sent";
+      messageId: string;
+      sentAt: string;
+    }
+  | {
+      status: "failed";
+      error: string;
+    };
+
+function getStrapiConfiguration() {
   const strapiUrl = process.env.STRAPI_URL?.replace(/\/$/, "");
   const apiToken = process.env.STRAPI_API_TOKEN;
 
   if (!strapiUrl || !apiToken) {
     throw new DemoBookingConfigurationError("Demo booking service is not configured.");
   }
+
+  return { apiToken, strapiUrl };
+}
+
+export async function createDemoBooking(input: DemoBookingInput) {
+  const { apiToken, strapiUrl } = getStrapiConfiguration();
 
   const response = await fetch(`${strapiUrl}/api/demo-bookings`, {
     method: "POST",
@@ -68,6 +91,7 @@ export async function createDemoBooking(input: DemoBookingInput) {
         timeZone: DEMO_TIME_ZONE,
         message: input.message || null,
         marketingConsent: input.marketingConsent,
+        notificationStatus: "pending",
       },
     }),
     cache: "no-store",
@@ -75,5 +99,48 @@ export async function createDemoBooking(input: DemoBookingInput) {
 
   if (!response.ok) {
     throw new DemoBookingServiceError("Strapi rejected the demo booking request.");
+  }
+
+  const payload: unknown = await response.json();
+  const result = demoBookingResponseSchema.safeParse(payload);
+
+  if (!result.success) {
+    throw new DemoBookingServiceError("Strapi returned an invalid demo booking response.");
+  }
+
+  return result.data.data;
+}
+
+export async function updateDemoBookingNotification(
+  documentId: string,
+  update: NotificationUpdate,
+) {
+  const { apiToken, strapiUrl } = getStrapiConfiguration();
+  const data = update.status === "sent"
+    ? {
+        notificationStatus: update.status,
+        notificationSentAt: update.sentAt,
+        notificationMessageId: update.messageId,
+        notificationError: null,
+      }
+    : {
+        notificationStatus: update.status,
+        notificationSentAt: null,
+        notificationMessageId: null,
+        notificationError: update.error,
+      };
+
+  const response = await fetch(`${strapiUrl}/api/demo-bookings/${documentId}`, {
+    method: "PUT",
+    headers: {
+      Authorization: `Bearer ${apiToken}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ data }),
+    cache: "no-store",
+  });
+
+  if (!response.ok) {
+    throw new DemoBookingServiceError("Strapi rejected the notification status update.");
   }
 }
