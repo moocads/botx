@@ -8,6 +8,7 @@ import { Section } from "@/components/layout/section";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { buttonVariants } from "@/components/ui/button";
 import { STAGGER_CHILDREN } from "@/lib/motion";
+import { siteConfig } from "@/lib/site-config";
 
 const PRODUCT_KEYS = ["mt1", "cc1", "t300"] as const;
 
@@ -34,7 +35,7 @@ export async function FeaturedProductsSection({ locale }: { locale: Locale }) {
               name={t(`products.${key}.name`)}
               category={t(`products.${key}.category`)}
               description={t(`products.${key}.description`)}
-              href="/#contact"
+              href={siteConfig.bookDemoPath}
               locale={locale}
               linkLabel={t("viewRobot")}
               video={PRODUCT_VIDEO_SOURCES[key]}

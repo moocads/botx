@@ -77,9 +77,13 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
                 </li>
               ))}
               <li>
-                <a href={siteConfig.contactUrl} className="transition-colors hover:text-white">
+                <Link
+                  href={siteConfig.bookDemoPath}
+                  locale={linkLocale}
+                  className="transition-colors hover:text-white"
+                >
                   {common("bookDemo")}
-                </a>
+                </Link>
               </li>
             </ul>
           </nav>

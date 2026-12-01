@@ -2,7 +2,14 @@ import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
 import { siteConfig } from "@/lib/site-config";
 
-const STATIC_ROUTES = ["/", "/about", "/products/et1", "/privacy-policy", "/terms-of-use"];
+const STATIC_ROUTES = [
+  "/",
+  "/about",
+  "/book-demo",
+  "/products/et1",
+  "/privacy-policy",
+  "/terms-of-use",
+];
 
 function localizedUrl(route: string, locale: string) {
   const prefix = locale === routing.defaultLocale ? "" : `/${locale}`;

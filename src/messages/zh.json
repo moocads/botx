@@ -253,6 +253,89 @@
     "title": "准备好让机器人投入工作了吗？",
     "description": "告诉我们你的运营需求，我们会帮助你确定合适的解决方案。"
   },
+  "BookDemo": {
+    "metadata": {
+      "title": "预约演示",
+      "description": "为你的场地与工作流程申请一次两小时的 BOTX 机器人演示。"
+    },
+    "eyebrow": "预约演示",
+    "bannerDescription": "每周七天均可预约两小时专属演示，并根据你的实际运营需求进行准备。",
+    "title": "在真实工作流程中了解合适的机器人。",
+    "description": "告诉我们你的场地和运营需求，我们会围绕你希望自动化的工作准备一次有针对性的演示。",
+    "benefits": {
+      "product": {
+        "title": "匹配实际运营需求的产品",
+        "description": "选择你正在考虑的机器人，并告诉我们希望它完成的工作。"
+      },
+      "duration": {
+        "title": "两小时专注演示",
+        "description": "每次演示预留两小时，用于了解产品能力、工作流程匹配度并解答问题。"
+      },
+      "availability": {
+        "title": "每周七天均可预约",
+        "description": "按照多伦多时间选择期望日期和时段，最终预约时间将由我们的团队确认。"
+      }
+    },
+    "form": {
+      "eyebrow": "演示申请",
+      "title": "安排你的产品演示",
+      "stepCount": "第 {current} 步，共 2 步",
+      "progressLabel": "演示申请进度",
+      "requiredNote": "带星号的项目为必填项。",
+      "contactConsent": "提交此申请即表示你同意 BOTX 与你联系，以安排并确认演示时间。"
+    },
+    "steps": {
+      "personal": "个人信息",
+      "business": "演示信息"
+    },
+    "fields": {
+      "firstName": "名",
+      "lastName": "姓",
+      "email": "工作邮箱",
+      "phone": "联系电话",
+      "phoneHelp": "我们只会使用此号码跟进你的演示申请。",
+      "product": "感兴趣的产品",
+      "company": "公司",
+      "provinceState": "省份 / 州",
+      "industry": "行业",
+      "city": "城市（选填）",
+      "postalCode": "邮政编码（选填）",
+      "primaryUseCase": "主要应用场景",
+      "primaryUseCaseHelp": "请描述任务、场地、工作量、限制条件或预计时间。",
+      "message": "还有其他需要我们了解的信息吗？（选填）",
+      "date": "期望演示日期",
+      "dateHelp": "工作日和周末均可选择。",
+      "timeSlot": "期望的两小时时段",
+      "timeSlotHelp": "所有时间均为多伦多时间。所选时段需经 BOTX 确认后才正式生效。",
+      "marketingConsent": "我希望偶尔收到 BOTX 的产品资讯和更新。"
+    },
+    "placeholders": {
+      "email": "you@company.com",
+      "phone": "+1 416 555 0123",
+      "product": "选择产品",
+      "provinceState": "Ontario",
+      "industry": "例如：酒店或物流",
+      "primaryUseCase": "告诉我们你希望搬运、清洁、配送或养护的工作内容。"
+    },
+    "timeSlots": {
+      "nine": "上午 9:00–11:00",
+      "eleven": "上午 11:00–下午 1:00",
+      "thirteen": "下午 1:00–3:00",
+      "fifteen": "下午 3:00–5:00"
+    },
+    "actions": {
+      "continue": "下一步",
+      "back": "返回",
+      "submit": "提交演示申请",
+      "submitting": "正在提交"
+    },
+    "success": {
+      "title": "演示申请已收到。",
+      "description": "谢谢。BOTX 团队会审核你的信息，并与你联系以确认最终的两小时演示时间。",
+      "another": "提交另一份申请"
+    },
+    "error": "申请提交失败，请检查填写内容后重试。"
+  },
   "Products": {
     "metadata": {
       "title": "产品",

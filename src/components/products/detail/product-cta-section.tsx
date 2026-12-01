@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import { Link } from "@/i18n/navigation";
 import { Reveal } from "@/components/motion/reveal";
 import { Section } from "@/components/layout/section";
 import { buttonVariants } from "@/components/ui/button";
@@ -25,13 +26,13 @@ export function ProductCtaSection({
             </h2>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-white/75">{description}</p>
           </div>
-          <a
-            href={siteConfig.contactUrl}
+          <Link
+            href={siteConfig.bookDemoPath}
             className={buttonVariants({ variant: "light", size: "lg", className: "self-start lg:self-auto" })}
           >
             {bookDemoLabel}
             <ArrowRight aria-hidden="true" />
-          </a>
+          </Link>
         </div>
       </Reveal>
     </Section>

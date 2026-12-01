@@ -7,7 +7,7 @@ export const siteConfig = {
   ogImage: "/images/home-slider/pudu-et-series.jpg",
   gaMeasurementId:
     process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID ?? GA_PLACEHOLDER_ID,
-  contactUrl: "https://botx.ca/contact",
+  bookDemoPath: "/book-demo",
   contact: {
     phoneDisplay: "1888888888",
     phoneHref: "tel:1888888888",

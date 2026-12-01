@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Link } from "@/i18n/navigation";
 import { Container } from "@/components/layout/container";
 import { buttonVariants } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
@@ -50,9 +51,12 @@ export function ProductHeroSection({
             label={watchVideoLabel}
             videoUrl={videoUrl}
           />
-          <a href={siteConfig.contactUrl} className={buttonVariants({ variant: "light", size: "lg" })}>
+          <Link
+            href={siteConfig.bookDemoPath}
+            className={buttonVariants({ variant: "light", size: "lg" })}
+          >
             {bookDemoLabel}
-          </a>
+          </Link>
         </div>
       </Container>
     </section>

@@ -113,12 +113,12 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
                   <Link href={slide.primaryHref} className={buttonVariants({ size: "lg" })}>
                     {slide.primaryLabel}
                   </Link>
-                  <a
-                    href={siteConfig.contactUrl}
+                  <Link
+                    href={siteConfig.bookDemoPath}
                     className={buttonVariants({ variant: "light", size: "lg" })}
                   >
                     {slide.secondaryLabel}
-                  </a>
+                  </Link>
                 </div>
               </div>
             </Container>

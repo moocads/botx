@@ -16,7 +16,7 @@ import { INTRO_CRITICAL_CSS } from "@/lib/intro-critical-css";
 import { siteConfig } from "@/lib/site-config";
 import "../globals.css";
 
-const CLIENT_MESSAGE_NAMESPACES = ["Common", "Nav"] as const;
+const CLIENT_MESSAGE_NAMESPACES = ["BookDemo", "Common", "Nav"] as const;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));

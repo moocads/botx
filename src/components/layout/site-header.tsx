@@ -47,12 +47,13 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
         <div className="flex items-center gap-2">
           <LanguageSwitcher className="hidden md:flex" />
           <ThemeToggle />
-          <a
-            href={siteConfig.contactUrl}
+          <Link
+            href={siteConfig.bookDemoPath}
+            locale={linkLocale}
             className={cn(buttonVariants(), "hidden lg:inline-flex")}
           >
             {t("bookDemo")}
-          </a>
+          </Link>
           <MobileNav />
         </div>
       </Container>

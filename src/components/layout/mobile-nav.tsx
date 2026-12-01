@@ -41,12 +41,13 @@ export function MobileNav() {
               {tNav(item.key)}
             </Link>
           ))}
-          <a
-            href={siteConfig.contactUrl}
+          <Link
+            href={siteConfig.bookDemoPath}
+            onClick={() => setOpen(false)}
             className={buttonVariants({ className: "mt-2", size: "lg" })}
           >
             {t("bookDemo")}
-          </a>
+          </Link>
           <div className="border-t pt-4">
             <LanguageSwitcher className="w-full justify-between" />
           </div>

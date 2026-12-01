@@ -253,6 +253,89 @@
     "title": "Ready to put robots to work?",
     "description": "Tell us about your operation. We will help you identify the right solution."
   },
+  "BookDemo": {
+    "metadata": {
+      "title": "Book a Demo",
+      "description": "Request a two-hour BOTX robot demonstration for your site and workflow."
+    },
+    "eyebrow": "Book a Demo",
+    "bannerDescription": "A focused two-hour demonstration, available seven days a week and tailored to your operation.",
+    "title": "See the right robot in your workflow.",
+    "description": "Tell us about your site and operation. We will prepare a focused demonstration around the work you need to automate.",
+    "benefits": {
+      "product": {
+        "title": "A product matched to your operation",
+        "description": "Choose the robot you are considering and tell us what you need it to do."
+      },
+      "duration": {
+        "title": "A focused two-hour demo",
+        "description": "Each session reserves two hours for product capabilities, workflow fit, and questions."
+      },
+      "availability": {
+        "title": "Available seven days a week",
+        "description": "Select a preferred date and time in Toronto time. Our team will confirm the final appointment."
+      }
+    },
+    "form": {
+      "eyebrow": "Demo request",
+      "title": "Plan your demonstration",
+      "stepCount": "Step {current} of 2",
+      "progressLabel": "Demo request progress",
+      "requiredNote": "Fields marked with an asterisk are required.",
+      "contactConsent": "By submitting this request, you agree that BOTX may contact you to arrange and confirm the demonstration."
+    },
+    "steps": {
+      "personal": "Your details",
+      "business": "Demo details"
+    },
+    "fields": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "email": "Work email",
+      "phone": "Phone",
+      "phoneHelp": "We will use this number only to follow up on your request.",
+      "product": "Product of interest",
+      "company": "Company",
+      "provinceState": "Province / State",
+      "industry": "Industry",
+      "city": "City (optional)",
+      "postalCode": "Postal code (optional)",
+      "primaryUseCase": "Primary use case",
+      "primaryUseCaseHelp": "Describe the task, site, workload, constraints, or timeline.",
+      "message": "Anything else we should know? (optional)",
+      "date": "Preferred demo date",
+      "dateHelp": "Weekday and weekend dates are available.",
+      "timeSlot": "Preferred two-hour time slot",
+      "timeSlotHelp": "All times are shown in Toronto time. Your selection is a request until confirmed by BOTX.",
+      "marketingConsent": "I would like to receive occasional product news and updates from BOTX."
+    },
+    "placeholders": {
+      "email": "you@company.com",
+      "phone": "+1 416 555 0123",
+      "product": "Select a product",
+      "provinceState": "Ontario",
+      "industry": "e.g. Hospitality or Logistics",
+      "primaryUseCase": "Tell us what you want to move, clean, deliver, or maintain."
+    },
+    "timeSlots": {
+      "nine": "9:00 AM–11:00 AM",
+      "eleven": "11:00 AM–1:00 PM",
+      "thirteen": "1:00 PM–3:00 PM",
+      "fifteen": "3:00 PM–5:00 PM"
+    },
+    "actions": {
+      "continue": "Continue",
+      "back": "Back",
+      "submit": "Request my demo",
+      "submitting": "Sending request"
+    },
+    "success": {
+      "title": "Your demo request is in.",
+      "description": "Thank you. The BOTX team will review your details and contact you to confirm the final two-hour appointment.",
+      "another": "Submit another request"
+    },
+    "error": "We could not submit your request. Please check your details and try again."
+  },
   "Products": {
     "metadata": {
       "title": "Products",

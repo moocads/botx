@@ -1,5 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
+import { Link } from "@/i18n/navigation";
+import { routing } from "@/i18n/routing";
 import { Section } from "@/components/layout/section";
 import { Reveal } from "@/components/motion/reveal";
 import { buttonVariants } from "@/components/ui/button";
@@ -22,13 +24,14 @@ export async function AboutCareSection({ locale }: { locale: Locale }) {
             </h2>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-white/75">{t("description")}</p>
           </div>
-          <a
-            href={siteConfig.contactUrl}
+          <Link
+            href={siteConfig.bookDemoPath}
+            locale={locale === routing.defaultLocale ? undefined : locale}
             className={buttonVariants({ variant: "light", size: "lg", className: "self-start lg:self-auto" })}
           >
             {t("cta")}
             <ArrowRight aria-hidden="true" />
-          </a>
+          </Link>
         </div>
       </Reveal>
     </Section>

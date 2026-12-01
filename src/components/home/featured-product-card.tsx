@@ -6,7 +6,7 @@ type FeaturedProductCardProps = {
   name: string;
   category: string;
   description: string;
-  href: "/#contact";
+  href: "/book-demo";
   locale: Locale;
   linkLabel: string;
   video: string;

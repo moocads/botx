@@ -4,6 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import { Reveal } from "@/components/motion/reveal";
 import { Section } from "@/components/layout/section";
+import { siteConfig } from "@/lib/site-config";
 
 const SERVICES: { key: "selection" | "deployment" | "support"; icon: LucideIcon }[] = [
   { key: "selection", icon: BadgeCheck },
@@ -23,7 +24,7 @@ export async function WhyBotxSection({ locale }: { locale: Locale }) {
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-8 text-muted-foreground">{t("description")}</p>
           <Link
-            href="/#contact"
+            href={siteConfig.bookDemoPath}
             locale={locale === routing.defaultLocale ? undefined : locale}
             className="mt-8 inline-flex items-center gap-2 font-medium text-primary"
           >
