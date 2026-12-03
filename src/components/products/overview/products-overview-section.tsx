@@ -25,15 +25,27 @@ type ProductId =
   | "cc1Pro";
 
 interface ProductOverview {
-  href?: "/products/et1";
+  href?: "/products/gt7" | "/products/gt5" | "/products/gt3" | "/products/et1";
   id: ProductId;
   image: string;
 }
 
 const PRODUCTS: ProductOverview[] = [
-  { id: "gt7", image: "https://cdn.pudutech.com/nav_product_GT_7_92ade305c7.png" },
-  { id: "gt5", image: "https://cdn.pudutech.com/nav_product_GT_5_e79d4bbe68.png" },
-  { id: "gt3", image: "https://cdn.pudutech.com/nav_product_GT_3_40172b6e41.png" },
+  {
+    id: "gt7",
+    image: "https://cdn.pudutech.com/nav_product_GT_7_92ade305c7.png",
+    href: "/products/gt7",
+  },
+  {
+    id: "gt5",
+    image: "https://cdn.pudutech.com/nav_product_GT_5_e79d4bbe68.png",
+    href: "/products/gt5",
+  },
+  {
+    id: "gt3",
+    image: "https://cdn.pudutech.com/nav_product_GT_3_40172b6e41.png",
+    href: "/products/gt3",
+  },
   {
     id: "mp2000",
     image: "https://cdn.pudutech.com/nav_product_PUDU_MP_2000_a38b87e9ee.png",

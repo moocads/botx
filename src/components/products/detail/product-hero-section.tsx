@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import { Link } from "@/i18n/navigation";
 import { Container } from "@/components/layout/container";
 import { buttonVariants } from "@/components/ui/button";
@@ -12,6 +12,7 @@ type ProductHeroSectionProps = {
   image: string;
   imageAlt: string;
   lead: string;
+  mobileImage?: string;
   title: string;
   videoUrl: string;
   watchVideoLabel: string;
@@ -24,27 +25,61 @@ export function ProductHeroSection({
   image,
   imageAlt,
   lead,
+  mobileImage,
   title,
   videoUrl,
   watchVideoLabel,
 }: ProductHeroSectionProps) {
+  const responsiveHero = mobileImage
+    ? {
+        desktop: getImageProps({
+          alt: imageAlt,
+          height: 1080,
+          sizes: "100vw",
+          src: image,
+          width: 1920,
+        }).props.srcSet,
+        mobile: getImageProps({
+          alt: imageAlt,
+          height: 1334,
+          sizes: "100vw",
+          src: mobileImage,
+          width: 750,
+        }).props,
+      }
+    : null;
+
   return (
     <section className="relative grid min-h-[calc(100dvh-4rem)] items-center overflow-hidden bg-brand-950 text-white">
-      <Image
-        alt={imageAlt}
-        fill
-        preload
-        sizes="100vw"
-        src={image}
-        className="object-cover object-center"
-      />
+      {responsiveHero ? (
+        <picture className="absolute inset-0">
+          <source media="(min-width: 640px)" srcSet={responsiveHero.desktop} />
+          <img
+            {...responsiveHero.mobile}
+            alt={imageAlt}
+            fetchPriority="high"
+            className="size-full object-cover object-center"
+          />
+        </picture>
+      ) : (
+        <Image
+          alt={imageAlt}
+          fill
+          preload
+          sizes="100vw"
+          src={image}
+          className="object-cover object-center"
+        />
+      )}
       <div className="absolute inset-0 bg-neutral-950/55" />
       <Container className="relative z-10 py-16 text-center">
         <p className="mb-4 text-sm font-semibold tracking-widest uppercase">{eyebrow}</p>
         <h1 className="text-6xl font-bold tracking-tighter text-balance sm:text-5xl lg:text-5xl">
           {title}
         </h1>
-        <p className="mx-auto mt-6 max-w-xl text-xl leading-8 text-white/85">{lead}</p>
+        {lead ? (
+          <p className="mx-auto mt-6 max-w-xl text-xl leading-8 text-white/85">{lead}</p>
+        ) : null}
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <ProductWatchVideoButton
             closeLabel={closeVideoLabel}

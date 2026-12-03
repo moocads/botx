@@ -6,7 +6,7 @@ import type { Locale } from "@/i18n/routing";
 interface ProductCardProps {
   category: string;
   description: string;
-  href?: "/products/et1";
+  href?: "/products/gt7" | "/products/gt5" | "/products/gt3" | "/products/et1";
   image: string;
   imageAlt: string;
   linkLabel?: string;

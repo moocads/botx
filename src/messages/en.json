@@ -2,6 +2,12 @@
   "Metadata": {
     "title": "BotX Robotics | Commercial Service Robots",
     "description": "Commercial service robots for cleaning, delivery, industrial, and groundskeeping applications.",
+    "gt7Title": "PUDU GT7",
+    "gt7Description": "Explore the PUDU GT7 precision-cut robotic reel mower, available with deployment and support from BotX Robotics.",
+    "gt5Title": "PUDU GT5",
+    "gt5Description": "Explore the PUDU GT5 commercial robotic mower, available with deployment and support from BotX Robotics.",
+    "gt3Title": "PUDU GT3",
+    "gt3Description": "Explore the PUDU GT3 commercial compact robotic mower, available with deployment and support from BotX Robotics.",
     "et1Title": "PUDU ET1",
     "et1Description": "Explore the PUDU ET1 AI-native compact scrubber-dryer robot, available with deployment and support from BotX Robotics."
   },
@@ -457,6 +463,509 @@
         "imageAlt": "PUDU CC1 Pro autonomous commercial cleaning robot"
       }
     }
+  },
+  "Gt7": {
+    "hero": {
+      "eyebrow": "Precision-Cut Robotic Reel Mower",
+      "title": "PUDU GT7",
+      "lead": "",
+      "watchVideo": "Watch Video",
+      "video": "https://cdn.pudutech.com/PUDU_GT_7_EN_1080_P_24d21e241a.mp4",
+      "imageAlt": "PUDU GT7 precision-cut robotic reel mower on a sports field"
+    },
+    "highlights": [
+      {
+        "title": "Multi-sensor Fusion & Precision Positioning",
+        "icon": "https://cdn.pudutech.com/S2_1_eef66d6adf.svg"
+      },
+      {
+        "title": "Precision Mowing & Advanced Pattern Control",
+        "icon": "https://cdn.pudutech.com/S2_2_967f87a075.svg"
+      },
+      {
+        "title": "Autonomous Cross-Zone Transit",
+        "icon": "https://cdn.pudutech.com/S2_3_d84782694d.svg"
+      },
+      {
+        "title": "Broad Coverage, Tight-Space Agility",
+        "icon": "https://cdn.pudutech.com/S2_4_e4aadc9f96.svg"
+      },
+      {
+        "title": "4WD Traction, Conquer Uneven Turf",
+        "icon": "https://cdn.pudutech.com/S2_5_9e32fe3760.svg"
+      },
+      {
+        "title": "Extended Run-time",
+        "icon": "https://cdn.pudutech.com/S2_6_27af99968f.svg"
+      },
+      {
+        "title": "Low-Noise Electric Operation",
+        "icon": "https://cdn.pudutech.com/S2_7_c146c2ab6b.svg"
+      },
+      {
+        "title": "Contour-Following Floating Cutting Units",
+        "icon": "https://cdn.pudutech.com/S2_8_8346545243.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "Multi-sensor Fusion & Precision Positioning",
+        "description": "By merging RTK, LiDAR, and vision systems, the GT7 delivers pinpoint positioning and stable navigation. Its ±2.5 cm RTK accuracy ensures flawless consistency, unlocking fully automated, hands-free operation for every single task.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_ec9fbe7bd7.webp",
+          "alt": "PUDU GT7 using multi-sensor fusion and precision positioning"
+        }
+      },
+      {
+        "title": "Precision Mowing & Advanced Pattern Control",
+        "description": "The GT7 supports advanced configurations for cutting angles, directional rotation, and lane offsets. This enables automated path planning, allowing the GT7 to deliver immaculate, professional-grade turf striping that meets the strict standards of professional athletic fields.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S4_c88937d4df.mp4",
+          "alt": "PUDU GT7 precision mowing and pattern control"
+        }
+      },
+      {
+        "title": "Autonomous Cross-Zone Transit",
+        "description": "The GT7 moves seamlessly between different pitches or turf zones along pre-mapped internal routes. Eliminating any need for manual relocation, the GT7 automatically transits and resumes mowing upon arrival, letting a single unit cover multiple sports fields effortlessly.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_4ec29a7468.webp",
+          "alt": "PUDU GT7 moving autonomously between turf zones"
+        }
+      },
+      {
+        "title": "Broad Coverage, Tight-Space Agility",
+        "description": "With a wide 62-inch triplex cutting unit, the GT7 perfectly pairs massive cutting efficiency with tight-space agility. The GT7 glides through narrow, twisting paths effortlessly, ensuring seamless coverage across complex sports field layouts.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S6_1_492d34d588.mp4",
+          "alt": "PUDU GT7 combining wide coverage with tight-space agility"
+        }
+      },
+      {
+        "title": "4WD Traction, Conquer Uneven Turf",
+        "description": "Built with a robust 4WD system and a 30° climbing capability, the GT7 maintains dependable traction across steep slopes and rolling terrain to eliminate tire slippage and ensure full-field autonomous coverage.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_2_d9669bf24a.webp",
+          "alt": "PUDU GT7 four-wheel-drive traction on uneven turf"
+        }
+      },
+      {
+        "title": "Low-Noise Electric Operation",
+        "description": "An all-electric chassis ensures quiet runtime, while disabling the suction motor in non-collection mode allows near-silent operation. This enables the GT7 to mow during early mornings, evenings, and active facility hours without disruption.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_86a5a00b14.webp",
+          "alt": "PUDU GT7 operating quietly on a sports field"
+        }
+      },
+      {
+        "title": "Extended Run-time",
+        "description": "The GT7 powers through up to 12 hours of continuous operation, covering up to 17 acres on a single charge (in non-collection mode). This extended run-time ensures the GT7 satisfies large-scale workflows without mid-day charging disruptions.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_9bc3dc5fe8.webp",
+          "alt": "PUDU GT7 extended runtime and coverage"
+        },
+        "stats": [
+          {
+            "value": "12 hours",
+            "label": "Maximum Runtime"
+          },
+          {
+            "value": "17 acres",
+            "label": "Maximum Coverage Area"
+          }
+        ]
+      },
+      {
+        "title": "Dual-Mode Flexibility",
+        "description": "The GT7 offers dual-mode capability, supporting standard mowing or active grass collection depending on turf conditions. During collection, it features bin-full detection and automatic task resumption to minimize human intervention.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S9_157ef77427.mp4",
+          "alt": "PUDU GT7 standard mowing and active grass collection modes"
+        }
+      },
+      {
+        "title": "Boosted Vacuum Collection",
+        "description": "A dual-fan vacuum system instantly pulls grass clippings, fallen leaves, and light debris into a large hopper. This powerful suction leaves behind a spotless sports field in a single pass.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S10_c8a3ee345e.mp4",
+          "alt": "PUDU GT7 boosted vacuum collection system"
+        }
+      },
+      {
+        "title": "Contour-Following Floating Cutting Units",
+        "description": "The GT7 features three independently floating cutting units that closely track ground contours. This articulated suspension ensures an ultra-consistent height-of-cut (HOC), delivering uniform cut quality even across highly undulating sports turf.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S11_ce593ad114.mp4",
+          "alt": "PUDU GT7 contour-following floating cutting units"
+        }
+      },
+      {
+        "title": "360° Omnidirectional Awareness",
+        "description": "By fusing surround-view RGB, RGBD, ultrasonic sensors, and LiDAR, the GT7 maintains continuous spatial awareness of its surrounding environment. This comprehensive perception guarantees absolute operational safety across open facilities.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S12_1_e097f84cc9.mp4",
+          "alt": "PUDU GT7 360-degree omnidirectional awareness"
+        }
+      },
+      {
+        "title": "Adaptive Obstacle Avoidance",
+        "description": "The GT7 leverages multi-sensor data and AI vision algorithms to instantly recognize turf boundaries, pedestrians, and vehicles. The GT7 intelligently executes stop, wait, or bypass protocols to guarantee safety in unpredictable environments.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_2_9840061ea0.webp",
+          "alt": "PUDU GT7 detecting and avoiding obstacles"
+        }
+      },
+      {
+        "title": "Remote Fleet Management",
+        "description": "The GT7 lets managers track live location, task progress, and system health from anywhere. Instant error notifications minimize the need for manual on-site checkups, significantly optimizing operational efficiency.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_3_e453731acc.webp",
+          "alt": "PUDU GT7 remote fleet management interface"
+        }
+      },
+      {
+        "title": "Toolless Dial-In Height Adjustment",
+        "description": "The GT7 features a streamlined adjustment knob for quick Height-of-Cut (HOC) selection. This design allows operators to change cutting heights in minutes without tools, simplifying the daily setup.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S13_75f02cad9e.webp",
+          "alt": "PUDU GT7 toolless height-of-cut adjustment"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "Product Overview",
+      "description": "",
+      "imageAlt": "PUDU GT7 product view",
+      "caption": "PUDU GT7 product specifications",
+      "rows": [
+        ["Dimensions (L×W×H)", "1950x1600x1400 mm / 76.8 × 63.0 × 55.1 in; 1950x1500x1400 mm / 76.8 × 59.1 × 55.1 in (lifted)"],
+        ["Weight (with batteries)", "900 kg / 1984 lb"],
+        ["Mowing Rate", "2 acre/h; 8000 ㎡/h"],
+        ["Width of Cut", "62 in / 1600 mm"],
+        ["Blades per Reel", "8 or 11"],
+        ["Height of Cut (HOC)", "5 ~ 50 mm / 0.197~1.97 in"],
+        ["Max Mowing Speed", "11 km/h / 6.7 mph / 3 m/s"],
+        ["Battery Capacity", "26 kWh"],
+        ["Runtime", "10~12 h"],
+        ["Area per Full Charge", "70000 ㎡ / 17 acres / 7 ha"],
+        ["Charging Time", "Standard Charging: 8 h (3 kW); Optional Fast Charging: 4 h (6 kW)"],
+        ["Max Slope – Mowing", "30°"]
+      ]
+    },
+    "cta": {
+      "title": "See how GT7 fits your groundskeeping operation.",
+      "description": "Talk with BotX about field conditions, coverage goals, mowing requirements, and deployment planning."
+    },
+    "videoFallback": "Your browser does not support embedded video."
+  },
+  "Gt5": {
+    "hero": {
+      "eyebrow": "Commercial Robotic Mower",
+      "title": "PUDU GT5",
+      "lead": "",
+      "watchVideo": "Watch Video",
+      "video": "https://cdn.pudutech.com/PUDU_GT_5_EN_1080p_bda11133cc.mp4",
+      "imageAlt": "PUDU GT5 commercial robotic mower on turf"
+    },
+    "highlights": [
+      {
+        "title": "One-Pass Cutting & Collection",
+        "icon": "https://cdn.pudutech.com/S2_1_03f592e3f6.svg"
+      },
+      {
+        "title": "Auto-Dump & Task Resumption",
+        "icon": "https://cdn.pudutech.com/S2_2_9e7368d393.svg"
+      },
+      {
+        "title": "Extended Run-time",
+        "icon": "https://cdn.pudutech.com/S2_3_0fe886cf4f.svg"
+      },
+      {
+        "title": "Auto Mapping & Rapid Deployment",
+        "icon": "https://cdn.pudutech.com/S2_4_5c22583d5a.svg"
+      },
+      {
+        "title": "Autonomous Cross-Zone Transit",
+        "icon": "https://cdn.pudutech.com/S2_5_a16696c4a1.svg"
+      },
+      {
+        "title": "360° Omnidirectional Awareness",
+        "icon": "https://cdn.pudutech.com/S2_6_02b9063adb.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "One-Pass Cutting & Collection",
+        "description": "The GT5 cuts, vacuums, and collects grass clippings, fallen leaves, and light turf debris simultaneously during large-scale rotary mowing. This continuous system leaves behind a spotless field, completely eliminating the need for secondary cleanups or follow-up crews.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_b592761d1a.webp",
+          "alt": "PUDU GT5 cutting and collecting in one pass"
+        }
+      },
+      {
+        "title": "Auto-Dump & Task Resumption",
+        "description": "The GT5 autonomously transits to empty its hopper when full, then returns precisely to the breakpoint to continue its task. This built-in feature ensures seamless performance without requiring operator intervention.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S4_f7523e2299.webp",
+          "alt": "PUDU GT5 automatically dumping and resuming its task"
+        }
+      },
+      {
+        "title": "Extended Run-time",
+        "description": "The GT5 powers through up to 10 hours of continuous operation, covering up to 16 acres on a single charge. This extended run-time ensures the GT5 satisfies large-scale workflows without mid-day charging disruptions.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_42508be632.webp",
+          "alt": "PUDU GT5 extended runtime and coverage"
+        }
+      },
+      {
+        "title": "60-Inch Wide-area Mowing",
+        "description": "Equipped with a rugged 60-inch rotary cutting deck, the GT5 clocks a target efficiency of 2 acres per hour. This wide cut drastically increases acreage coverage and speeds up daily workflows.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_9902f0749a.webp",
+          "alt": "PUDU GT5 60-inch wide-area mowing deck"
+        }
+      },
+      {
+        "title": "Autonomous Cross-Zone Transit",
+        "description": "The GT5 moves seamlessly between different pitches or turf zones along pre-mapped internal routes. Eliminating the need for manual handling, the GT5 automatically transits and resumes mowing upon arrival to effortlessly cover multiple fields.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_be2e5b33f5.webp",
+          "alt": "PUDU GT5 moving autonomously between turf zones"
+        }
+      },
+      {
+        "title": "Auto Mapping & Rapid Deployment",
+        "description": "The GT5 autonomously explores the field to generate precision operational maps. Combined with online or satellite imagery to geofence target areas, it eliminates manual perimeter mapping to start cutting on new sites instantly.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_c1104c07da.webp",
+          "alt": "PUDU GT5 automatically mapping a field"
+        }
+      },
+      {
+        "title": "Precision Tracking & Edge Trim.",
+        "description": "High-precision positioning keeps the GT5 on a stable path to mow within 5 cm of edges. This minimizes uncut borders and guarantees a completely uniform finish across the field.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S9_8f9feb92fe.webp",
+          "alt": "PUDU GT5 precision tracking and edge trimming"
+        }
+      },
+      {
+        "title": "360° Omnidirectional Awareness",
+        "description": "By fusing surround-view RGB, RGBD, and LiDAR, the GT5 maintains continuous spatial awareness of its surrounding environment. This comprehensive perception guarantees absolute operational safety across open facilities.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S10_1_e62cdb7111.webp",
+          "alt": "PUDU GT5 360-degree omnidirectional awareness"
+        }
+      },
+      {
+        "title": "Adaptive Obstacle Avoidance",
+        "description": "The GT5 instantly recognizes pedestrians, vehicles, and assets like hoses or light poles. Based on risk levels, it automatically slows down, bypasses, or stops to eliminate collision risks on public turf.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S10_2_5b07b069a8.webp",
+          "alt": "PUDU GT5 detecting and avoiding obstacles"
+        }
+      },
+      {
+        "title": "Active Anti-Fall Protection",
+        "description": "Instantly detects dangerous drop-offs including water shorelines, steps, and steep embankments. Combined with digital no-go zones, the system reroutes or brakes to eliminate runoff and rollover risks.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S11_2970361930.webp",
+          "alt": "PUDU GT5 active anti-fall protection"
+        }
+      },
+      {
+        "title": "All-Metal Chassis & IP66 Protection",
+        "description": "Built with an all-metal, chassis, the GT5 withstands heavy daily commercial wear. A separate IP66 weather-resistance rating ensures the internal components remain completely protected against rain and moisture.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_c7b14bf19c.webp",
+          "alt": "PUDU GT5 all-metal chassis and IP66 protection"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "Product Overview",
+      "description": "",
+      "imageAlt": "PUDU GT5 product view",
+      "caption": "PUDU GT5 product specifications",
+      "rows": [
+        ["Dimensions (L×W×H)", "1910 × 1586 × 1293 mm / 75.2 x 62.44 x 50.91 in"],
+        ["Weight (with batteries)", "850 kg / 1873.93 lb"],
+        ["Width of Cut", "60 in（1.52 m）"],
+        ["Height of Cut", "26 mm~15 2 mm / 1 in ~ 6 in"],
+        ["Mowing Rate", "2 acre/h / 8000 ㎡/h"],
+        ["Max Mowing Speed", "11 km/h / 6.7 mph / 3 m/s"],
+        ["Max Slope – Mowing", "20°"],
+        ["Battery Capacity", "26 kWh"],
+        ["Runtime", "8~10 h"],
+        ["Area per Full Charge", "65000 ㎡/ 16 acres / 6.5 ha"],
+        ["Charging Time", "Standard Charging: 8 h (3 kW); Optional Fast Charging: 4 h (6 kW)"]
+      ]
+    },
+    "cta": {
+      "title": "See how GT5 fits your groundskeeping operation.",
+      "description": "Talk with BotX about field conditions, coverage goals, mowing requirements, and deployment planning."
+    },
+    "videoFallback": "Your browser does not support embedded video."
+  },
+  "Gt3": {
+    "hero": {
+      "eyebrow": "Commercial Compact Robotic Mower",
+      "title": "PUDU GT3",
+      "lead": "",
+      "watchVideo": "Watch Video",
+      "video": "https://cdn.pudutech.com/PUDU_GT_3_EN_1080_P_05580a2b43.mp4",
+      "imageAlt": "PUDU GT3 commercial compact robotic mower on turf"
+    },
+    "highlights": [
+      {
+        "title": "One-Pass Cutting & Collection",
+        "icon": "https://cdn.pudutech.com/S2_1_2a159773a5.svg"
+      },
+      {
+        "title": "Mowing & Sweeping",
+        "icon": "https://cdn.pudutech.com/S2_2_6f395fbaaf.svg"
+      },
+      {
+        "title": "Auto-Dump & Task Resumption",
+        "icon": "https://cdn.pudutech.com/S2_3_b07704513b.svg"
+      },
+      {
+        "title": "Auto Mapping & Border Recognition",
+        "icon": "https://cdn.pudutech.com/S2_4_183d41dc39.svg"
+      },
+      {
+        "title": "Autonomous Cross-Zone Transit",
+        "icon": "https://cdn.pudutech.com/S2_5_694e8d9517.svg"
+      },
+      {
+        "title": "Ultimate Edge Sweeping",
+        "icon": "https://cdn.pudutech.com/S2_6_4ac9ba857f.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "One-Pass Cutting & Collection",
+        "description": "The GT3 cuts, vacuums, and collects grass clippings, fallen leaves, and light turf debris simultaneously during large-scale rotary mowing. This continuous system leaves behind a spotless field, completely eliminating the need for secondary cleanups or follow-up crews.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_9a91ecea8c.webp",
+          "alt": "PUDU GT3 cutting and collecting in one pass"
+        }
+      },
+      {
+        "title": "Mowing & Sweeping",
+        "description": "The GT3 handles both mowing and sweeping. Disabling the blades turns the machine into a walkway cleaner, keeping your asset productive all year round.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S4_c60403abec.webp",
+          "alt": "PUDU GT3 mowing and sweeping"
+        }
+      },
+      {
+        "title": "Auto-Dump & Task Resumption",
+        "description": "The GT3 autonomously transits to empty its hopper when full, then returns precisely to the breakpoint to continue its task. This built-in feature ensures seamless performance without requiring operator intervention.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_ea441dba46.webp",
+          "alt": "PUDU GT3 automatically dumping and resuming its task"
+        }
+      },
+      {
+        "title": "Auto Mapping & Border Recognition",
+        "description": "The GT3 generates a precise map after completing a single autonomous lap, automatically detecting the boundaries between turf and paved surfaces. This saved layout supports manual editing for custom no-go zones and transit pathways.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_1_473f4e2e83.webp",
+          "alt": "PUDU GT3 automatic mapping and border recognition"
+        }
+      },
+      {
+        "title": "Autonomous Cross-Zone Transit",
+        "description": "The GT3 moves seamlessly between different pitches or turf zones along pre-mapped routes. Eliminating the need for manual handling, the GT3 automatically transits and resumes mowing upon arrival to effortlessly cover multiple fields.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_2_f9a9595ed5.webp",
+          "alt": "PUDU GT3 moving autonomously between turf zones"
+        }
+      },
+      {
+        "title": "Ultimate Edge Sweeping",
+        "description": "Equipped with dual sweeping brushes, the GT3 sweeps edge leaves and debris towards the vacuum intake. This design improves border cleanup and reduces manual touch-ups.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_3_1c7f4aab79.webp",
+          "alt": "PUDU GT3 dual-brush edge sweeping"
+        }
+      },
+      {
+        "title": "Adaptive Obstacle Avoidance",
+        "description": "The GT3 instantly recognizes pedestrians, vehicles, and assets like hoses or light poles. Based on risk levels, it automatically slows down, bypasses, or stops to eliminate collision risks on public turf.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_8eba56fc74.webp",
+          "alt": "PUDU GT3 detecting and avoiding obstacles"
+        }
+      },
+      {
+        "title": "IP66 Protection & Multi-Layered Safety",
+        "description": "Built with IP66 weatherproofing to handle dust, water spray, and routine washing, the GT3 incorporates comprehensive safety mechanisms—featuring emergency stops, blade interlocks, lift/tilt automatic braking, and indicator lights.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_f4232fdf46.webp",
+          "alt": "PUDU GT3 IP66 protection and multi-layered safety systems"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "Product Overview",
+      "description": "",
+      "imageAlt": "PUDU GT3 product view",
+      "caption": "PUDU GT3 product specifications",
+      "rows": [
+        ["Dimensions (L×W×H)", "1602 x 946.6 x 1203 mm / 63 x 37.3 x 47.4 in"],
+        ["Weight (with batteries)", "450 kg / 992 lb"],
+        ["Width of Cut", "36 in / 914.4 mm"],
+        ["Height of Cut", "26~114 mm / 1~4.5 in"],
+        ["Max Mowing Speed", "11 km/h / 6.7 mph / 3 m/s"],
+        ["Battery Capacity", "13 kWh"],
+        ["Runtime", "4~6 h"],
+        ["Area per Full Charge", "20000 ㎡ / 5 acres / 2 ha"],
+        ["Charging Time", "Standard: 4 h (3kW); Fast: 2h (6kW) Optional"]
+      ]
+    },
+    "cta": {
+      "title": "See how GT3 fits your groundskeeping operation.",
+      "description": "Talk with BotX about field conditions, coverage goals, mowing requirements, and deployment planning."
+    },
+    "videoFallback": "Your browser does not support embedded video."
   },
   "Et1": {
     "hero": {

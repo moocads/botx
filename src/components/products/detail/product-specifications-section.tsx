@@ -27,9 +27,15 @@ export function ProductSpecificationsSection({
       <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16">
         <Reveal direction="left">
           <div>
-            <p className="mb-3 text-sm font-semibold tracking-widest text-primary uppercase">{label}</p>
+            {label ? (
+              <p className="mb-3 text-sm font-semibold tracking-widest text-primary uppercase">
+                {label}
+              </p>
+            ) : null}
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">{title}</h2>
-            <p className="mt-6 text-lg leading-8 text-muted-foreground">{description}</p>
+            {description ? (
+              <p className="mt-6 text-lg leading-8 text-muted-foreground">{description}</p>
+            ) : null}
             <div className="relative mt-8 aspect-square max-w-md">
               <Image
                 alt={imageAlt}

@@ -2,6 +2,12 @@
   "Metadata": {
     "title": "BotX Robotics | 商用服务机器人",
     "description": "面向清洁、配送、工业运输和场地养护场景的商用服务机器人解决方案。",
+    "gt7Title": "PUDU GT7",
+    "gt7Description": "了解 PUDU GT7 精密剪切滚刀式机器人割草机，以及 BotX Robotics 提供的部署与支持服务。",
+    "gt5Title": "PUDU GT5",
+    "gt5Description": "了解 PUDU GT5 商用机器人割草机，以及 BotX Robotics 提供的部署与支持服务。",
+    "gt3Title": "PUDU GT3",
+    "gt3Description": "了解 PUDU GT3 商用紧凑型机器人割草机，以及 BotX Robotics 提供的部署与支持服务。",
     "et1Title": "PUDU ET1",
     "et1Description": "了解 PUDU ET1 AI 原生紧凑型洗地机器人，以及 BotX Robotics 提供的部署与支持服务。"
   },
@@ -457,6 +463,509 @@
         "imageAlt": "PUDU CC1 Pro 自主商用清洁机器人"
       }
     }
+  },
+  "Gt7": {
+    "hero": {
+      "eyebrow": "精密剪切滚刀式机器人割草机",
+      "title": "PUDU GT7",
+      "lead": "",
+      "watchVideo": "观看视频",
+      "video": "https://cdn.pudutech.com/PUDU_GT_7_EN_1080_P_24d21e241a.mp4",
+      "imageAlt": "运动场上的 PUDU GT7 精密剪切滚刀式机器人割草机"
+    },
+    "highlights": [
+      {
+        "title": "多传感器融合与精准定位",
+        "icon": "https://cdn.pudutech.com/S2_1_eef66d6adf.svg"
+      },
+      {
+        "title": "精准修剪与高级纹理控制",
+        "icon": "https://cdn.pudutech.com/S2_2_967f87a075.svg"
+      },
+      {
+        "title": "自主跨区域通行",
+        "icon": "https://cdn.pudutech.com/S2_3_d84782694d.svg"
+      },
+      {
+        "title": "大范围覆盖，狭窄空间灵活通行",
+        "icon": "https://cdn.pudutech.com/S2_4_e4aadc9f96.svg"
+      },
+      {
+        "title": "四轮驱动，征服起伏草地",
+        "icon": "https://cdn.pudutech.com/S2_5_9e32fe3760.svg"
+      },
+      {
+        "title": "长续航运行",
+        "icon": "https://cdn.pudutech.com/S2_6_27af99968f.svg"
+      },
+      {
+        "title": "低噪音电动作业",
+        "icon": "https://cdn.pudutech.com/S2_7_c146c2ab6b.svg"
+      },
+      {
+        "title": "随地形浮动的剪草单元",
+        "icon": "https://cdn.pudutech.com/S2_8_8346545243.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "多传感器融合与精准定位",
+        "description": "通过融合 RTK、LiDAR 与视觉系统，GT7 可实现精准定位和稳定导航。其 ±2.5 cm 的 RTK 精度确保作业始终保持高度一致，使每项任务都能实现全自动、免人工操作。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_ec9fbe7bd7.webp",
+          "alt": "PUDU GT7 使用多传感器融合与精准定位"
+        }
+      },
+      {
+        "title": "精准修剪与高级纹理控制",
+        "description": "GT7 支持剪草角度、方向旋转和作业道偏移等高级配置。这让系统能够自动规划路径，形成整洁、专业级的草坪条纹，满足专业运动场的严格标准。",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S4_c88937d4df.mp4",
+          "alt": "PUDU GT7 精准修剪与纹理控制"
+        }
+      },
+      {
+        "title": "自主跨区域通行",
+        "description": "GT7 可沿预先绘制的内部路线，在不同球场或草地区域之间顺畅移动。无需人工转运，GT7 到达后会自动恢复剪草任务，使一台设备即可轻松覆盖多个运动场。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_4ec29a7468.webp",
+          "alt": "PUDU GT7 在不同草地区域之间自主移动"
+        }
+      },
+      {
+        "title": "大范围覆盖，狭窄空间灵活通行",
+        "description": "GT7 配备宽达 62 英寸的三联剪草单元，将大面积剪草效率与狭窄空间灵活性完美结合。GT7 可轻松穿过狭窄、曲折的路径，确保复杂运动场布局也能得到连续完整的覆盖。",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S6_1_492d34d588.mp4",
+          "alt": "PUDU GT7 兼顾大范围覆盖与狭窄空间灵活性"
+        }
+      },
+      {
+        "title": "四轮驱动，征服起伏草地",
+        "description": "GT7 采用坚固的四轮驱动系统，并具备 30° 爬坡能力，可在陡坡和起伏地形上保持可靠牵引力，避免轮胎打滑，实现全场自主覆盖。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_2_d9669bf24a.webp",
+          "alt": "PUDU GT7 在起伏草地上的四轮驱动牵引力"
+        }
+      },
+      {
+        "title": "低噪音电动作业",
+        "description": "全电动底盘确保安静运行；在非收集模式下关闭吸力电机后，可实现近乎无声的作业。因此，GT7 能在清晨、傍晚以及设施正常开放时段进行剪草，而不会造成干扰。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_86a5a00b14.webp",
+          "alt": "PUDU GT7 在运动场上低噪音作业"
+        }
+      },
+      {
+        "title": "长续航运行",
+        "description": "GT7 单次充电最多可连续运行 12 小时，并覆盖最多 17 英亩的区域（非收集模式）。更长的续航时间让 GT7 能够满足大规模作业流程，无需在工作日中途停机充电。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_9bc3dc5fe8.webp",
+          "alt": "PUDU GT7 的长续航与覆盖能力"
+        },
+        "stats": [
+          {
+            "value": "12 小时",
+            "label": "最长运行时间"
+          },
+          {
+            "value": "17 英亩",
+            "label": "最大覆盖面积"
+          }
+        ]
+      },
+      {
+        "title": "双模式灵活作业",
+        "description": "GT7 具备双模式能力，可根据草坪状况选择标准剪草或主动集草。进行收集作业时，它支持集草箱满载检测和任务自动恢复，尽量减少人工干预。",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S9_157ef77427.mp4",
+          "alt": "PUDU GT7 的标准剪草与主动集草模式"
+        }
+      },
+      {
+        "title": "增强型真空收集",
+        "description": "双风扇真空系统可立即将草屑、落叶和轻质杂物吸入大容量料斗。强劲吸力让运动场一次作业后即可保持整洁。",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S10_c8a3ee345e.mp4",
+          "alt": "PUDU GT7 增强型真空收集系统"
+        }
+      },
+      {
+        "title": "随地形浮动的剪草单元",
+        "description": "GT7 配备三个可独立浮动的剪草单元，能够紧密跟随地面轮廓。关节式悬挂系统确保割草高度（HOC）高度一致，即使面对起伏明显的运动草坪，也能提供均匀一致的修剪质量。",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S11_ce593ad114.mp4",
+          "alt": "PUDU GT7 随地形浮动的剪草单元"
+        }
+      },
+      {
+        "title": "360° 全向感知",
+        "description": "通过融合环视 RGB、RGBD、超声波传感器和 LiDAR，GT7 可持续感知周围环境。这套完整的感知能力可确保设备在开放设施中安全运行。",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S12_1_e097f84cc9.mp4",
+          "alt": "PUDU GT7 的 360 度全向感知"
+        }
+      },
+      {
+        "title": "自适应避障",
+        "description": "GT7 利用多传感器数据和 AI 视觉算法，可立即识别草坪边界、行人和车辆。GT7 会智能执行停止、等待或绕行策略，确保在不可预测的环境中安全作业。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_2_9840061ea0.webp",
+          "alt": "PUDU GT7 识别并避让障碍物"
+        }
+      },
+      {
+        "title": "远程机队管理",
+        "description": "GT7 让管理人员可以从任何位置查看实时位置、任务进度和系统状态。即时故障通知可减少人工现场检查需求，显著优化运营效率。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_3_e453731acc.webp",
+          "alt": "PUDU GT7 远程机队管理界面"
+        }
+      },
+      {
+        "title": "免工具旋钮式高度调节",
+        "description": "GT7 采用简洁的调节旋钮，可快速选择割草高度（HOC）。操作人员无需工具即可在几分钟内改变修剪高度，简化日常设置。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S13_75f02cad9e.webp",
+          "alt": "PUDU GT7 免工具割草高度调节"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "产品概览",
+      "description": "",
+      "imageAlt": "PUDU GT7 产品视图",
+      "caption": "PUDU GT7 产品规格",
+      "rows": [
+        ["尺寸（长 × 宽 × 高）", "1950x1600x1400 mm / 76.8 × 63.0 × 55.1 in；升起状态：1950x1500x1400 mm / 76.8 × 59.1 × 55.1 in"],
+        ["重量（含电池）", "900 kg / 1984 lb"],
+        ["剪草效率", "2 acre/h；8000 ㎡/h"],
+        ["剪草宽度", "62 in / 1600 mm"],
+        ["每个滚刀的刀片数", "8 或 11"],
+        ["割草高度（HOC）", "5 ~ 50 mm / 0.197~1.97 in"],
+        ["最高剪草速度", "11 km/h / 6.7 mph / 3 m/s"],
+        ["电池容量", "26 kWh"],
+        ["运行时间", "10~12 h"],
+        ["满电覆盖面积", "70000 ㎡ / 17 acres / 7 ha"],
+        ["充电时间", "标准充电：8 h（3 kW）；可选快速充电：4 h（6 kW）"],
+        ["最大剪草坡度", "30°"]
+      ]
+    },
+    "cta": {
+      "title": "了解 GT7 如何适配你的场地养护工作。",
+      "description": "与 BotX 交流场地状况、覆盖目标、剪草要求和部署规划。"
+    },
+    "videoFallback": "你的浏览器不支持嵌入式视频。"
+  },
+  "Gt5": {
+    "hero": {
+      "eyebrow": "商用机器人割草机",
+      "title": "PUDU GT5",
+      "lead": "",
+      "watchVideo": "观看视频",
+      "video": "https://cdn.pudutech.com/PUDU_GT_5_EN_1080p_bda11133cc.mp4",
+      "imageAlt": "草地上的 PUDU GT5 商用机器人割草机"
+    },
+    "highlights": [
+      {
+        "title": "一次完成剪草与收集",
+        "icon": "https://cdn.pudutech.com/S2_1_03f592e3f6.svg"
+      },
+      {
+        "title": "自动卸料并恢复任务",
+        "icon": "https://cdn.pudutech.com/S2_2_9e7368d393.svg"
+      },
+      {
+        "title": "长续航运行",
+        "icon": "https://cdn.pudutech.com/S2_3_0fe886cf4f.svg"
+      },
+      {
+        "title": "自动建图与快速部署",
+        "icon": "https://cdn.pudutech.com/S2_4_5c22583d5a.svg"
+      },
+      {
+        "title": "自主跨区域通行",
+        "icon": "https://cdn.pudutech.com/S2_5_a16696c4a1.svg"
+      },
+      {
+        "title": "360° 全向感知",
+        "icon": "https://cdn.pudutech.com/S2_6_02b9063adb.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "一次完成剪草与收集",
+        "description": "GT5 在进行大面积旋刀剪草时，可同时完成剪切、真空吸取并收集草屑、落叶和轻质草坪杂物。连续作业系统可留下整洁的场地，完全免除二次清理或后续清洁人员的需求。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_b592761d1a.webp",
+          "alt": "PUDU GT5 一次完成剪草与收集"
+        }
+      },
+      {
+        "title": "自动卸料并恢复任务",
+        "description": "集草箱装满后，GT5 会自主前往卸料，随后精确返回任务中断点继续作业。这项内置功能可确保连续运行，无需操作人员干预。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S4_f7523e2299.webp",
+          "alt": "PUDU GT5 自动卸料并恢复任务"
+        }
+      },
+      {
+        "title": "长续航运行",
+        "description": "GT5 单次充电最多可连续运行 10 小时，并覆盖最多 16 英亩的区域。更长的续航时间让 GT5 能够满足大规模作业流程，无需在工作日中途停机充电。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_42508be632.webp",
+          "alt": "PUDU GT5 的长续航与覆盖能力"
+        }
+      },
+      {
+        "title": "60 英寸大范围剪草",
+        "description": "GT5 配备坚固的 60 英寸旋转式剪草甲板，目标效率可达每小时 2 英亩。更宽的剪切范围显著提升面积覆盖能力并加快日常作业流程。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_9902f0749a.webp",
+          "alt": "PUDU GT5 的 60 英寸大范围剪草甲板"
+        }
+      },
+      {
+        "title": "自主跨区域通行",
+        "description": "GT5 可沿预先绘制的内部路线，在不同球场或草地区域之间顺畅移动。无需人工搬运，GT5 到达后会自动恢复剪草任务，轻松覆盖多个场地。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_be2e5b33f5.webp",
+          "alt": "PUDU GT5 在不同草地区域之间自主移动"
+        }
+      },
+      {
+        "title": "自动建图与快速部署",
+        "description": "GT5 可自主探索场地并生成精确的作业地图。结合在线地图或卫星图像划定目标区域的电子围栏后，无需人工沿边界建图，即可立即在新场地开始剪草。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_c1104c07da.webp",
+          "alt": "PUDU GT5 自动绘制场地地图"
+        }
+      },
+      {
+        "title": "精准循迹与贴边修剪",
+        "description": "高精度定位让 GT5 保持稳定路径，并可在距离边缘 5 cm 的范围内剪草。这样能够减少未修剪的边界区域，并确保整个场地呈现均匀一致的效果。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S9_8f9feb92fe.webp",
+          "alt": "PUDU GT5 精准循迹与贴边修剪"
+        }
+      },
+      {
+        "title": "360° 全向感知",
+        "description": "通过融合环视 RGB、RGBD 和 LiDAR，GT5 可持续感知周围环境。这套完整的感知能力可确保设备在开放设施中安全运行。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S10_1_e62cdb7111.webp",
+          "alt": "PUDU GT5 的 360 度全向感知"
+        }
+      },
+      {
+        "title": "自适应避障",
+        "description": "GT5 可立即识别行人、车辆以及水管、灯杆等设施。系统会根据风险等级自动减速、绕行或停止，消除公共草地区域中的碰撞风险。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S10_2_5b07b069a8.webp",
+          "alt": "PUDU GT5 识别并避让障碍物"
+        }
+      },
+      {
+        "title": "主动防跌落保护",
+        "description": "系统可立即检测水岸、台阶和陡峭堤坡等危险落差。结合数字禁行区域，系统会重新规划路线或制动，以消除冲出边界和侧翻风险。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S11_2970361930.webp",
+          "alt": "PUDU GT5 主动防跌落保护"
+        }
+      },
+      {
+        "title": "全金属底盘与 IP66 防护",
+        "description": "GT5 采用全金属底盘，可承受高强度的日常商业使用。独立的 IP66 防护等级确保内部组件能够完全抵御雨水和潮湿环境。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_c7b14bf19c.webp",
+          "alt": "PUDU GT5 全金属底盘与 IP66 防护"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "产品概览",
+      "description": "",
+      "imageAlt": "PUDU GT5 产品视图",
+      "caption": "PUDU GT5 产品规格",
+      "rows": [
+        ["尺寸（长 × 宽 × 高）", "1910 × 1586 × 1293 mm / 75.2 x 62.44 x 50.91 in"],
+        ["重量（含电池）", "850 kg / 1873.93 lb"],
+        ["剪草宽度", "60 in（1.52 m）"],
+        ["割草高度", "26 mm~15 2 mm / 1 in ~ 6 in"],
+        ["剪草效率", "2 acre/h / 8000 ㎡/h"],
+        ["最高剪草速度", "11 km/h / 6.7 mph / 3 m/s"],
+        ["最大剪草坡度", "20°"],
+        ["电池容量", "26 kWh"],
+        ["运行时间", "8~10 h"],
+        ["满电覆盖面积", "65000 ㎡/ 16 acres / 6.5 ha"],
+        ["充电时间", "标准充电：8 h（3 kW）；可选快速充电：4 h（6 kW）"]
+      ]
+    },
+    "cta": {
+      "title": "了解 GT5 如何适配你的场地养护工作。",
+      "description": "与 BotX 交流场地状况、覆盖目标、剪草要求和部署规划。"
+    },
+    "videoFallback": "你的浏览器不支持嵌入式视频。"
+  },
+  "Gt3": {
+    "hero": {
+      "eyebrow": "商用紧凑型机器人割草机",
+      "title": "PUDU GT3",
+      "lead": "",
+      "watchVideo": "观看视频",
+      "video": "https://cdn.pudutech.com/PUDU_GT_3_EN_1080_P_05580a2b43.mp4",
+      "imageAlt": "草地上的 PUDU GT3 商用紧凑型机器人割草机"
+    },
+    "highlights": [
+      {
+        "title": "一次完成剪草与收集",
+        "icon": "https://cdn.pudutech.com/S2_1_2a159773a5.svg"
+      },
+      {
+        "title": "剪草与清扫",
+        "icon": "https://cdn.pudutech.com/S2_2_6f395fbaaf.svg"
+      },
+      {
+        "title": "自动卸料并恢复任务",
+        "icon": "https://cdn.pudutech.com/S2_3_b07704513b.svg"
+      },
+      {
+        "title": "自动建图与边界识别",
+        "icon": "https://cdn.pudutech.com/S2_4_183d41dc39.svg"
+      },
+      {
+        "title": "自主跨区域通行",
+        "icon": "https://cdn.pudutech.com/S2_5_694e8d9517.svg"
+      },
+      {
+        "title": "极致贴边清扫",
+        "icon": "https://cdn.pudutech.com/S2_6_4ac9ba857f.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "一次完成剪草与收集",
+        "description": "GT3 在进行大面积旋刀剪草时，可同时完成剪切、真空吸取并收集草屑、落叶和轻质草坪杂物。连续作业系统可留下整洁的场地，完全免除二次清理或后续清洁人员的需求。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_9a91ecea8c.webp",
+          "alt": "PUDU GT3 一次完成剪草与收集"
+        }
+      },
+      {
+        "title": "剪草与清扫",
+        "description": "GT3 同时支持剪草和清扫。关闭刀片后，设备即可变成步道清洁机，让这项资产全年都能持续发挥作用。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S4_c60403abec.webp",
+          "alt": "PUDU GT3 进行剪草与清扫"
+        }
+      },
+      {
+        "title": "自动卸料并恢复任务",
+        "description": "集草箱装满后，GT3 会自主前往卸料，随后精确返回任务中断点继续作业。这项内置功能可确保连续运行，无需操作人员干预。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_ea441dba46.webp",
+          "alt": "PUDU GT3 自动卸料并恢复任务"
+        }
+      },
+      {
+        "title": "自动建图与边界识别",
+        "description": "GT3 只需自主绕行一圈即可生成精确地图，并自动识别草坪与铺装表面之间的边界。保存后的布局支持人工编辑，可自定义禁行区域和通行路径。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_1_473f4e2e83.webp",
+          "alt": "PUDU GT3 自动建图与边界识别"
+        }
+      },
+      {
+        "title": "自主跨区域通行",
+        "description": "GT3 可沿预先绘制的路线，在不同球场或草地区域之间顺畅移动。无需人工搬运，GT3 到达后会自动恢复剪草任务，轻松覆盖多个场地。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_2_f9a9595ed5.webp",
+          "alt": "PUDU GT3 在不同草地区域之间自主移动"
+        }
+      },
+      {
+        "title": "极致贴边清扫",
+        "description": "GT3 配备双清扫边刷，可将边缘的落叶和杂物扫向真空吸入口。这种设计能够改善边界清理效果，并减少人工补扫。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_3_1c7f4aab79.webp",
+          "alt": "PUDU GT3 双边刷贴边清扫"
+        }
+      },
+      {
+        "title": "自适应避障",
+        "description": "GT3 可立即识别行人、车辆以及水管、灯杆等设施。系统会根据风险等级自动减速、绕行或停止，消除公共草地区域中的碰撞风险。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_8eba56fc74.webp",
+          "alt": "PUDU GT3 识别并避让障碍物"
+        }
+      },
+      {
+        "title": "IP66 防护与多层安全机制",
+        "description": "GT3 具备 IP66 防护能力，可应对灰尘、水流喷射和日常冲洗，并集成全面的安全机制，包括急停、刀片联锁、抬起或倾斜时自动制动，以及指示灯。",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_f4232fdf46.webp",
+          "alt": "PUDU GT3 的 IP66 防护与多层安全系统"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "产品概览",
+      "description": "",
+      "imageAlt": "PUDU GT3 产品视图",
+      "caption": "PUDU GT3 产品规格",
+      "rows": [
+        ["尺寸（长 × 宽 × 高）", "1602 x 946.6 x 1203 mm / 63 x 37.3 x 47.4 in"],
+        ["重量（含电池）", "450 kg / 992 lb"],
+        ["剪草宽度", "36 in / 914.4 mm"],
+        ["割草高度", "26~114 mm / 1~4.5 in"],
+        ["最高剪草速度", "11 km/h / 6.7 mph / 3 m/s"],
+        ["电池容量", "13 kWh"],
+        ["运行时间", "4~6 h"],
+        ["满电覆盖面积", "20000 ㎡ / 5 acres / 2 ha"],
+        ["充电时间", "标准充电：4 h（3kW）；可选快速充电：2h（6kW）"]
+      ]
+    },
+    "cta": {
+      "title": "了解 GT3 如何适配你的场地养护工作。",
+      "description": "与 BotX 交流场地状况、覆盖目标、剪草要求和部署规划。"
+    },
+    "videoFallback": "你的浏览器不支持嵌入式视频。"
   },
   "Et1": {
     "hero": {

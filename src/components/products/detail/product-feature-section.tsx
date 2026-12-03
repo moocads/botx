@@ -50,9 +50,11 @@ export function ProductFeatureSection({
         </Reveal>
         <Reveal direction={copyDirection}>
           <div>
-            <p className="mb-3 text-sm font-semibold tracking-widest text-primary uppercase">
-              {feature.eyebrow}
-            </p>
+            {feature.eyebrow ? (
+              <p className="mb-3 text-sm font-semibold tracking-widest text-primary uppercase">
+                {feature.eyebrow}
+              </p>
+            ) : null}
             <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
               {feature.title}
             </h2>

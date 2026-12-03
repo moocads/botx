@@ -1,6 +1,6 @@
 export type ProductHighlight = {
   title: string;
-  description: string;
+  description?: string;
   icon: string;
 };
 
@@ -16,7 +16,7 @@ export type ProductMedia = {
 };
 
 export type ProductFeature = {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   description: string;
   media: ProductMedia;
