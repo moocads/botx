@@ -1096,7 +1096,7 @@
     "hero": {
       "label": "About BOTX",
       "title": "Robotics that works for Canadian businesses.",
-      "description": "BOTX helps businesses choose, deploy, and support robots for commercial cleaning, material handling, and grounds care.",
+      "description": "BOTX partners with Canadian sites to select, roll out, and stand behind robots used in commercial cleaning, material handling, and grounds care.",
       "location": {
         "title": "Based in Toronto",
         "description": "Our Canadian team works with organizations that want a practical path from evaluating automation to operating it with confidence.",
@@ -1106,8 +1106,8 @@
     "company": {
       "label": "What we do",
       "title": "From evaluation to everyday operation.",
-      "intro": "We work with customers to understand their operations, demonstrate the equipment, and identify a solution that fits the site, workflow, and team.",
-      "details": "After a robot is selected, we support setup, training, and ongoing use so teams can move from exploring automation to putting it to work with confidence.",
+      "intro": "Each project starts with a close look at how the facility actually runs, then a live equipment review, then a recommendation sized to the space, traffic, and staff.",
+      "details": "After a platform is chosen, we stay involved through installation, operator training, and day-to-day support so the robot becomes part of normal work.",
       "services": {
         "understand": {
           "title": "Understand the operation",
@@ -1124,13 +1124,13 @@
       }
     },
     "proof": {
-      "label": "Why BOTX",
-      "title": "We make robotics easier to evaluate, deploy, and operate.",
+      "label": "Why teams choose BOTX",
+      "title": "A clearer path from first evaluation to reliable everyday use.",
       "description": "BOTX combines proven robotic platforms with local guidance, helping businesses reduce uncertainty and move forward with a solution designed around real operations.",
       "metrics": {
         "robots": {
           "value": "130,000+",
-          "title": "Robots shipped globally",
+          "title": "Deployed worldwide",
           "description": "The technology behind our solutions is backed by large-scale deployments across commercial and industrial environments."
         },
         "countries": {
@@ -1162,7 +1162,7 @@
     "care": {
       "label": "BOTX Care",
       "title": "Choose the right level of coverage for your operation.",
-      "description": "Speak with BOTX Sales to compare Care plans and select the service and support coverage that fits your team.",
+      "description": "Talk with our sales team about Care options and pick the maintenance and support level your site actually needs.",
       "cta": "Speak with BOTX Sales"
     }
   },
