@@ -301,6 +301,7 @@
       "phone": "Phone",
       "phoneHelp": "We will use this number only to follow up on your request.",
       "product": "Product of interest",
+      "productHelp": "Select up to {maximum} products. {count} selected.",
       "company": "Company",
       "provinceState": "Province / State",
       "industry": "Industry",
@@ -320,8 +321,21 @@
       "phone": "+1 416 555 0123",
       "product": "Select a product",
       "provinceState": "Ontario",
-      "industry": "e.g. Hospitality or Logistics",
+      "industry": "Select your industry",
       "primaryUseCase": "Tell us what you want to move, clean, deliver, or maintain."
+    },
+    "industries": {
+      "foodBeverage": "Food & Beverage",
+      "entertainmentSports": "Entertainment and Sports",
+      "retail": "Retail",
+      "hospitality": "Hospitality",
+      "realEstatePropertyServices": "Real Estate & Property Services",
+      "industrialFacility": "Industrial Facility",
+      "warehouseLogistics": "Warehouse/Logistics",
+      "education": "Education",
+      "publicService": "Public Service",
+      "transportationRelatedService": "Transportation and Related Service",
+      "other": "Other"
     },
     "timeSlots": {
       "nine": "9:00 AM–11:00 AM",

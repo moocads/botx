@@ -3,10 +3,19 @@ import "server-only";
 import { z } from "zod";
 import {
   DEMO_DURATION_MINUTES,
+  DEMO_INDUSTRY_VALUES,
+  DEMO_MAX_PRODUCT_SELECTIONS,
   DEMO_TIME_SLOT_VALUES,
   DEMO_TIME_ZONE,
   getTorontoDateString,
 } from "@/lib/demo-booking-config";
+
+const productInterestSchema = z
+  .array(z.string().trim().min(1).max(100))
+  .min(1)
+  .max(DEMO_MAX_PRODUCT_SELECTIONS)
+  .refine((values) => new Set(values).size === values.length)
+  .refine((values) => values.join(", ").length <= 200);
 
 export const demoBookingSchema = z.object({
   firstName: z.string().trim().min(1).max(100),
@@ -14,9 +23,9 @@ export const demoBookingSchema = z.object({
   company: z.string().trim().min(1).max(200),
   email: z.string().trim().email().max(254),
   phone: z.string().trim().min(7).max(40),
-  productInterest: z.string().trim().min(1).max(200),
+  productInterest: productInterestSchema,
   provinceState: z.string().trim().min(1).max(100),
-  industry: z.string().trim().min(1).max(150),
+  industry: z.enum(DEMO_INDUSTRY_VALUES),
   city: z.string().trim().max(150).optional().default(""),
   postalCode: z.string().trim().max(20).optional().default(""),
   primaryUseCase: z.string().trim().min(1).max(500),
@@ -79,7 +88,7 @@ export async function createDemoBooking(input: DemoBookingInput) {
         company: input.company,
         email: input.email,
         phone: input.phone,
-        productInterest: input.productInterest,
+        productInterest: input.productInterest.join(", "),
         provinceState: input.provinceState,
         industry: input.industry,
         city: input.city || null,

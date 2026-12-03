@@ -1,5 +1,20 @@
 export const DEMO_DURATION_MINUTES = 120;
+export const DEMO_MAX_PRODUCT_SELECTIONS = 3;
 export const DEMO_TIME_ZONE = "America/Toronto";
+
+export const DEMO_INDUSTRY_VALUES = [
+  "Food & Beverage",
+  "Entertainment and Sports",
+  "Retail",
+  "Hospitality",
+  "Real Estate & Property Services",
+  "Industrial Facility",
+  "Warehouse/Logistics",
+  "Education",
+  "Public Service",
+  "Transportation and Related Service",
+  "Other",
+] as const;
 
 export const DEMO_TIME_SLOTS = [
   { value: "09:00", translationKey: "nine" },

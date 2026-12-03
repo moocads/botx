@@ -60,12 +60,13 @@ function getEmailConfiguration() {
 }
 
 function buildNotificationContent(input: DemoBookingInput) {
+  const productInterest = input.productInterest.join(", ");
   const fields = [
     ["Name", `${input.firstName} ${input.lastName}`],
     ["Email", input.email],
     ["Phone", input.phone],
     ["Company", input.company],
-    ["Product of interest", input.productInterest],
+    ["Product of interest", productInterest],
     ["Industry", input.industry],
     ["Province / State", input.provinceState],
     ["City", input.city || "Not provided"],
@@ -129,7 +130,7 @@ export async function sendDemoBookingNotification(input: DemoBookingInput) {
         to: toEmails,
         from: { address: fromEmail, name: fromName },
         reply_to: { address: input.email, name: `${input.firstName} ${input.lastName}` },
-        subject: `New BOTX demo booking: ${input.productInterest} — ${input.preferredDate}`,
+        subject: `New BOTX demo booking: ${input.productInterest.join(", ")} — ${input.preferredDate}`,
         html,
         text,
       }),

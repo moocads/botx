@@ -2,10 +2,19 @@
 
 import { type FormEvent, type ReactNode, useRef, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
-import { ArrowLeft, ArrowRight, Check, CheckCircle2, ChevronDown, Clock3, LoaderCircle } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, CheckCircle2, Clock3, LoaderCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import {
+  DEMO_INDUSTRY_VALUES,
+  DEMO_MAX_PRODUCT_SELECTIONS,
   DEMO_TIME_SLOTS,
   getTorontoDateString,
 } from "@/lib/demo-booking-config";
@@ -20,6 +29,20 @@ type ProductOption = {
 type SubmissionState = "idle" | "submitting" | "success" | "error";
 
 const PERSONAL_FIELD_NAMES = ["firstName", "lastName", "email", "phone"] as const;
+
+const INDUSTRY_TRANSLATION_KEYS = {
+  "Food & Beverage": "foodBeverage",
+  "Entertainment and Sports": "entertainmentSports",
+  Retail: "retail",
+  Hospitality: "hospitality",
+  "Real Estate & Property Services": "realEstatePropertyServices",
+  "Industrial Facility": "industrialFacility",
+  "Warehouse/Logistics": "warehouseLogistics",
+  Education: "education",
+  "Public Service": "publicService",
+  "Transportation and Related Service": "transportationRelatedService",
+  Other: "other",
+} as const satisfies Record<(typeof DEMO_INDUSTRY_VALUES)[number], string>;
 
 const fieldClassName =
   "h-12 w-full rounded-lg border bg-background px-4 text-base outline-none transition-colors placeholder:text-muted-foreground/70 focus:border-ring focus:ring-3 focus:ring-ring/20 disabled:cursor-not-allowed disabled:opacity-50";
@@ -43,6 +66,7 @@ export function BookDemoForm({ products }: { products: ProductOption[] }) {
   const t = useTranslations("BookDemo");
   const formRef = useRef<HTMLFormElement>(null);
   const [step, setStep] = useState<1 | 2>(1);
+  const [selectedProducts, setSelectedProducts] = useState<string[]>([]);
   const [submissionState, setSubmissionState] = useState<SubmissionState>("idle");
   const shouldReduceMotion = useReducedMotion();
   const minimumDate = getTorontoDateString();
@@ -67,13 +91,17 @@ export function BookDemoForm({ products }: { products: ProductOption[] }) {
     event.preventDefault();
     const form = event.currentTarget;
     const formData = new FormData(form);
+    const productInterest = selectedProducts.flatMap((selectedValue) => {
+      const product = products.find(({ value }) => value === selectedValue);
+      return product ? [product.label] : [];
+    });
     const payload = {
       firstName: String(formData.get("firstName") ?? ""),
       lastName: String(formData.get("lastName") ?? ""),
       company: String(formData.get("company") ?? ""),
       email: String(formData.get("email") ?? ""),
       phone: String(formData.get("phone") ?? ""),
-      productInterest: String(formData.get("productInterest") ?? ""),
+      productInterest,
       provinceState: String(formData.get("provinceState") ?? ""),
       industry: String(formData.get("industry") ?? ""),
       city: String(formData.get("city") ?? ""),
@@ -98,6 +126,7 @@ export function BookDemoForm({ products }: { products: ProductOption[] }) {
       if (!response.ok) throw new Error("Demo booking request failed.");
 
       form.reset();
+      setSelectedProducts([]);
       setSubmissionState("success");
     } catch {
       setSubmissionState("error");
@@ -106,6 +135,7 @@ export function BookDemoForm({ products }: { products: ProductOption[] }) {
 
   function resetForm() {
     formRef.current?.reset();
+    setSelectedProducts([]);
     setStep(1);
     setSubmissionState("idle");
   }
@@ -225,22 +255,42 @@ export function BookDemoForm({ products }: { products: ProductOption[] }) {
             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
               <div className="flex flex-col gap-2 sm:col-span-2">
                 <FieldLabel htmlFor="productInterest" required>{t("fields.product")}</FieldLabel>
-                <div className="relative">
-                  <select
+                <Select
+                  items={products}
+                  multiple
+                  name="productInterest"
+                  required
+                  value={selectedProducts}
+                  onValueChange={(values) => setSelectedProducts(values.slice(0, DEMO_MAX_PRODUCT_SELECTIONS))}
+                >
+                  <SelectTrigger
                     id="productInterest"
-                    name="productInterest"
-                    required
-                    defaultValue=""
-                    className={cn(fieldClassName, "appearance-none pr-12")}
+                    aria-describedby="productInterestHelp"
+                    className="h-12 w-full px-4 text-base"
                   >
-                    <option value="" disabled>{t("placeholders.product")}</option>
-                    {products.map((product) => <option key={product.value} value={product.label}>{product.label}</option>)}
-                  </select>
-                  <ChevronDown
-                    aria-hidden="true"
-                    className="pointer-events-none absolute top-1/2 right-4 size-5 -translate-y-1/2 text-muted-foreground"
-                  />
-                </div>
+                    <SelectValue placeholder={t("placeholders.product")} />
+                  </SelectTrigger>
+                  <SelectContent align="start" alignItemWithTrigger={false} className="max-h-80">
+                    {products.map((product) => (
+                      <SelectItem
+                        key={product.value}
+                        value={product.value}
+                        disabled={
+                          selectedProducts.length >= DEMO_MAX_PRODUCT_SELECTIONS
+                          && !selectedProducts.includes(product.value)
+                        }
+                      >
+                        {product.label}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+                <p id="productInterestHelp" className="text-sm text-muted-foreground">
+                  {t("fields.productHelp", {
+                    count: selectedProducts.length,
+                    maximum: DEMO_MAX_PRODUCT_SELECTIONS,
+                  })}
+                </p>
               </div>
 
               <div className="flex flex-col gap-2 sm:col-span-2">
@@ -254,7 +304,25 @@ export function BookDemoForm({ products }: { products: ProductOption[] }) {
               </div>
               <div className="flex flex-col gap-2">
                 <FieldLabel htmlFor="industry" required>{t("fields.industry")}</FieldLabel>
-                <input id="industry" name="industry" maxLength={150} required placeholder={t("placeholders.industry")} className={fieldClassName} />
+                <Select
+                  items={DEMO_INDUSTRY_VALUES.map((value) => ({
+                    value,
+                    label: t(`industries.${INDUSTRY_TRANSLATION_KEYS[value]}`),
+                  }))}
+                  name="industry"
+                  required
+                >
+                  <SelectTrigger id="industry" className="h-12 w-full px-4 text-base">
+                    <SelectValue placeholder={t("placeholders.industry")} />
+                  </SelectTrigger>
+                  <SelectContent align="start" alignItemWithTrigger={false} className="max-h-80">
+                    {DEMO_INDUSTRY_VALUES.map((value) => (
+                      <SelectItem key={value} value={value}>
+                        {t(`industries.${INDUSTRY_TRANSLATION_KEYS[value]}`)}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
               </div>
               <div className="flex flex-col gap-2">
                 <FieldLabel htmlFor="city">{t("fields.city")}</FieldLabel>

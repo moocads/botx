@@ -301,6 +301,7 @@
       "phone": "联系电话",
       "phoneHelp": "我们只会使用此号码跟进你的演示申请。",
       "product": "感兴趣的产品",
+      "productHelp": "最多选择 {maximum} 个产品，已选择 {count} 个。",
       "company": "公司",
       "provinceState": "省份 / 州",
       "industry": "行业",
@@ -320,8 +321,21 @@
       "phone": "+1 416 555 0123",
       "product": "选择产品",
       "provinceState": "Ontario",
-      "industry": "例如：酒店或物流",
+      "industry": "选择你的行业",
       "primaryUseCase": "告诉我们你希望搬运、清洁、配送或养护的工作内容。"
+    },
+    "industries": {
+      "foodBeverage": "餐饮",
+      "entertainmentSports": "娱乐与体育",
+      "retail": "零售",
+      "hospitality": "酒店与住宿",
+      "realEstatePropertyServices": "房地产与物业服务",
+      "industrialFacility": "工业设施",
+      "warehouseLogistics": "仓储 / 物流",
+      "education": "教育",
+      "publicService": "公共服务",
+      "transportationRelatedService": "交通运输及相关服务",
+      "other": "其他"
     },
     "timeSlots": {
       "nine": "上午 9:00–11:00",
