@@ -15,6 +15,7 @@ type ProductHeroSectionProps = {
   lead: string;
   locale?: Locale;
   mobileImage?: string;
+  notice?: string;
   title: string;
   videoUrl?: string;
   watchVideoLabel: string;
@@ -29,6 +30,7 @@ export function ProductHeroSection({
   lead,
   locale,
   mobileImage,
+  notice,
   title,
   videoUrl,
   watchVideoLabel,
@@ -80,6 +82,11 @@ export function ProductHeroSection({
         <h1 className="text-6xl font-bold tracking-tighter text-balance sm:text-5xl lg:text-5xl">
           {title}
         </h1>
+        {notice ? (
+          <p className="mt-4 inline-flex rounded-full border border-white/35 bg-white/10 px-4 py-2 text-sm font-medium text-white backdrop-blur-sm">
+            {notice}
+          </p>
+        ) : null}
         {lead ? (
           <p className="mx-auto mt-6 max-w-xl text-xl leading-8 text-white/85">{lead}</p>
         ) : null}

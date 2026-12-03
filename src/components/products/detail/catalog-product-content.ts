@@ -22,6 +22,7 @@ type CatalogProductBlock =
 export type CatalogProductContent = {
   title: string;
   lead: string;
+  notice?: string;
   image: string;
   mobileImage?: string;
   video?: string;
@@ -33,6 +34,7 @@ type CatalogBySlug = Record<CatalogProductSlug, CatalogProductContent>;
 const catalogByLocale = {
   en: () => import("@/messages/catalog-products/en.json"),
   zh: () => import("@/messages/catalog-products/zh.json"),
+  fr: () => import("@/messages/catalog-products/fr.json"),
 };
 
 export async function getCatalogProduct(locale: Locale, slug: CatalogProductSlug) {

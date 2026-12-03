@@ -35,7 +35,7 @@ export async function generateMetadata({
     description: t("description"),
     alternates: {
       canonical: locale === routing.defaultLocale ? "/" : `/${locale}`,
-      languages: { en: "/", zh: "/zh", "x-default": "/" },
+      languages: { en: "/", zh: "/zh", fr: "/fr", "x-default": "/" },
     },
     openGraph: {
       type: "website",
@@ -43,7 +43,7 @@ export async function generateMetadata({
       title: t("title"),
       description: t("description"),
       url: siteConfig.url,
-      locale: locale === "zh" ? "zh_CN" : "en_CA",
+      locale: locale === "zh" ? "zh_CN" : locale === "fr" ? "fr_CA" : "en_CA",
       images: [{ url: ogImage, alt: t("title") }],
     },
     twitter: {

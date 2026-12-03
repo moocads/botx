@@ -36,6 +36,7 @@ export async function CatalogProductPage({
         lead=""
         locale={locale}
         mobileImage={product.mobileImage}
+        notice={product.notice}
         title={product.title}
         videoUrl={product.video}
         watchVideoLabel={labels("watchVideo")}

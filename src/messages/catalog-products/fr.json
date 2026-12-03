@@ -1,0 +1,4866 @@
+{
+  "mp2000": {
+    "title": "PUDU MP2000",
+    "lead": "Robot AI-native de manutention de palettes",
+    "image": "https://cdn.pudutech.com/s1_head_pc_7b6f7c63ce.webp",
+    "mobileImage": "https://cdn.pudutech.com/s1_head_H5_5fdfc52c9b.webp",
+    "video": "https://cdn.pudutech.com/PUDU_MP_2000_1080_aa11ea505a.mp4",
+    "blocks": [
+      {
+        "kind": "Faits saillants",
+        "highlights": [
+          {
+            "title": "Plug-and-Play",
+            "icon": "https://cdn.pudutech.com/S2_1_ff1c35d208.svg"
+          },
+          {
+            "title": "Autonomie AI-native",
+            "icon": "https://cdn.pudutech.com/S2_2_dc0e2577b8.svg"
+          },
+          {
+            "title": "Orchestration de flotte",
+            "icon": "https://cdn.pudutech.com/S2_3_c570d2e348.svg"
+          },
+          {
+            "title": "Insertion des fourches en 20 s",
+            "icon": "https://cdn.pudutech.com/S2_4_7b11f24a3b.svg"
+          },
+          {
+            "title": "Sécurité par détection à 360°",
+            "icon": "https://cdn.pudutech.com/S2_5_5d55d862e6.svg"
+          },
+          {
+            "title": "Intégration IoT",
+            "icon": "https://cdn.pudutech.com/S2_6_d4c64c8bbc.svg"
+          }
+        ]
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Plug-and-Play, déploiement rapide",
+          "description": "Grâce à la navigation multi-capteurs et à l’intelligence en périphérie, aucune modification du site, intégration de plateforme ou mise en œuvre complexe n’est nécessaire. La cartographie et la configuration rapides raccourcissent le déploiement et accélèrent la création de valeur.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S3_6d1c591d64.mp4",
+            "alt": "Plug-and-Play, déploiement rapide"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Intelligence AI-native, opérations autonomes",
+          "description": "L’intelligence AI-native permet de détecter l’occupation des emplacements de stockage, de reconnaître les supports de charge et d’évaluer le gabarit de passage pour un fonctionnement autonome dans des entrepôts dynamiques. Elle réduit les contrôles manuels, les modifications du site et les opérations de mise en service.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_1_3ac0541ae2.webp",
+            "alt": "Intelligence AI-native, opérations autonomes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Reconnaissance IA des supports de charge",
+          "description": "Prend en charge la palette standard à trois pistes et la palette à base périmétrique tout en apprenant automatiquement à reconnaître les supports de charge non standard pour un engagement précis des fourches et un transport stable. Compatible avec les palettes à trois pistes et à base périmétrique",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S4_2_en_a36dcf51a5.webp",
+            "alt": "Reconnaissance IA des supports de charge"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Reconnaissance IA des supports de charge",
+          "description": "Compatible avec les supports de charge non standard",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_3_0ee486f642.webp",
+            "alt": "Reconnaissance IA des supports de charge"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Détection IA des emplacements, manutention fluide des palettes",
+          "description": "Détecte l’occupation des emplacements de stockage et la position des palettes, puis sélectionne la bonne cible de prise ou de dépose et planifie l’itinéraire selon la tâche, afin de réaliser tout le cycle sans confirmation manuelle.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s4_4_1651fc201b.mp4",
+            "alt": "Détection IA des emplacements, manutention fluide des palettes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Alignement adaptatif, insertion précise des fourches",
+          "description": "S'adapte automatiquement aux palettes placées manuellement décalées jusqu'à 15 cm et inclinées jusqu'à 15°, minimisant ainsi l'intervention manuelle pour un fonctionnement fiable dans des environnements complexes.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s4_5_937b888963.mp4",
+            "alt": "Alignement adaptatif, insertion précise des fourches"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Évaluation intelligente du gabarit de passage",
+          "description": "Détecte les dimensions et le contour de la charge afin de calculer en temps réel l’espace nécessaire à un passage sûr. Franchit des seuils jusqu’à 10 mm et des interstices jusqu’à 35 mm, même dans des environnements complexes.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_6_a37186e672.webp",
+            "alt": "Évaluation intelligente du gabarit de passage"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Orchestration intelligente de flotte",
+          "description": "L’orchestration distribuée permet à chaque robot de prendre ses décisions et de planifier ses itinéraires de manière autonome, tandis que la communication entre robots assure une coordination efficace. Même hors ligne, la flotte continue de fonctionner de façon synchronisée.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s5_1_14b9012651.mp4",
+            "alt": "Orchestration intelligente de flotte"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Insertion des fourches en 20 s, prise rapide",
+          "description": "L’insertion des fourches s’effectue en 20 s. Avec une vitesse pouvant atteindre 1,6 m/s à vide et 1,2 m/s en charge, le robot réduit les temps de cycle, accélère le flux de matières et augmente le débit.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s6_37ac0cb9a3.webp",
+            "alt": "Insertion des fourches en 20 s, prise rapide"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Plus de capacité en allées étroites",
+          "description": "Permet la prise de palettes à 90° dans des allées de seulement 2 m de large, avec un espacement entre palettes réduit à 15 cm. Optimise l’espace de stockage et accompagne la croissance sans extension du site.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_4a8f4d1bd8.webp",
+            "alt": "Plus de capacité en allées étroites"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Sécurité par détection à 360°",
+          "description": "Les caméras de profondeur, le LiDAR 3D et d'autres capteurs forment un système de sécurité multicouche qui détecte les personnes, l'équipement et les obstacles en temps réel. Même dans des environnements complexes à trafic mixte, il identifie les risques, évite les dangers et émet des avertissements clairs. Perception à 360° pour une navigation plus sûre",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_1_21d90446d8.webp",
+            "alt": "Sécurité par détection à 360°"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Sécurité par détection à 360°",
+          "description": "Obstacles dynamiques, évitement intelligent et arrêt",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_2_8eba548cd8.webp",
+            "alt": "Sécurité par détection à 360°"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Sécurité par détection à 360°",
+          "description": "Obstacles statiques, recalcul autonome de l’itinéraire",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_3_4a74df0309.webp",
+            "alt": "Sécurité par détection à 360°"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement flexible à deux modes",
+          "description": "Bascule facilement entre les modes autonome et manuel : les tâches courantes sont exécutées de manière autonome, avec intervention de l’opérateur si nécessaire. Il combine ainsi efficacité de l’automatisation et maîtrise sur site pour un fonctionnement continu et fiable.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_1_980d6f4ff4.webp",
+            "alt": "Fonctionnement flexible à deux modes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement flexible à deux modes",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_2_EN_a768f49cef.webp",
+            "alt": "Fonctionnement flexible à deux modes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Intégration IoT et contrôle flexible",
+          "description": "Les tâches peuvent être lancées via PUDU Link, des API, des commandes vocales ou des boutons de tâche. L’intégration optionnelle avec les commandes d’ascenseur, les portes automatiques et d’autres équipements IoT permet un déclenchement flexible des tâches et une coordination des équipements selon les scénarios.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_1en_b2e287ef7a.webp",
+            "alt": "Intégration IoT et contrôle flexible"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Intégration IoT et contrôle flexible",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_2_9dc93be730.webp",
+            "alt": "Intégration IoT et contrôle flexible"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Intégration IoT et contrôle flexible",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_3_acbca9d9e4.webp",
+            "alt": "Intégration IoT et contrôle flexible"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Intégration IoT et contrôle flexible",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_4_e51252554e.webp",
+            "alt": "Intégration IoT et contrôle flexible"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fabrication",
+          "description": "Alimenter le flux de matériaux aux points de contact critiques Livraison de matériel en bord de ligne",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s11_1_08815059fb.webp",
+            "alt": "Production"
+          },
+          "eyebrow": "Principales applications du PUDU MP2000"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Entrepôt",
+          "description": "Manutention des palettes",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s11_2_2463551af4.webp",
+            "alt": "Entreposage"
+          },
+          "eyebrow": "Principales applications du PUDU MP2000"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Logistique",
+          "description": "Transfert en centre de distribution",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s11_3_e3aa8420ed.webp",
+            "alt": "Logistique"
+          },
+          "eyebrow": "Principales applications du PUDU MP2000"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Aperçu du produit - Norme MP2000",
+        "image": "https://cdn.pudutech.com/S14_fb76ac7a7e.webp",
+        "rows": [
+          [
+            "Modèle",
+            "MPID01-M"
+          ],
+          [
+            "Dimensions hors tout",
+            "1585 x 910 x 1870 mm (62,40 x 35,83 x 73,62 inches)"
+          ],
+          [
+            "Charge maximale",
+            "2000 kg (4409,25 lbs)"
+          ],
+          [
+            "Hauteur de levage maximale",
+            "200±5 mm (7,87±0,20 pouces)"
+          ],
+          [
+            "Hauteur des fourches abaissées",
+            "80±5 mm (3,15±0,20 pouces)"
+          ],
+          [
+            "Largeur d'allée pour gerbage à angle droit",
+            "≤2000 mm, 1200*1000 mm Palette (1200 le long des fourches) (≤78,74 pouces, 48*40 pouces Palette (48 le long des fourches)) ≤1960 mm, 1200*800 mm Palette (1200 le long des fourchettes) (≤77,17 pouces, 48*31,5 pouces Palette (48 le long des fourches))"
+          ],
+          [
+            "Largeur extérieure des fourches",
+            "620 mm (24,41 inches)"
+          ],
+          [
+            "Mode de navigation",
+            "3D LiDAR-SLAM, VSLAM"
+          ],
+          [
+            "Hauteur de seuil / largeur de vide franchissables max.",
+            "10 mm (0,39 pouce) 35 mm (1,38 pouces)"
+          ],
+          [
+            "Capacité de franchissement de pente",
+            "3° / 8° (pleine charge / à vide)"
+          ],
+          [
+            "Temps de charge",
+            "Environ 2 h, tension d'entrée 200V~240Vac Environ 3,2h, tension d'entrée 100V~120Vac"
+          ],
+          [
+            "Autonomie",
+            "12 h (Sans chargement) 6 h (charge maximale)"
+          ]
+        ]
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Aperçu du produit - MP2000 Narrow Fork",
+        "image": "https://cdn.pudutech.com/S14_fb76ac7a7e.webp",
+        "rows": [
+          [
+            "Modèle",
+            "MPID01-N"
+          ],
+          [
+            "Dimensions hors tout",
+            "1585 x 910 x 1870 mm (62,40 x 35,83 x 73,62 inches)"
+          ],
+          [
+            "Charge maximale",
+            "2000 kg (4409,25 lbs)"
+          ],
+          [
+            "Hauteur de levage maximale",
+            "200±5 mm (7,87±0,20 pouces)"
+          ],
+          [
+            "Hauteur des fourches abaissées",
+            "80±5 mm (3,15±0,20 pouces)"
+          ],
+          [
+            "Largeur d'allée pour gerbage à angle droit",
+            "≤2000 mm, 1200*1000 mm Palette (1200 le long des fourches) ≤1960 mm, 1200*800 mm Palette (1200 le long des fourches) ≤78,74 pouces, 48*40 pouces Palette (48 le long des fourches) ≤77,17 pouces, 48*31,5 pouces Palette (48 le long des fourches)"
+          ],
+          [
+            "Largeur extérieure des fourches",
+            "550 mm (21,65 pouces)"
+          ],
+          [
+            "Mode de navigation",
+            "3D LiDAR-SLAM, VSLAM"
+          ],
+          [
+            "Hauteur de seuil / largeur de vide franchissables max.",
+            "10 mm (0,39 inches)/35 mm (1,38 inches)"
+          ],
+          [
+            "Capacité de franchissement de pente",
+            "3° / 8° (pleine charge / à vide)"
+          ],
+          [
+            "Temps de charge",
+            "Environ 2 h, tension d'entrée 200V~240Vac Environ 3,2h, tension d'entrée 100V~120Vac"
+          ],
+          [
+            "Autonomie",
+            "12 h (Sans chargement) 6 h (charge maximale)"
+          ]
+        ]
+      }
+    ]
+  },
+  "mt1": {
+    "title": "PUDU MT1",
+    "lead": "Balayeuse robotisée propulsée par l’IA",
+    "image": "https://cdn.pudutech.com/official-website/mt1/S1-1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/mt1/S1-1-h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/mt1/video_mt1_en.mp4",
+    "blocks": [
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU MT1 : « Élimine » la saleté et les déchets",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S2-1.mp4",
+            "alt": "PUDU MT1 : « Élimine » la saleté et les déchets"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Aucun débris trop gros ou trop petit",
+          "description": "Les brosses à double disque gèrent facilement les déchets plus gros, tels que les feuilles et les bouteilles. Elles ballaient dans le même temps efficacement les fines poussières et saletés afin de garantir qu’aucune petite particule ne subsiste suite au passage du robot.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S3-1.mp4",
+            "alt": "Aucun débris trop gros ou trop petit"
+          },
+          "stats": [
+            {
+              "value": "35 L",
+              "label": "Capacité du bac à déchets"
+            },
+            {
+              "value": "70 cm",
+              "label": "Largeur de nettoyage pratique"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle actif de la poussière",
+          "description": "Utilise une ventilation à pression négative à haut débit et un filtre efficace pour piéger les particules dans le bac à débris et éviter ainsi efficacement la pollution secondaire.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S3-2.mp4",
+            "alt": "Contrôle actif de la poussière"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Conçu pour les vastes sites",
+          "description": "Ce robot est pensé pour traiter des surfaces allant jusqu’à 100 000 mètres carrés en offrant un nettoyage à sec de qualité professionnelle.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S4-1.mp4",
+            "alt": "Conçu pour les vastes sites"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Reconnaissance des déchets par l’IA",
+          "description": "Le PUDU MT1 est équipé de caméras reposant sur l’IA capables de reconnaître et d’identifier différents types de déchets en temps réel. Il apprend et évolue donc en continu grâce à l’apprentissage profond et aux mises à jour de la base de données.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S5-1.webp",
+            "alt": "Reconnaissance des déchets par l’IA"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage localisé par l’IA",
+          "description": "Augmentation d'efficacité de 5 fois Ciblé et précis : le PUDU MT1 dispose d'un champ de vision ultra-large qui couvre aisément de vastes zones. Lors des patrouilles de routine, il détecte et nettoie efficacement les déchets, rendant le nettoyage plus intelligent et pratique.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S6-1.mp4",
+            "alt": "Nettoyage localisé par l’IA"
+          },
+          "stats": [
+            {
+              "value": "500%",
+              "label": "Augmentation de l’efficacité"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Adaptation parfaite aux environnements dynamiques",
+          "description": "Positionnement intégré LiDAR SLAM + VSLAM : Le PUDU MT1 assure un fonctionnement flexible et adaptatif, s’ajustant rapidement aux environnements dynamiques.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S7-1.mp4",
+            "alt": "Adaptation parfaite aux environnements dynamiques"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Sécurité multi-capteur",
+          "description": "Grâce à sa perception tridimensionnelle des profondeurs et à la fusion de ses multiples capteurs pour la navigation et l’évitement des obstacles, le MT1 est capable de naviguer facilement dans les espaces complexes.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S7-2.webp",
+            "alt": "Sécurité multi-capteur"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Navigation dans les passages étroits",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S8-1.mp4",
+            "alt": "Navigation dans les passages étroits"
+          },
+          "eyebrow": "Mobilité supérieure",
+          "stats": [
+            {
+              "value": "75 cm",
+              "label": "Largeur de passage étroit"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage des bords sans espace",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S8-3.mp4",
+            "alt": "Nettoyage des bords sans espace"
+          },
+          "eyebrow": "Mobilité supérieure"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Poignée de direction extensible",
+          "description": "Cette fonctionnalité est particulièrement utile pour les interventions manuelles, permettant au personnel de déplacer sans effort le robot entre les zones.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S9-1.webp",
+            "alt": "Poignée de direction extensible"
+          },
+          "eyebrow": "Conception facile à utiliser"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Conception modulaire",
+          "description": "Le bac à déchets et autres consommables de nettoyage sont dotés de conceptions modulaires à dégagement rapide pour un entretien et un remplacement faciles.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S9-2.webp",
+            "alt": "Conception modulaire"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/mt1/S9-3.webp",
+              "alt": ""
+            }
+          ],
+          "eyebrow": "Conception facile à utiliser"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Station à vidage automatique",
+          "description": "Vidage déclenché → Retour à la station → Vidage automatique → Reprise du nettoyage\nLe PUDU MT1 rejoint automatiquement la station et vide les déchets dans une poubelle installée sur site. Il retourne ensuite sur sa zone de travail et reprend le nettoyage sans intervention manuelle.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Auto_dumping_Station_1_b1aa966d1c.webp",
+            "alt": "Station à vidage automatique"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement continu 24h/24 et 7j/7",
+          "description": "Avec sa longue autonomie, sa charge rapide et son retour à la base automatisé, le PUDU MT1 fonctionne 24 heures/24 et 7 jours/7, complétant trois cycles de charge complète par jour pour assurer un nettoyage continu.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S10-1.webp",
+            "alt": "Fonctionnement continu 24h/24 et 7j/7"
+          },
+          "stats": [
+            {
+              "value": "8 h",
+              "label": "Autonomie max. de 8 h"
+            },
+            {
+              "value": "3 h",
+              "label": "Charge rapide en 3 h"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S11-1.webp",
+            "alt": "Ascenseurs"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Portes électroniques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S11-2.webp",
+            "alt": "Portes électroniques"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S11-3-en.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "设计美学",
+          "description": "Ce produit intègre habilement des formes carrées et circulaires, mettant en valeur une esthétique technologique minimaliste. Les lignes lisses et le design courbé des côtés de la carrosserie confèrent un fort sentiment de performance. En termes de composants fonctionnels, la connexion fluide entre la poubelle et la carrosserie met en valeur sa grande capacité. Le schéma de couleurs entièrement noir, combiné à divers matériaux et un savoir-faire artisanal, crée une riche impression de superposition, améliorant la texture et la durabilité. Dans l'interaction homme-robot, la poignée rétractable innovante et le design de l'écran à décollage rapide améliorent considérablement le confort et la commodité de l'utilisateur. La couverture avant rabattable optimise encore davantage l'expérience de maintenance. Le design global atteint un équilibre parfait entre fonctionnalité et esthétique.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S12-1.webp",
+            "alt": "设计美学"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/mt1/S12-2.webp",
+              "alt": ""
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/mt1/S12-3.webp",
+              "alt": ""
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/official-website/mt1/S13-1.webp",
+        "rows": [
+          [
+            "Dimensions du robot (L x l x H)",
+            "840 × 600 × 490 mm (33,1 en × 23,6 en × 19,3 in)"
+          ],
+          [
+            "Poids du robot",
+            "65 kg (143 lbs)"
+          ],
+          [
+            "Performance de nettoyage",
+            "Max 1800㎡/h (mode de nettoyage standard) Max 19375,04 ft²/h (mode nettoyage standard) Max 6000㎡/h (mode nettoyage spot) Max 64583,46 ft²/h (Mode nettoyage spot)"
+          ],
+          [
+            "Capacité du bac à déchets",
+            "35 l (1,2 pi³)"
+          ],
+          [
+            "运行时间",
+            "4 à 8 h (selon le niveau de nettoyage)"
+          ],
+          [
+            "Temps de charge",
+            "< 3 h"
+          ],
+          [
+            "Méthode de navigation",
+            "VSLAM+Marker+激光SLAM融合定位"
+          ],
+          [
+            "巡航速度",
+            "0,2 m/s ~ 1,2 m/s (0,66 ft/s-3,94 ft/s) (ajustable)"
+          ]
+        ]
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Station de vidage automatique",
+        "image": "https://cdn.pudutech.com/Auto_dumping_Station_2_65c3d0c98c.webp",
+        "rows": [
+          [
+            "Dimensions (L × l × H)",
+            "760mm*2010mm*680mm (29,9 en × 79,1 en × 26,8 in)"
+          ],
+          [
+            "Poids",
+            "57,8 kg (127,4 lb)"
+          ],
+          [
+            "Modèles compatibles",
+            "MT1, MT1 Max (associés au bac à déchets)"
+          ],
+          [
+            "Hauteur maximale prise en charge pour la poubelle",
+            "1 350 mm (53,1 po)"
+          ],
+          [
+            "Tension d’entrée",
+            "100–240 V CA"
+          ],
+          [
+            "Courant d’entrée",
+            "1,5 A, 10 A max."
+          ],
+          [
+            "Température de fonctionnement",
+            "−10 à 45 °C (14 à 113 °F)"
+          ],
+          [
+            "Température de stockage",
+            "−20 à 70 °C (−4 à 158 °F)"
+          ]
+        ]
+      },
+      {
+        "kind": "Notes",
+        "notes": [
+          "Station à vidage automatique et boîte à déchets sont des accessoires associés optionnels."
+        ]
+      }
+    ]
+  },
+  "mt1-max": {
+    "title": "PUDU MT1 Max",
+    "lead": "Balayeuse robotisée à perception 3D alimentée par l’IA",
+    "image": "https://cdn.pudutech.com/PC_198ae18ea2.webp",
+    "mobileImage": "https://cdn.pudutech.com/H5_9f0075cd09.webp",
+    "video": "https://cdn.pudutech.com/mt1_max_en_e4929448aa.mp4",
+    "blocks": [
+      {
+        "kind": "Faits saillants",
+        "highlights": [
+          {
+            "title": "Intégration de la perception 3D",
+            "icon": "https://cdn.pudutech.com/3_D_7655e3046b.svg"
+          },
+          {
+            "title": "Nettoyage Magique",
+            "icon": "https://cdn.pudutech.com/Magic_Cleaning_55355144b5.svg"
+          },
+          {
+            "title": "Interaction Active Intelligente",
+            "icon": "https://cdn.pudutech.com/_b562b930f1.svg"
+          },
+          {
+            "title": "Élimine toute saleté et déchet de l'établissement",
+            "icon": "https://cdn.pudutech.com/_35527b57d5.svg"
+          },
+          {
+            "title": "Nettoyage adaptatif par IA",
+            "icon": "https://cdn.pudutech.com/AI_0a43d08810.svg"
+          },
+          {
+            "title": "Couvre jusqu'à 100 000㎡",
+            "icon": "https://cdn.pudutech.com/100_000_566b40e16a.svg"
+          },
+          {
+            "title": "Mise à niveau de l'évitement intelligent des obstacles",
+            "icon": "https://cdn.pudutech.com/_d1a028a3ed.svg"
+          },
+          {
+            "title": "Station de vidage automatique",
+            "icon": "https://cdn.pudutech.com/Auto_dumping_Station_ic_74004fff98.svg"
+          }
+        ]
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Perception 3D améliorée",
+          "description": "Équipé d'un système de perception 3D (3D LiDAR + fusion multi-capteurs), MT1 Max cartographie précisément les environnements, détecte les obstacles en temps réel et navigue efficacement même sous de hauts plafonds, la nuit ou en cas de fortes interférences, garantissant des performances fiables pour les tâches de nettoyage complexes.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/3_D_251d4da32b.mp4",
+            "alt": "Perception 3D améliorée"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Élimine toute saleté et déchet de l'établissement",
+          "description": "MT1 Max élimine tout, des mégots de cigarette et bouts de papier aux grandes bouteilles, en un seul passage.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_52ee0d8785.mp4",
+            "alt": "Élimine toute saleté et déchet de l'établissement"
+          },
+          "stats": [
+            {
+              "value": "70 cm",
+              "label": "Largeur de balayage"
+            },
+            {
+              "value": "35 L",
+              "label": "Capacité du bac à déchets"
+            },
+            {
+              "value": "0 cm",
+              "label": "Nettoyage bord à bord"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage automatique du filtre",
+          "description": "Nettoie automatiquement le filtre pour une boucle intégrée d'opération et de maintenance, minimisant l'intervention manuelle et maximisant la productivité continue.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_fd5c9ccba3.webp",
+            "alt": "Nettoyage automatique du filtre"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage Magique",
+          "description": "MT1 Max dispose d'une architecture double puce pour un traitement IA plus rapide et précis avec redondance intégrée. La collaboration matériel-logiciel synchronise capteurs et moteurs, permettant nettoyage adaptatif IA, reconnaissance des déchets et nettoyage ciblé.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Magic_cleaning_PC_8622df645a.webp",
+            "alt": "Nettoyage Magique"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Stratégie de nettoyage adaptatif IA",
+          "description": "Adaptation du mode de nettoyage : Mode léger déclenchent une réduction automatique de puissance pour éviter la dispersion ; mode lourd augmentent la puissance pour un nettoyage en profondeur.\nAdaptation de la posture : Ajuste automatiquement l'angle pour guider les débris dans l'espace entre les deux brosses, réduisant les oublis.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/Ai_8750fac080.mp4",
+            "alt": "Stratégie de nettoyage adaptatif IA"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Évitement dynamique des véhicules",
+          "description": "MT1 Max propose un système d'évitement d'obstacles entièrement amélioré avec LiDAR 3D, permettant une évitement dynamique plus intelligente et des stratégies différenciées. MT1 Max peut s'arrêter pour laisser passer les véhicules, s'arrêter aux entrées de voie ou s'écarter tout en gardant l'itinéraire dégagé et la circulation intacte.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_3e2485bf77.webp",
+            "alt": "Évitement dynamique des véhicules"
+          },
+          "eyebrow": "Mise à niveau de l'évitement intelligent des obstacles"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Évitement des piétons et animaux",
+          "description": "Réagit rapidement aux mouvements soudains ou au passage d'animaux, renforçant la sécurité globale.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_f4d24d53b1.webp",
+            "alt": "Évitement des piétons et animaux"
+          },
+          "eyebrow": "Mise à niveau de l'évitement intelligent des obstacles"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Station de vidage automatique",
+          "description": "Vidage déclenché → Retour à la station → Vidage automatique → Reprise du nettoyage\nLe PUDU MT1 rejoint automatiquement la station et vide les déchets dans une poubelle installée sur site. Il retourne ensuite sur sa zone de travail et reprend le nettoyage sans intervention manuelle.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Auto_dumping_Station_1_a8edbd08fa.webp",
+            "alt": "Station de vidage automatique"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Interaction Active Intelligente",
+          "description": "MT1 Max propose des améliorations multidimensionnelles de sécurité. Alliant protection structurelle à des réponses intelligentes, ainsi qu'aux alertes sonores et visuelles, à la montée de pente et au dépassement des obstacles, ainsi qu'à l'évitement proactif de la pluie, il détecte activement son environnement et y réagit intelligemment. Une étanchéité IP54 complète protège contre l'entrée de poussière et les pulvérisations d'eau pour une fiabilité constante. Capteur de gouttes d'eau* : détecte automatiquement les gouttes d'eau et déclenche un mode d'évitement protecteur, guidant le robot vers des zones sûres tout en réduisant les risques électriques.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_3ba0bcad5a.webp",
+            "alt": "Interaction Active Intelligente"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Interaction Active Intelligente",
+          "description": "Équipé d'un gyrophare de 1,2 mètre et d'un projecteur de sécurité, associés à des alarmes sonores et visuelles, MT1 Max améliore la visibilité pour piétons et véhicules, prévenant activement les risques potentiels.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_a8dd27aa28.webp",
+            "alt": "Interaction Active Intelligente"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement continu 24h/24 et 7j/7",
+          "description": "Batteries haute capacité, charge rapide et technologie d'auto-docking assurent un fonctionnement continu 24h/24 pour répondre aux besoins de nettoyage intensif sans interruption.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_ecf3900c8d.webp",
+            "alt": "Fonctionnement continu 24h/24 et 7j/7"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_1_ba75490ed1.webp",
+            "alt": "Ascenseurs"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Portes électroniques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_2_f470268692.webp",
+            "alt": "Portes électroniques"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/pdlink_a4a36ac94a.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/parameters_robot_db8ac9e6cc.png",
+        "rows": [
+          [
+            "Capacités de nettoyage",
+            "840 × 600 × 675 mm (33*23,6*26,6 in)"
+          ],
+          [
+            "Poids",
+            "85 kg (187,39 lbs)"
+          ],
+          [
+            "Capacités de nettoyage​",
+            "Balayage"
+          ],
+          [
+            "Performance de nettoyage",
+            "Nettoyage du couvercle max. 2200㎡/h (23680,6 ft²/h) Nettoyage spot Max. 7000㎡/h (75 347 ft²/h)"
+          ],
+          [
+            "Temps de charge",
+            "＜3,5 h"
+          ],
+          [
+            "运行时间",
+            "5-10 h, mode standard 8 h"
+          ],
+          [
+            "Capacité de la batterie",
+            "60 Ah"
+          ],
+          [
+            "巡航速度",
+            "0,2 m/s ~ 1,2 m/s (réglable) (0,66 ft/s–3,94 ft/s)"
+          ],
+          [
+            "Largeur de nettoyage",
+            "70 cm (avec brosse latérale) (27,6 in)"
+          ],
+          [
+            "Navigation",
+            "VSLAM + Marqueur + 3D LiDAR SLAM"
+          ],
+          [
+            "Capacité du bac à déchets",
+            "35 L (9,25 gal US)"
+          ]
+        ]
+      },
+      {
+        "kind": "Notes",
+        "notes": [
+          "*Ne pas effectuer de nettoyage par temps extrême."
+        ]
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Spécifications de la station à vidage automatique",
+        "image": "https://cdn.pudutech.com/Auto_dumping_Station_2_1c1016d164.webp",
+        "rows": [
+          [
+            "Dimensions (L × l × H)",
+            "760 × 2 010 × 680 mm (29,9 × 79,1 × 26,8 po)"
+          ],
+          [
+            "Poids",
+            "57,8 kg (127,4 lb)"
+          ],
+          [
+            "Modèles compatibles",
+            "MT1, MT1 Max (associés au bac à déchets)"
+          ],
+          [
+            "Hauteur maximale prise en charge pour la poubelle",
+            "1 350 mm (53,1 po)"
+          ],
+          [
+            "Tension d’entrée",
+            "100–240 V CA"
+          ],
+          [
+            "Courant d’entrée",
+            "1,5 A, 10 A max."
+          ],
+          [
+            "Température de fonctionnement",
+            "−10 à 45 °C (14 à 113 °F)"
+          ],
+          [
+            "Température de stockage",
+            "−20 à 70 °C (−4 à 158 °F)"
+          ]
+        ]
+      }
+    ]
+  },
+  "mt1-vac": {
+    "title": "PUDU MT1 Vac",
+    "lead": "Balayeuse & aspirateur robotisé alimenté par l’IA",
+    "image": "https://cdn.pudutech.com/PC_50e31c6dce.webp",
+    "mobileImage": "https://cdn.pudutech.com/H5_faf66d19ba.webp",
+    "video": "https://cdn.pudutech.com/mt1_vac_en_2782175e1b.mp4",
+    "blocks": [
+      {
+        "kind": "Faits saillants",
+        "highlights": [
+          {
+            "title": "Aspiration puissante",
+            "icon": "https://cdn.pudutech.com/1_9e5c74a337.png"
+          },
+          {
+            "title": "Haute efficacité",
+            "icon": "https://cdn.pudutech.com/2_ecc46d2fa8.png"
+          },
+          {
+            "title": "Autonomie Prolongée",
+            "icon": "https://cdn.pudutech.com/3_b8e3fee0aa.png"
+          },
+          {
+            "title": "Nettoyage adaptatif piloté par IA",
+            "icon": "https://cdn.pudutech.com/4_d97004e64a.png"
+          },
+          {
+            "title": "Module Dépoussiérage Démontage Rapide",
+            "icon": "https://cdn.pudutech.com/5_846b67d2b3.png"
+          },
+          {
+            "title": "kit d'aspiration manuelle",
+            "icon": "https://cdn.pudutech.com/6_5645152c96.png"
+          }
+        ]
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Double efficacité, nettoyage sans poussière",
+          "description": "Aspirations profonde à double ventilateur : dotée d'un nouveau système à double conduit d'air indépendant, l'efficacité d'aspiration est augmentée de 200 %. La forte aspiration empêche la poussière de se diffuser, permettant de gérer efficacement divers sols complexes.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_ec8c89ddad.mp4",
+            "alt": "Double efficacité, nettoyage sans poussière"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Aspiration puissante pour un nettoyage en profondeur",
+          "description": "Une puissance d'aspiration élevée élimine facilement la saleté incrustée et les débris tenaces.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_85130ee9d1.mp4",
+            "alt": "Aspiration puissante pour un nettoyage en profondeur"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Large couverture de nettoyage",
+          "description": "Largeur d'aspiration extra-large de 55 cm : par rapport à la plupart des aspirateurs commerciaux traditionnels, chaque passage couvre deux fois plus de surface, réduisant considérablement le temps de nettoyage et améliorant l'efficacité.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_eea15b1943.webp",
+            "alt": "Large couverture de nettoyage"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Séparation poussière/déchets, nettoyage longue durée",
+          "description": "Le système de grande capacité gère le nettoyage de grandes surfaces en un seul passage, réduisant significativement les vidanges fréquentes.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_b0754a7bb0.webp",
+            "alt": "Séparation poussière/déchets, nettoyage longue durée"
+          },
+          "stats": [
+            {
+              "value": "6 L",
+              "label": "Poubelle"
+            },
+            {
+              "value": "14 L",
+              "label": "Sacs à poussière"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Filtration de l'air ultra‑fine",
+          "description": "Le système de filtration de qualité HEPA capture plus de 98 % des particules aussi petites que 0,3 μm, aidant à maintenir un air pur tout au long du processus de nettoyage. Pour des besoins de filtration plus élevés, un filtre HEPA 13 en option est disponible, offrant un rendement allant jusqu'à 99,97 %.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_5fa17b9140.mp4",
+            "alt": "Filtration de l'air ultra‑fine"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Adaptation parfaite aux environnements dynamiques",
+          "description": "Positionnement intégré LiDAR SLAM + VSLAM : Le PUDU MT1 assure un fonctionnement flexible et adaptatif, s’ajustant rapidement aux environnements dynamiques.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/vslam_db913f0466.webp",
+            "alt": "Adaptation parfaite aux environnements dynamiques"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Pour tapis et sols durs",
+          "description": "La reconnaissance des sols par IA identifie en temps réel tapis et sols durs, ajustant automatiquement l'aspiration et la vitesse des brosses. Elle protège les surfaces délicates tout en assurant un nettoyage efficace et puissant.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_97dd8bc59d.webp",
+            "alt": "Pour tapis et sols durs"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage ciblé intelligent",
+          "description": "Détection par vision IA et planification intelligente de trajectoire : avec un large champ de vision, le MT1 Vac peut scanner de grandes zones, détecter les déchets lors de l'inspection et les nettoyer immédiatement — rendant le nettoyage plus intelligent et pratique.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_2af982a350.mp4",
+            "alt": "Nettoyage ciblé intelligent"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Maintenance aisée, remplacements sans outils",
+          "description": "Les composants modulaires sont conçus pour un remplacement rapide. Serpillière à poussière, bac à poussière, poubelle, brosse à rouleau et brosses latérales se changent en quelques secondes sans outil — réduisant le temps et le coût de maintenance.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_b39cad0b5c.webp",
+            "alt": "Maintenance aisée, remplacements sans outils"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage bord à bord",
+          "description": "Propulsé par des capteurs de haute précision et des algorithmes dynamiques, il reste au plus près des murs et des piliers pour assurer un nettoyage bord à bord sans zone manquée.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_885c0f5515.mp4",
+            "alt": "Nettoyage bord à bord"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement à faible dégagement de 52 cm",
+          "description": "Se glisse facilement sous les étagères et les canapés pour nettoyer les zones difficiles d'accès et les coins.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_dd5b5b846e.mp4",
+            "alt": " 52 cm de hauteur libre minimale"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Dégagement de chemin de 75 cm et évitement intelligent des obstacles",
+          "description": "Navigue aisément dans les allées étroites. Combine reconnaissance d'obstacles en temps réel et reroutage intelligent pour gérer en toute sécurité des agencements complexes.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_25cdf2ab66.mp4",
+            "alt": "Dégagement de 75 cm & évitement intelligent des obstacles"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "kit d'aspiration manuelle",
+          "description": "L'extension à aspirateur manuel permet de nettoyer les flancs, les murs et les surfaces vitrées du canapé. Une portée flexible vers les bords, les surfaces hautes et les objets de meublesse — des zones auxquelles les robots ordinaires ont du mal à accéder — pour un nettoyage sur tout l'espace.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_64df6955f8.mp4",
+            "alt": "kit d'aspiration manuelle"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Autonomie prolongée, performance continue",
+          "description": "Avec une grande batterie, un système de charge rapide et une station de charge automatique, le MT1 Vac prend en charge un fonctionnement 24/7 — toujours prêt pour des besoins de nettoyage fréquents.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_b27dae1e4f.webp",
+            "alt": "Autonomie prolongée, performance continue"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_1_ba75490ed1.webp",
+            "alt": "Ascenseurs"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Portes électroniques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_2_f470268692.webp",
+            "alt": "Portes électroniques"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_3_13bc66f3fd.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "IOT万物互联"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/product_overview_e76e5ebf8c.png",
+        "rows": [
+          [
+            "Capacités de nettoyage",
+            "840 x 600 x 490 mm (33*23,6*19,3 in)"
+          ],
+          [
+            "​​Poids",
+            "75 kg (165,35 lbs)"
+          ],
+          [
+            "Performance de nettoyage",
+            "Max.1400 ㎡/h (15 069,47 ft²/h)"
+          ],
+          [
+            "Capacités de nettoyage​",
+            "Balayage, aspiration, dépoussiérage à la serpillière"
+          ],
+          [
+            "Temps de charge",
+            ""
+          ],
+          [
+            "运行时间",
+            "3-6,5 h Mode standard de balayage et d'aspiration sur sols durs : 4h"
+          ],
+          [
+            "巡航速度",
+            "0,2 m/s ~ 1,2 m/s (0,66 ft/s – 3,94 ft/s) (ajustable)"
+          ],
+          [
+            "Niveau de filtration de l'air",
+            "H11 (option H13)"
+          ],
+          [
+            "Largeur d'aspiration",
+            "55 cm (21,7 in)"
+          ],
+          [
+            "Largeur de balayage",
+            "70 cm (27,6 in) (avec brosse latérale)"
+          ],
+          [
+            "Navigation",
+            "VSLAM + Marqueur + LiDAR SLAM"
+          ],
+          [
+            "Largeur minimale de passage",
+            "Largeur minimale : 75 cm (29,53 in) Hauteur minimale : 52 cm (20,47 in)"
+          ],
+          [
+            "Capacité du sac à poussière",
+            "14 L (7 L*2) 0,494 ft³ (0,247 ft³*2)"
+          ],
+          [
+            "Capacité de la poubelle",
+            "6 L (0,21 ft³)"
+          ]
+        ]
+      }
+    ]
+  },
+  "d5": {
+    "title": "PUDU D5 Series",
+    "lead": "Robot quadrupède autonome industriel",
+    "image": "https://cdn.pudutech.com/head_PC_683bbf1424.webp",
+    "mobileImage": "https://cdn.pudutech.com/head_H5_47fb774031.webp",
+    "video": "https://cdn.pudutech.com/D5_1080p_eefa98e614.mp4",
+    "blocks": [
+      {
+        "kind": "Faits saillants",
+        "highlights": [
+          {
+            "title": "Plateforme informatique haute performance de 275 TOPS",
+            "icon": "https://cdn.pudutech.com/NVIDIA_2b45a7b936.svg"
+          },
+          {
+            "title": "Perception 360° pour la sécurité",
+            "icon": "https://cdn.pudutech.com/360_6ae923a53a.svg"
+          },
+          {
+            "title": "Mobilité tout-terrain",
+            "icon": "https://cdn.pudutech.com/_a5275c2bb9.svg"
+          },
+          {
+            "title": "Adaptabilité tous temps",
+            "icon": "https://cdn.pudutech.com/_eb55841995.svg"
+          },
+          {
+            "title": "Interaction vocale & gestuelle intuitive",
+            "icon": "https://cdn.pudutech.com/_12c0a5713f.svg"
+          },
+          {
+            "title": "Compatible avec de multiples périphériques",
+            "icon": "https://cdn.pudutech.com/_e7d6a8a14a.svg"
+          }
+        ]
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Navigation autonome avec perception 360°",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_179a69f8e9.mp4",
+            "alt": "Navigation autonome avec perception 360°"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Informatique haute performance",
+          "description": "Basé sur l’architecture double processeur NVIDIA Orin + RK3588, offrant jusqu’à 275 TOPS de puissance de calcul. Système à chambre à vapeur et double ventilation pour un fonctionnement stable même sous forte charge continue.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_18fb48a189.webp",
+            "alt": "Informatique haute performance"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Perception de précision 360°",
+          "description": "Deux LiDARs sphériques 96 lignes* combinés à quatre caméras fisheye créent un système de perception à couverture complète, permettant un positionnement centimétrique et une évitement dynamique précis des obstacles.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_edfe2b854a.webp",
+            "alt": "Perception de précision 360°"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mobilité tout-terrain adaptée aux environnements complexes",
+          "description": "Franchit facilement des marches de 25 cm et des pentes de 45°. Vitesse jusqu’à 5 m/s pour des déplacements rapides et stables en milieu urbain ou hors route.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_0770cb9c27.mp4",
+            "alt": "Mobilité tout-terrain adaptée aux environnements complexes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Conçu pour fonctionner de manière fiable dans des conditions extérieures exigeantes",
+          "description": "Le PUDU D5 fonctionne dans une large plage de températures, prend en charge les démarrages à froid jusqu'à -10°C et bénéficie d'une protection IP67 pour garantir des performances fiables sous la pluie, la neige, la poussière et dans des conditions climatiques variables.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_15a7a71e4c.webp",
+            "alt": "Conçu pour fonctionner de manière fiable dans des conditions extérieures exigeantes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Conçu pour fonctionner de manière fiable dans des conditions extérieures exigeantes",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/2_0dcc64b901.webp",
+            "alt": "Conçu pour fonctionner de manière fiable dans des conditions extérieures exigeantes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Interaction multimodale",
+          "description": "D5 combine commande vocale et gestuelle avec plus de 10 gestes naturels, via détection profonde et matrice de 6 micros. Réduction de bruit AI et localisation sonore pour des réponses précises même en environnement bruyant.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_e3f0d01c66.webp",
+            "alt": "Interaction multimodale"
+          },
+          "eyebrow": "Interaction naturelle et suivi omnidirectionnel"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Suivi intelligent",
+          "description": "Avec évitement dynamique et prédiction de trajectoire, D5 suit précisément l’utilisateur en zone dense, adaptant sa trajectoire en temps réel pour un déplacement fluide et sûr.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_0bc23ef7b4.mp4",
+            "alt": "Suivi intelligent"
+          },
+          "eyebrow": "Interaction naturelle et suivi omnidirectionnel"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Vision & contrôle à distance, toujours sous contrôle",
+          "description": "Système de contrôle RCOS : surveillez l’état en temps réel et envoyez des commandes instantanément.\nFlux vidéo : vues panoramiques en direct des caméras pour une visibilité complète sur site.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_zh_eb419f7239.webp",
+            "alt": "Vision & contrôle à distance, toujours sous contrôle"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Caisse de livraison métallique",
+          "description": "Architecture ouverte compatible avec modules tels que caisses de livraison et nacelles d’inspection—idéal pour sécurité, inspection, logistique, recherche, etc.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_440162cb7c.webp",
+            "alt": "Caisse de livraison métallique"
+          },
+          "eyebrow": "Extension modulaire pour possibilités infinies"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Kit d’inspection",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/2_a135f8a335.webp",
+            "alt": "Kit d’inspection"
+          },
+          "eyebrow": "Extension modulaire pour possibilités infinies"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Station de charge",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/3_9c7814aeae.webp",
+            "alt": "Station de charge"
+          },
+          "eyebrow": "Extension modulaire pour possibilités infinies"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Deux formes, maîtrise totale du terrain",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_532b3cabc7.mp4",
+            "alt": "Deux formes, maîtrise totale du terrain"
+          }
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "PUDU D5",
+        "image": "https://cdn.pudutech.com/PUDU_D5_567f811337.png",
+        "rows": [
+          [
+            "Dimensions en position debout",
+            "900 × 543 × 572 mm\n(35,4* 21,4*22,5 in)"
+          ],
+          [
+            "Poids (batterie incluse)",
+            "56kg (123,4lbs)"
+          ],
+          [
+            "Plateforme informatique",
+            "NVIDIA Jetson Orin AGX 64GB + RK3588"
+          ],
+          [
+            "Capteurs de perception",
+            "Double LiDAR 3D + quatre caméras fisheye"
+          ],
+          [
+            "Couple maximal des articulations",
+            "165 Nm (121,7 lb·ft)"
+          ],
+          [
+            "Capacité de la batterie",
+            "1000 Wh"
+          ],
+          [
+            "Autonomie",
+            "2 ~ 2,5 h"
+          ],
+          [
+            "Charge utile en marche continue",
+            "20–30 kg (44–66 lbs)"
+          ],
+          [
+            "Hauteur maximale de marche",
+            "30 cm (11,8 in)"
+          ],
+          [
+            "Capacité en pente",
+            "Montée 45°, descente 45°"
+          ],
+          [
+            "Capacité de démarrage à froid",
+            "Sous –10°C (sous 14°F)"
+          ],
+          [
+            "Indice de protection",
+            "IP67"
+          ],
+          [
+            "Navigation autonome",
+            "Pris en charge"
+          ],
+          [
+            "Suivi autonome",
+            "Pris en charge"
+          ],
+          [
+            "语音交互",
+            "Pris en charge"
+          ]
+        ]
+      },
+      {
+        "kind": "Spécifications",
+        "title": "PUDU D5-W",
+        "image": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
+        "rows": [
+          [
+            "Dimensions en position debout",
+            "900 mm × 543 mm × 572 mm (35,4* 21,4*22,5 in)"
+          ],
+          [
+            "Poids (batterie incluse)",
+            "56kg (123,4lbs)"
+          ],
+          [
+            "Plateforme informatique",
+            "NVIDIA Jetson Orin AGX 64GB + RK3588"
+          ],
+          [
+            "Capteurs de perception",
+            "Double LiDAR 3D + quatre caméras fisheye"
+          ],
+          [
+            "Couple maximal des articulations",
+            "165 Nm (121,7 lb·ft)"
+          ],
+          [
+            "Capacité de la batterie",
+            "1000 Wh"
+          ],
+          [
+            "Autonomie",
+            "2 ~ 3 h"
+          ],
+          [
+            "Charge utile en marche continue",
+            "20–30 kg (44–66 lbs)"
+          ],
+          [
+            "Hauteur maximale de marche",
+            "25 cm (9,84 in)"
+          ],
+          [
+            "Capacité en pente",
+            "Montée 45°, descente 45°"
+          ],
+          [
+            "Capacité de démarrage à froid",
+            "Sous –10°C (sous 14°F)"
+          ],
+          [
+            "Indice de protection",
+            "IP67"
+          ],
+          [
+            "Navigation autonome",
+            "Pris en charge"
+          ],
+          [
+            "Suivi autonome",
+            "Pris en charge"
+          ],
+          [
+            "语音交互",
+            "Pris en charge"
+          ]
+        ]
+      },
+      {
+        "kind": "Notes",
+        "notes": [
+          "1. Certaines fonctionnalités ne sont pas encore disponibles ; veuillez consulter la documentation produit la plus récente.",
+          "2. Le produit est mis à jour en continu. La version livrée peut différer légèrement des supports promotionnels. Veuillez confirmer les détails avec votre commercial.",
+          "3. Les accessoires tels que le kit d’inspection et la station de charge sont optionnels et vendus séparément.",
+          "4. Toutes les données de performance sont issues de tests en laboratoire. Les résultats réels peuvent varier selon l’environnement.",
+          "5. La série PUDU D5 est équipée de deux LiDARs haute précision 96 lignes en configuration standard. Pour les applications spécialisées nécessitant une perception renforcée, une mise à niveau vers deux LiDARs 192 lignes est disponible sur demande."
+        ]
+      }
+    ]
+  },
+  "sh1": {
+    "title": "PUDU SH1",
+    "lead": "Autolaveuse verticale intelligente",
+    "image": "https://cdn.pudutech.com/official-website/pudush/screen01/1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/pudush/screen01/1_h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/pudush/screen01/video_pudush1.mp4",
+    "blocks": [
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Ne laisse aucune saleté derrière lui",
+          "description": "Comparé à une serpillière classique, SH1 économise 80 % sur l'utilisation d'eau et de produits nettoyants et réduit le temps de nettoyage de 70 %. Un nettoyage puissant à haute pression et haute fréquence dissout rapidement même les taches les plus dures, restaurant instantanément le sol à un état impeccable. 27 KG Pression de la brosse 350 tr/min Vitesse de la brosse 70% Efficacité de nettoyage 80% Utilisation de l'eau et des solutions",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen02/1.mp4",
+            "alt": "Ne laisse aucune saleté derrière lui"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Capacité de nettoyage et séchage instantané",
+          "description": "20000pa Puissance d'aspiration Le puissant moteur sans balais et la raclette sèchent le sol rapidement et efficacement, évitant la pollution secondaire et offrant un excellent résultat de nettoyage.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen03/1.mp4",
+            "alt": "Capacité de nettoyage et séchage instantané"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Séparation air-liquide-débris",
+          "description": "Le PUDU SH1 dispose d'un réservoir d'eaux usées pionnière sur le marché avec un système de séparation air-solide-liquide, séparant sans effort les gaz, liquides et particules solides, facilitant un traitement fluide pour les déchets humides et secs, et éliminant le risque d'obstructions des drains. [*]",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen04/1.mp4",
+            "alt": "Séparation air-liquide-débris"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage multidimensionnel",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen05/1_en.webp",
+            "alt": "Nettoyage multidimensionnel"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage vertical des surfaces",
+          "description": "Équipé d’accessoires innovants, le PUDU SH1 excelle dans le nettoyage des surfaces verticales et élimine efficacement la saleté des vitrines en verre, des murs carrelés, des miroirs et des fenêtres, tout cela en toute simplicité et avec une grande précision.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen06/1.mp4",
+            "alt": "Nettoyage vertical des surfaces"
+          },
+          "eyebrow": "Nettoyage multidimensionnel"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage des zones mortes",
+          "description": "Équipé de accessoires spécialisés, le PUDU SH1 étend sans effort ses capacités de nettoyage, garantissant que même les zones les plus difficiles d'accès restent impeccables.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen06/2.mp4",
+            "alt": "Nettoyage des zones mortes"
+          },
+          "eyebrow": "Nettoyage multidimensionnel"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage horizontal des surfaces",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen07/1.webp",
+            "alt": "Nettoyage horizontal des surfaces"
+          },
+          "eyebrow": "Nettoyage multidimensionnel"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage des espaces à profil bas",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen07/4.webp",
+            "alt": "Nettoyage des espaces à profil bas"
+          },
+          "eyebrow": "Nettoyage multidimensionnel"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage Surround à 360°",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen07/2.webp",
+            "alt": "Nettoyage Surround à 360°"
+          },
+          "eyebrow": "Nettoyage multidimensionnel"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage des bords",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen07/3.webp",
+            "alt": "Nettoyage des bords"
+          },
+          "eyebrow": "Nettoyage multidimensionnel"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Normal",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/1.webp",
+            "alt": "Normal"
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Intense",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/2.webp",
+            "alt": "Intense"
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "ÉCO",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/3.webp",
+            "alt": "ÉCO"
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Accessoire ÉCO",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/4.webp",
+            "alt": "Accessoire ÉCO"
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Peu de résidus",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/5.webp",
+            "alt": "Peu de résidus"
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Trempage",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/6.webp",
+            "alt": "Trempage"
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "产品配件",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/7.webp",
+            "alt": "产品配件"
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Aspiration d’eau",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/8.webp",
+            "alt": "Aspiration d’eau"
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Brosse max.",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/9.webp",
+            "alt": "Brosse max."
+          },
+          "eyebrow": "Plusieurs modes de nettoyage"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Restauration",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/1.svg",
+            "alt": "Restauration"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyeur sous contrat",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/2.svg",
+            "alt": "Nettoyeur sous contrat"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Supermarché",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/3.svg",
+            "alt": "Supermarché"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Soins de Santé",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/4.svg",
+            "alt": "Soins de Santé"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Vente au détail",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/5.svg",
+            "alt": "Vente au détail"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Transport",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/6.svg",
+            "alt": "Transport"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Hôtels",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/7.svg",
+            "alt": "Hôtels"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fabrication",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/8.svg",
+            "alt": "Fabrication"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Éducation",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/9.svg",
+            "alt": "Éducation"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Plus",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/10.svg",
+            "alt": "Plus"
+          },
+          "eyebrow": "Secteurs"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Surveillance des composants",
+          "description": "Réservoir de récupération plein, réservoir de solution faible, défaillance moteur à vide, défaillance moteur de balaise.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen10/1_en.webp",
+            "alt": "Surveillance des composants"
+          },
+          "eyebrow": "Interface à écran tactile"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Surveillance des consommables",
+          "description": "Brosses à récurer, tampons de polissage, lames de raclette.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen10/2_en.webp",
+            "alt": "Surveillance des consommables"
+          },
+          "eyebrow": "Interface à écran tactile"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Formation à l’écran",
+          "description": "Fournit des instructions complètes à l’utilisateur, notamment pour l’entretien de la batterie, la sélection du type de brosse, la fonctionnalité de la raclette et l’entretien du réservoir d’eau, avec des manuels d’installation intuitifs et des vidéos d’instruction.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen10/3_en.webp",
+            "alt": "Formation à l’écran"
+          },
+          "eyebrow": "Interface à écran tactile"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Rapport de nettoyage PUDU",
+          "description": "Recevez des notifications post-nettoyage qui fournissent des informations sur votre session de nettoyage. Vous obtiendrez des rapports détaillés sur la durée du nettoyage, l’utilisation d’eau et la zone nettoyée, pour obtenir une vue d’ensemble de vos performances de nettoyage une fois le travail terminé.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen11/1_en.webp",
+            "alt": "Rapport de nettoyage PUDU"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Conception modulaire",
+          "description": "La conception à dégagement rapide du PUDU SH1 simplifie le processus de nettoyage et d’entretien. Les brosses à récurer, les raclettes, les réservoirs d’eau et les batteries sont tous conçus pour être facilement retirés et remis en place, permettant un entretien sans tracas et un délai d’exécution efficace.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen12/1.webp",
+            "alt": "Conception modulaire"
+          }
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/official-website/pudush/robot-pudush.png",
+        "rows": [
+          [
+            "Dimensions du produit",
+            "49 x 53 x 120 cm"
+          ],
+          [
+            "Poids du produit",
+            "17 kg"
+          ],
+          [
+            "Productivité du nettoyage",
+            "1 100 à 1 600 m²/h"
+          ],
+          [
+            "Largeur de fonctionnement",
+            "44 cm"
+          ],
+          [
+            "Largeur de la raclette",
+            "49 cm"
+          ],
+          [
+            "Capacité du réservoir d’eau propre",
+            "4 l"
+          ],
+          [
+            "Capacité du réservoir d’eau sale",
+            "4 l"
+          ],
+          [
+            "Capacité de la batterie",
+            "18 Ah"
+          ],
+          [
+            "运行时间",
+            "Mode Standard : 70 min\nMode ÉCO : 100 min"
+          ],
+          [
+            "Temps de charge",
+            "2,5 h"
+          ],
+          [
+            "Bruit",
+            "Mode Standard : 72 dB (A)\nMode ÉCO : 69 dB (A)"
+          ],
+          [
+            "Consommables",
+            "Pinceau : matériaux tendres, moyens et durs Pad : matériaux souples, moyens et durs Caoutchouc Squeegee : PRIMOthane, LINATEX"
+          ]
+        ]
+      },
+      {
+        "kind": "Notes",
+        "notes": [
+          "* : Le panier du filtre interne doit être acheté séparément."
+        ]
+      }
+    ]
+  },
+  "t150": {
+    "title": "PUDU T150",
+    "lead": "Robot de livraison industriel à charge légère",
+    "image": "https://cdn.pudutech.com/S1_head_pc_9ef3d31693.webp",
+    "mobileImage": "https://cdn.pudutech.com/S1_head_h5_3dceffdaea.webp",
+    "blocks": [
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU T150 Lifting",
+          "description": "Le PUDU T150 Lifting présente une hauteur maximale de levage de 2,36 in (60 mm), conçue pour les tâches de levage et de transport de matériaux dans des environnements industriels et d'entrepôt, offrant une performance automatisée de manipulation efficace et stable.\nPropulsé par une fusion multi-capteurs, il perçoit en continu les caractéristiques environnementales et la distribution des obstacles pour construire des cartes de haute précision permettant une localisation et une navigation autonomes. Lors de l'attribution des tâches, le système planifie de manière autonome les itinéraires optimaux basés sur des trajectoires cartographiées et des points de passage, et exécute des opérations de transport stables, permettant un flux continu et automatisé des matériaux dans des environnements complexes.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/T150_7bf3c39e90.webp",
+            "alt": "PUDU T150 Lifting"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU T150 Standard",
+          "description": "Le PUDU T150 est un robot de livraison industrielle conçu pour des applications de charge utile pesant 330 lb (150 kg), axé sur un déploiement rapide, un fonctionnement stable et un haut rendement, abaissant efficacement la barrière à l'automatisation industrielle pour les fabricants et les opérateurs logistiques.\nConstruit autour d'un châssis porteur de haute résistance, il présente une architecture très ouverte et une interface tactile intuitive pour une utilisation facile et une intégration rapide. Il convient parfaitement aux environnements d'entreposage de petits articles et à l'intralogistique dans des secteurs tels que l'électronique 3C, les composants plastiques, les biens de consommation à grande rotation, les cosmétiques et la mode rapide.\nLe T150 intègre des fonctionnalités IoT fondamentales, incluant l'accès autonome aux ascenseurs, le passage des portails/tourniquets et les fonctions d'appel à distance, permettant une opération flexible dans des environnements industriels complexes. Il offre également des interfaces matérielles et logicielles étendues pour l'intégration et l'expansion matérielle, aidant les utilisateurs à construire rapidement un système logistique automatisé stable et évolutif.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/T150_png_dd96ae1cb0.png",
+            "alt": "PUDU T150 Standard"
+          }
+        }
+      },
+      {
+        "kind": "Faits saillants",
+        "highlights": [
+          {
+            "title": "Déploiement rapide d'une heure",
+            "icon": "https://cdn.pudutech.com/S2_ic_1_1458139025.svg"
+          },
+          {
+            "title": "Navigation de précision et stabilité",
+            "icon": "https://cdn.pudutech.com/S2_ic_2_90d352040a.svg"
+          },
+          {
+            "title": "Conception monocoque de qualité aérospatiale",
+            "icon": "https://cdn.pudutech.com/S2_ic_3_ebcbc86452.svg"
+          },
+          {
+            "title": "Fonctionnement intuitif",
+            "icon": "https://cdn.pudutech.com/S2_ic_4_e6c01fc5c1.svg"
+          },
+          {
+            "title": "S'adapte facilement à des environnements complexes",
+            "icon": "https://cdn.pudutech.com/S2_ic_5_6744690522.svg"
+          },
+          {
+            "title": "Fonctionnement continu 24h/24 et 7j/7",
+            "icon": "https://cdn.pudutech.com/S2_ic_6_3c83f0072c.svg"
+          }
+        ]
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Installation et lancement en 60 minutes ou moins",
+          "description": "Aucune modification du site requise. Cartographie embarquée avec auto-réseautage multi-robot—sans serveurs locaux ni déploiement réseau. Véritable robotique industrielle plug-and-play.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S3_pc_c37ba82187.webp",
+            "alt": "Installation et lancement en 60 minutes ou moins"
+          },
+          "stats": [
+            {
+              "value": "10 minutes",
+              "label": "Cartographie terminée"
+            },
+            {
+              "value": "1 h",
+              "label": "Fonctionnement fiable"
+            },
+            {
+              "value": "3 mois",
+              "label": "Atteindre le ROI"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Navigation de précision et stabilité",
+          "description": "La localisation VSLAM + LiDAR SLAM permet une adaptation en temps réel à des environnements dynamiques, offrant un positionnement précis et un fonctionnement stable dans des conditions complexes pour une production ininterrompue.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S4_pc_3f99cc7122.jpg",
+            "alt": "Navigation de précision et stabilité"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Conception monocoque de qualité aérospatiale",
+          "description": "Des matériaux aérospatiaux à haute résistance et une conception monocoque assurent une résistance supérieure aux chocs. Conçu pour des cycles de travail intensifs, il garantit 5 ans de fonctionnement fiable et à haute efficacité.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_ebce32168c.webp",
+            "alt": "Conception monocoque de qualité aérospatiale"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement intuitif, utilisabilité instantanée",
+          "description": "Le T150 dispose d'un écran tactile intégré alimenté par un système d'exploitation propriétaire pour la distribution directe des tâches, le changement de mode et la configuration, supportant les pagers-boutons, le lien PUDU et l'intégration API pour un fonctionnement intuitif et efficace.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_zh_pc_6080449340.webp",
+            "alt": "Fonctionnement intuitif, utilisabilité instantanée"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Navigation stable dans les rayons à allées étroites",
+          "description": "Intégrant deux caméras RGBD et un LiDAR double 360° avec une navigation multi-niveaux pilotée par IA et une capacité d'évitement d'obstacles, ce robot assure un positionnement précis et un fonctionnement fluide et stable dans des environnements industriels complexes.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_01_pc_b0462791a8.webp",
+            "alt": "Navigation stable dans les rayons à allées étroites"
+          },
+          "eyebrow": "S'adapte facilement à des environnements complexes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement flexible dans des voies non standard",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_02_pc_1cf807e459.webp",
+            "alt": "Fonctionnement flexible dans des voies non standard"
+          },
+          "eyebrow": "S'adapte facilement à des environnements complexes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement sécurisé dans le trafic mixte homme-robot",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_03_pc_2be3357c62.webp",
+            "alt": "Fonctionnement sécurisé dans le trafic mixte homme-robot"
+          },
+          "eyebrow": "S'adapte facilement à des environnements complexes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Évitement rapide des obstacles dans les passages confinés",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_04_pc_9e49848e13.webp",
+            "alt": "Évitement rapide des obstacles dans les passages confinés"
+          },
+          "eyebrow": "S'adapte facilement à des environnements complexes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Certifié de qualité industrielle",
+          "description": "Respectant les normes rigoureuses ISO 3691-4 et détenant une certification CE spécifique à l'industrie, ce robot garantit la sécurité opérationnelle et la stabilité de la production grâce à une conformité professionnelle et à l'assurance qualité.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_ISO_pc_bc627ebc7f.webp",
+            "alt": "Certifié de qualité industrielle"
+          },
+          "eyebrow": "S'adapte facilement à des environnements complexes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Échange rapide de batteries",
+          "description": "Avec un échange rapide de batterie, une recharge automatique et des options d'alimentation filaire, le T150 offre une disponibilité 24h/24 et 7j/7. Cet écosystème d'alimentation flexible optimise le débit d'usine et maximise le retour sur investissement de la production.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_01_edb770af5c.webp",
+            "alt": "Échange rapide de batteries"
+          },
+          "eyebrow": "Fonctionnement continu 24h/24 et 7j/7"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Charge automatique",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_02_e8dcf439ea.webp",
+            "alt": "Charge automatique"
+          },
+          "eyebrow": "Fonctionnement continu 24h/24 et 7j/7"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Chargement filaire",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_03_ec29bc55e8.webp",
+            "alt": "Chargement filaire"
+          },
+          "eyebrow": "Fonctionnement continu 24h/24 et 7j/7"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des portiques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_e_gates_9a1c48307e.webp",
+            "alt": "Contrôle des portiques"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_elevator_457653ef97.webp",
+            "alt": "Contrôle des ascenseurs"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Appel par téléavertisseur",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_pager_5a0f03e5de.webp",
+            "alt": "Appel par téléavertisseur"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_app_en_81b612b8a6.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Livraison en boucle intralogistique",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_01_b43db2fff8.webp",
+            "alt": "Livraison en boucle intralogistique"
+          },
+          "eyebrow": "Scénarios d'application T150"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Réapprovisionnement et récupération de matériel",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_02_0e6e06e8bc.webp",
+            "alt": "Réapprovisionnement et récupération de matériel"
+          },
+          "eyebrow": "Scénarios d'application T150"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Manutention inter-lignes des matériaux",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_03_a7e671a595.webp",
+            "alt": "Manutention inter-lignes des matériaux"
+          },
+          "eyebrow": "Scénarios d'application T150"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Livraison de composants et pièces",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_04_35eb003522.webp",
+            "alt": "Livraison de composants et pièces"
+          },
+          "eyebrow": "Scénarios d'application T150"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Collecte et distribution en entrepôt",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_06_86c776838d.webp",
+            "alt": "Collecte et distribution en entrepôt"
+          },
+          "eyebrow": "Scénarios d'application T150"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Aperçu du produit - T150 Lifiting",
+        "image": "https://cdn.pudutech.com/S11_1_parameters_robot_6d20b37304.png",
+        "rows": [
+          [
+            "Référence du produit",
+            "WTIDL0"
+          ],
+          [
+            "整机尺寸",
+            "835 mm×500 mm×1350 mm\n(32,8 en × 19,7 en × 53,1 in)"
+          ],
+          [
+            "Poids de la machine",
+            "81KG\n(178,57 lbs)"
+          ],
+          [
+            "Hauteur de levage",
+            "60mm\n(2,36 pouces)"
+          ],
+          [
+            "Charge maximale",
+            "150KG\n(330,7 lbs)"
+          ],
+          [
+            "Capacité de la batterie",
+            "30 Ah"
+          ],
+          [
+            "Temps de charge",
+            "2h\n(0%-90%)"
+          ],
+          [
+            "Autonomie",
+            "12h\n(sans chargement)"
+          ],
+          [
+            "Vitesse de fonctionnement maximale",
+            "0,2~1,2 m/s\n(0,66~3,94 ft/s)"
+          ],
+          [
+            "Méthode de navigation",
+            "VSLAM+LiDAR"
+          ],
+          [
+            "Passage minimal",
+            "60cm\n(23,6 in)"
+          ],
+          [
+            "Capacité d'escalade par marches",
+            "20 mm\n(0,79 in)"
+          ],
+          [
+            "Capacité de franchissement des brèches",
+            "35 mm\n(1,38 in)"
+          ],
+          [
+            "Environnement de fonctionnement",
+            "0 °C~ 40 °C\n(32°F ~ 104°F)"
+          ]
+        ]
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Aperçu du produit - Norme T150",
+        "image": "https://cdn.pudutech.com/S11_1_parameters_robot_385c810393.png",
+        "rows": [
+          [
+            "Référence du produit",
+            "WTID00"
+          ],
+          [
+            "整机尺寸",
+            "835 mm×500 mm×1350 mm\n(32,8 en × 19,7 en × 53,1 in)"
+          ],
+          [
+            "Poids de la machine",
+            "65KG\n(143,4 lbs)"
+          ],
+          [
+            "Charge utile maximale",
+            "150KG\n(330,7 lbs)"
+          ],
+          [
+            "Capacité de la batterie",
+            "30 Ah"
+          ],
+          [
+            "Temps de charge",
+            "2h\n(0%-90%)"
+          ],
+          [
+            "Autonomie",
+            "12h\n(sans chargement)"
+          ],
+          [
+            "Vitesse de fonctionnement maximale",
+            "0,2~1,2 m/s\n(0,66~3,94 ft/s)"
+          ],
+          [
+            "Méthode de navigation",
+            "VSLAM + LiDAR SLAM"
+          ],
+          [
+            "Largeur minimale passable",
+            "60cm\n(23,6 in)"
+          ],
+          [
+            "Capacité d'escalade par marches",
+            "20 mm\n(0,79 in)"
+          ],
+          [
+            "Capacité de franchissement des brèches",
+            "35 mm\n(1,38 in)"
+          ],
+          [
+            "Environnement de fonctionnement",
+            "0 °C~ 40 °C\n(32°F ~ 104°F)"
+          ]
+        ]
+      }
+    ]
+  },
+  "t300": {
+    "title": "PUDU T300",
+    "lead": "Robot de livraison industrielle",
+    "image": "https://cdn.pudutech.com/official-website/pudut300/t300-banner-pc.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/pudut300/t300-banner-h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/pudut300/t300_en.mp4",
+    "blocks": [
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU T300 Standard",
+          "description": "Le PUDU T300 Standard est un robot de transport conçu pour la manutention de matériaux industriels et la livraison commerciale de charges lourdes. Il offre des performances efficaces et stables pour les opérations intensives.\n Conçu autour d'un châssis porteur haute résistance, il offre une grande ouverture et une excellente évolutivité. Son écran tactile interactif améliore la facilité d'utilisation et l'efficacité opérationnelle.\n Avec une charge utile maximale de 661 lbs (300 kg), il prend en charge l'accès aux ascenseurs, l'intégration aux portes et portiques ainsi que l'appel à distance, permettant des opérations continues entre différents espaces. Il propose également de nombreuses interfaces matérielles et logicielles pour une intégration aisée aux systèmes d'entreprise, ainsi que des possibilités d'extension et de développement secondaire afin de répondre à des besoins sectoriels variés.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/tab_PUDUT300Standard.png",
+            "alt": "PUDU T300 Standard"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU T300 Lifting",
+          "description": "Le PUDU T300 à levage offre une hauteur de levage maximale de 60 mm (2.36 in). Il est conçu pour les opérations de levage et de transfert de matériaux dans les environnements industriels et commerciaux, permettant une manutention automatisée efficace et flexible.\n Grâce à la fusion multisensorielle, il perçoit les caractéristiques de l'environnement et la répartition des obstacles afin de construire des cartes haute précision pour la localisation et la navigation autonomes. Une fois la tâche attribuée, le système planifie de manière autonome l'itinéraire optimal à partir des chemins et points de passage de la carte, puis exécute le transport pour assurer un flux de matériaux continu et automatisé.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/tab_PUDUT300Lifting.png",
+            "alt": "PUDU T300 Lifting"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Intégration du T300 aux processus de livraison industrielle",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section2-pc.webp",
+            "alt": "Intégration du T300 aux processus de livraison industrielle"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Spécifications clés",
+          "description": "500 mm\n835 mm\n1350 mm",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/product-body-size.webp",
+            "alt": "Spécifications clés"
+          },
+          "stats": [
+            {
+              "value": "300",
+              "label": "Charge maximale (kg)"
+            },
+            {
+              "value": "60",
+              "label": "Largeur minimale de passage (cm)"
+            },
+            {
+              "value": "12",
+              "label": "Autonomie (sans charge) (heures)"
+            },
+            {
+              "value": "VSLAM et SLAM LiDAR",
+              "label": "Méthodes de navigation"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mode de livraison automatique",
+          "description": "Le T300 peut naviguer de manière autonome et livrer des marchandises vers toute destination définie. Les cartes peuvent également être ajustées rapidement afin de s'adapter aux changements de la ligne de production.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/Auto-transport.webp",
+            "alt": "Mode de livraison automatique"
+          },
+          "eyebrow": "Modes de livraison automatique et semi-automatique"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mode de suivi",
+          "description": "Le T300 utilise la reconnaissance visuelle pour permettre à plusieurs robots de se mettre en file et de se suivre de manière ordonnée. Ce système est principalement utilisé pour la préparation des matériaux et le transport de marchandises diverses.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/follow.webp",
+            "alt": "Mode de suivi"
+          },
+          "eyebrow": "Modes de livraison automatique et semi-automatique"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mode d'assistance électrique",
+          "description": "Lorsqu'une intervention manuelle est nécessaire pour certaines tâches ou pour la création de cartes, le système d'assistance électrique du T300 facilite la poussée manuelle et améliore l'efficacité ainsi que le confort de livraison.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/Power-assist.webp",
+            "alt": "Mode d'assistance électrique"
+          },
+          "eyebrow": "Modes de livraison automatique et semi-automatique"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mode standard",
+          "description": "La diversification des applications améliore considérablement l'adaptabilité et la polyvalence du robot, tout en augmentant l'efficacité opérationnelle et en simplifiant les procédures afin d'assurer un processus de livraison plus efficace, fluide et continu.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/robot-function-1.webp",
+            "alt": "Mode standard"
+          },
+          "eyebrow": "Étendez vos capacités avec les accessoires PUDU"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mode étagère",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/robot-function-2.webp",
+            "alt": "Mode étagère"
+          },
+          "eyebrow": "Étendez vos capacités avec les accessoires PUDU"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mode de levage",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/robot-function-3.webp",
+            "alt": "Mode de levage"
+          },
+          "eyebrow": "Étendez vos capacités avec les accessoires PUDU"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mode de remorquage",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/robot-function-4.webp",
+            "alt": "Mode de remorquage"
+          },
+          "eyebrow": "Étendez vos capacités avec les accessoires PUDU"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU VSLAM+",
+          "description": "Cela permet au PUDU T300 de s'adapter rapidement aux changements de configuration de la production sans nécessiter de reconfiguration ou de rénovation d'installations chronophages.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section7-bg.webp",
+            "alt": "PUDU VSLAM+"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Protection de sécurité complète",
+          "description": "Conforme à la norme ISO 3691-4, le T300 dispose de plusieurs dispositifs de sécurité, notamment des capteurs LiDAR, des caméras de profondeur, des capteurs anticollision et des boutons d'arrêt d'urgence. Il peut détecter différents obstacles bas ou suspendus et reconnaître les lignes de sécurité jaunes au sol, répondant ainsi aux exigences de gestion de la sécurité des usines.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section9.webp",
+            "alt": "Protection de sécurité complète"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Largeur de passage exceptionnelle de 60 cm",
+          "description": "Le T300 se déplace avec agilité dans les espaces étroits partagés par les humains et les robots",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section10-1.webp",
+            "alt": "Largeur de passage exceptionnelle de 60 cm"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Franchit facilement des seuils de 20 mm et des rainures de 35 mm",
+          "description": "Il facilite le transport précis des matériaux entre les lignes de production et répond aux exigences de commande des ascenseurs.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section10-2.webp",
+            "alt": "Franchit facilement des seuils de 20 mm et des rainures de 35 mm"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Batterie facilement remplaçable",
+          "description": "8 heures de travail continu, 2 heures de recharge rapide\nLe T300 offre une autonomie de 8 heures et permet une recharge rapide de 2 heures. Doté à la fois d'options de recharge automatique et de remplacement de batterie, il assure un service ininterrompu pour répondre aux exigences opérationnelles 24h/24.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section11-1.webp",
+            "alt": "Batterie facilement remplaçable"
+          },
+          "eyebrow": "Fonctionnement continu 24 h/24, 7 j/7"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Recharge automatique",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section11-2.webp",
+            "alt": "Recharge automatique"
+          },
+          "eyebrow": "Fonctionnement continu 24 h/24, 7 j/7"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Des voyants de fonctionnement haute luminosité indiquent clairement la position du robot",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section12-1.webp",
+            "alt": "Des voyants de fonctionnement haute luminosité indiquent clairement la position du robot"
+          },
+          "eyebrow": "Interaction multimodale"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "La conception des feux de signalisation indique visuellement les intentions de déplacement",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section12-2.webp",
+            "alt": "La conception des feux de signalisation indique visuellement les intentions de déplacement"
+          },
+          "eyebrow": "Interaction multimodale"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Boutons personnalisables pour une collaboration mieux organisée.",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section12-3.webp",
+            "alt": "Boutons personnalisables pour une collaboration mieux organisée."
+          },
+          "eyebrow": "Interaction multimodale"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Alertes sonores pour des rappels efficaces.",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section12-4.webp",
+            "alt": "Alertes sonores pour des rappels efficaces."
+          },
+          "eyebrow": "Interaction multimodale"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des portiques",
+          "description": "Aucune opération complexe d'ouverture du système n'est nécessaire : le robot peut être connecté de façon modulaire au processus de production et utilisé efficacement.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/img_e-gates.webp",
+            "alt": "Contrôle des portiques"
+          },
+          "eyebrow": "Compatibilité IoT exceptionnelle, au-delà de vos attentes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/img_elevator.webp",
+            "alt": "Contrôle des ascenseurs"
+          },
+          "eyebrow": "Compatibilité IoT exceptionnelle, au-delà de vos attentes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Appel par téléavertisseur",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/img_pager.webp",
+            "alt": "Appel par téléavertisseur"
+          },
+          "eyebrow": "Compatibilité IoT exceptionnelle, au-delà de vos attentes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Gestion avec l'application Pudu Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/img_app.webp",
+            "alt": "Gestion avec l'application Pudu Link"
+          },
+          "eyebrow": "Compatibilité IoT exceptionnelle, au-delà de vos attentes"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "PUDU T300 Standard",
+        "image": "https://cdn.pudutech.com/official-website/pudut300/parameters_robot.png",
+        "rows": [
+          [
+            "Modèle du produit",
+            "WTID01"
+          ],
+          [
+            "Poids de la machine",
+            "65 kg\n143,30 lbs"
+          ],
+          [
+            "Charge maximale",
+            "300 kg\n661,39 lbs"
+          ],
+          [
+            "Vitesse maximale",
+            "1,2 m/s\n3,94 ft/s"
+          ],
+          [
+            "Largeur minimale de passage",
+            "≥60 cm\n≥23,62 in"
+          ],
+          [
+            "Hauteur de franchissement d'obstacle",
+            "20 mm\n0,79 in"
+          ],
+          [
+            "Largeur de rainure franchissable",
+            "35 mm\n1,38 in"
+          ],
+          [
+            "Autonomie (sans charge)",
+            "12 h"
+          ],
+          [
+            "Autonomie (à pleine charge)",
+            "8 h"
+          ],
+          [
+            "Capacités de nettoyage",
+            "835 mm * 500 mm * 1350 mm\n32,87 en × 19,69 en × 53,15 in"
+          ],
+          [
+            "Temps de charge",
+            "2 h (de 0 % à 90 %)"
+          ],
+          [
+            "Méthodes de navigation",
+            "VSLAM et SLAM LiDAR"
+          ]
+        ]
+      },
+      {
+        "kind": "Spécifications",
+        "title": "PUDU T300 Lifting",
+        "image": "https://cdn.pudutech.com/official-website/pudut300/parameters_PUDUT300Lifting.png",
+        "rows": [
+          [
+            "Modèle du produit",
+            "WTIDL1"
+          ],
+          [
+            "Poids de la machine",
+            "81 kg\n178,57 lbs"
+          ],
+          [
+            "Charge maximale",
+            "300 kg\n661,39 lbs"
+          ],
+          [
+            "Hauteur de levage",
+            "60 mm\n2,36 in"
+          ],
+          [
+            "Vitesse maximale",
+            "1,2 m/s\n3,94 ft/s"
+          ],
+          [
+            "Largeur minimale de passage",
+            "Déterminée par les dimensions de la charge"
+          ],
+          [
+            "Hauteur de franchissement d'obstacle",
+            "20 mm\n0,79 in"
+          ],
+          [
+            "Largeur de rainure franchissable",
+            "35 mm\n1,38 in"
+          ],
+          [
+            "Autonomie (sans charge)",
+            "12 h"
+          ],
+          [
+            "Autonomie (à pleine charge)",
+            "8 h"
+          ],
+          [
+            "Capacités de nettoyage",
+            "835 mm * 500 mm * 1350 mm\n32,87 en × 19,69 en × 53,15 in"
+          ],
+          [
+            "Temps de charge",
+            "2 h (de 0 % à 90 %)"
+          ],
+          [
+            "Méthodes de navigation",
+            "VSLAM et SLAM LiDAR"
+          ]
+        ]
+      }
+    ]
+  },
+  "t600": {
+    "title": "PUDU T600",
+    "lead": "Robot industriel de livraison à forte charge",
+    "image": "https://cdn.pudutech.com/S1_banner_PC_2adf50203c.webp",
+    "mobileImage": "https://cdn.pudutech.com/S1_banner_H5_0a59a31651.webp",
+    "video": "https://cdn.pudutech.com/pudu_t600_series_en_25f62f37d8.mp4",
+    "blocks": [
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU T600 Upright",
+          "description": "La version PUDU T600 Upright est un robot de transport robuste conçu pour des applications industrielles, avec une hauteur de levage pouvant atteindre 60 mm (2,36 in). Centré autour d'un châssis mobile robuste, il dispose d'un écran tactile et d'une poignée pour une utilisation conviviale.\nCaractéristiques :\nÉquipé d'un écran intégré, il peut être utilisé directement sans système de contrôle centralisé.\nComprend un interrupteur d'assistance électrique, des boutons d'accès rapide et des feux indicateurs avant pour une utilisation simple et efficace.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S2_1_da87c7af68.webp",
+            "alt": "PUDU T600 Upright"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Capacité de charge de 600 kg",
+          "description": "Avec une capacité de 600 kg, la série T600 est conçue pour le transport de charges lourdes, réduisant fortement la fréquence des livraisons et améliorant l’efficacité par trajet.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S3_1f96584c4f.webp",
+            "alt": "Capacité de charge de 600 kg"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Reconnaissance des groupes de racks",
+          "description": "Grâce à des systèmes avancés de navigation et de perception, la série T600 identifie intelligemment les emplacements de stockage cibles et exécute de manière autonome les opérations de prise et de dépose. Cela permet des flux de travail entièrement sans opérateur, garantissant une exploitation de l’entrepôt efficace et fiable.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S4_4b156ce2fb.webp",
+            "alt": "Reconnaissance des groupes de racks"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Ordonnancement prioritaire des ascenseurs disponibles",
+          "description": "Dans les scénarios multi‑ascenseurs très fréquentés, le système appelle en priorité les ascenseurs inoccupés. L’algorithme de planification intelligent surveille en temps réel l’état des ascenseurs et privilégie ceux disponibles pour éviter la congestion aux heures de pointe et le gaspillage de ressources, améliorant considérablement l’efficacité des livraisons inter‑étages.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_a0e3c4ed9a.webp",
+            "alt": "Ordonnancement prioritaire des ascenseurs disponibles"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Stratégie de trafic intelligente dans les allées étroites",
+          "description": "En fonction de la largeur du chemin et des dimensions de charge en temps réel des robots, le système détermine intelligemment s’il faut appliquer un mode de circulation à voie unique ou double. Il ajuste dynamiquement les stratégies d’itinéraire pour maximiser l’utilisation de l’espace et améliorer la coordination multi‑robots dans les environnements étroits.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_1_1_a04e76156f.webp",
+            "alt": "Stratégie de trafic intelligente dans les allées étroites"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Stratégie de trafic intelligente dans les allées étroites",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_2_2_ea7cb00684.webp",
+            "alt": "Stratégie de trafic intelligente dans les allées étroites"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Déploiement flexible",
+          "description": "La série T600 peut s’adapter rapidement aux changements de configuration de production sans nécessiter de reconfigurations longues ni de modifications d’infrastructure.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_9ff556d7e4.webp",
+            "alt": "Déploiement flexible"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Protocole VDA5050",
+          "description": "Compatible avec le protocole de communication standard VDA5050, permettant une planification collaborative avec d’autres robots et systèmes conformes. Aucun développement personnalisé ni intégration d’interface complexe n’est requis, permettant un déploiement rapide d’un réseau logistique unifié, efficace et évolutif.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_1_c008230c9a.webp",
+            "alt": "Protocole VDA5050"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Déploiement sur site",
+          "description": "Le système prend en charge un déploiement sur site afin de créer un environnement d’exploitation entièrement contrôlé et sécurisé.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/en_6ab0808903.webp",
+            "alt": "Déploiement sur site"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Projection au sol[1]",
+          "description": "Projette un marquage linéaire d’avertissement devant le T600 pour indiquer la zone de déplacement, créant un espace de collaboration homme‑robot sécurisé.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_429d95b452.webp",
+            "alt": "Projection au sol[1]"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Évitement dynamique des obstacles",
+          "description": "Détecte de façon autonome les obstacles bas et les évite avec flexibilité afin d’assurer un fonctionnement sûr.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_2_2x_c0381dab40.webp",
+            "alt": "Évitement dynamique des obstacles"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonction d’évitement des catastrophes",
+          "description": "La série PUDU T600 est équipée d’un module dédié à l’évitement des catastrophes, capable de recevoir intelligemment des signaux tels que les alarmes incendie et les séismes, puis d’exécuter automatiquement des plans d’évacuation :\nNavigation autonome vers une zone sûre.\nDécision intelligente d’arrêt et de stationnement dans un endroit sécurisé.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_3_2x_72b6b77305.webp",
+            "alt": "Fonction d’évitement des catastrophes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Interrupteur d’assistance à la poignée[2]",
+          "description": "Équipé d’un interrupteur d’assistance ergonomique sur la poignée, l’opérateur peut contrôler facilement le T600 en appuyant simplement sur l’interrupteur, même lors de la poussée de charges lourdes.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_1bea366a08.webp",
+            "alt": "Interrupteur d’assistance à la poignée[2]"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement continu 24 h/24, 7 j/7",
+          "description": "La série T600 offre une autonomie de 12 heures et prend en charge une charge rapide de 2 heures. Avec des options de recharge automatique et de remplacement de batterie, elle assure un service ininterrompu pour répondre aux exigences opérationnelles en continu.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_ce2acf1de9.webp",
+            "alt": "Fonctionnement continu 24 h/24, 7 j/7"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des portiques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_e_gates_9a1c48307e.webp",
+            "alt": "Contrôle des portiques"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_elevator_457653ef97.webp",
+            "alt": "Contrôle des ascenseurs"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Appel par téléavertisseur",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_pager_5a0f03e5de.webp",
+            "alt": "Appel par téléavertisseur"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Gestion avec l'application Pudu Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_app_en_81b612b8a6.webp",
+            "alt": "Gestion avec l'application Pudu Link"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Vue d’ensemble du produit - PUDU T600 Upright",
+        "image": "https://cdn.pudutech.com/S13_1_ce64885ae7.png",
+        "rows": [
+          [
+            "Référence du produit",
+            "WTIDL2"
+          ],
+          [
+            "Capacités de nettoyage",
+            "960 mm * 500 mm * 1350 mm\n(37,8 in * 19,7 in * 53,1 in)"
+          ],
+          [
+            "Poids",
+            "112 KG\n(247 lbs)"
+          ],
+          [
+            "Charge maximale",
+            "600 KG\n(1322 lbs)"
+          ],
+          [
+            "Capacité de la batterie",
+            "30 Ah"
+          ],
+          [
+            "Temps de charge",
+            "2 H (0%→90%)"
+          ],
+          [
+            "运行时间",
+            "0.2~1.2 m/s"
+          ],
+          [
+            "巡航速度",
+            "0,2~1,2 m/s\n(0,67~3,94 ft/s)"
+          ],
+          [
+            "Méthode de navigation",
+            "VSLAM + LiDAR SLAM"
+          ],
+          [
+            "Passage minimal",
+            "70 cm\n(27,6 in)"
+          ],
+          [
+            "Hauteur franchissable max.",
+            "10 mm\n(0,39 in)"
+          ],
+          [
+            "Fente franchissable max.",
+            "35 mm\n(1,38 in)"
+          ],
+          [
+            "Environnement de fonctionnement",
+            "0°C ~ 40°C\n(32°F ~ 104°F)"
+          ],
+          [
+            "Hauteur de levage",
+            "60 mm (2,36 in)"
+          ]
+        ]
+      },
+      {
+        "kind": "Notes",
+        "notes": [
+          "1 : La version Underride ne prend pas en charge la projection au sol.",
+          "2 : La version Underride ne prend pas en charge l’interrupteur d’assistance à la poignée."
+        ]
+      }
+    ]
+  },
+  "t600-underride": {
+    "title": "PUDU T600 Underride",
+    "lead": "Plateforme de livraison industrielle flexible et efficace",
+    "image": "https://cdn.pudutech.com/S2_2_2889668bb3.webp",
+    "mobileImage": "https://cdn.pudutech.com/S2_2_2889668bb3.webp",
+    "video": "https://cdn.pudutech.com/pudu_t600_series_en_25f62f37d8.mp4",
+    "blocks": [
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU T600 Underride",
+          "description": "Le PUDU T600 Underride est un robot industriel compact à transport sous la caisse, doté d'une base purement mobile. Avec une hauteur de levage allant jusqu'à 60 mm et un profil ultra-bas, il peut glisser sous les étagères pour soulever et transporter des charges. Sa capacité de rotation sur place permet une manœuvre fluide sans nécessiter de marge de dégagement supplémentaire pour les rotations.\nQu'il s'agisse de fonctionner sous les rayons ou de naviguer dans des allées étroites, le sous-circuit T600 peut ajuster son orientation sur place pour une entrée et une sortie flexibles. Cela minimise les exigences d'espace dans les allées et améliore l'efficacité opérationnelle dans des espaces confinés.\nCaractéristiques clés : conception ultra-basse, rotation sur place, navigation agile dans des allées étroites, fonctionnement fluide sous étagère",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S2_2_2889668bb3.webp",
+            "alt": "PUDU T600 Underride"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Capacité de charge de 600 kg",
+          "description": "Avec une capacité de 600 kg, la série T600 est conçue pour le transport de charges lourdes, réduisant fortement la fréquence des livraisons et améliorant l’efficacité par trajet.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S3_1f96584c4f.webp",
+            "alt": "Capacité de charge de 600 kg"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Reconnaissance des groupes de racks",
+          "description": "Grâce à des systèmes avancés de navigation et de perception, la série T600 identifie intelligemment les emplacements de stockage cibles et exécute de manière autonome les opérations de prise et de dépose. Cela permet des flux de travail entièrement sans opérateur, garantissant une exploitation de l’entrepôt efficace et fiable.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S4_4b156ce2fb.webp",
+            "alt": "Reconnaissance des groupes de racks"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Ordonnancement prioritaire des ascenseurs disponibles",
+          "description": "Dans les scénarios multi‑ascenseurs très fréquentés, le système appelle en priorité les ascenseurs inoccupés. L’algorithme de planification intelligent surveille en temps réel l’état des ascenseurs et privilégie ceux disponibles pour éviter la congestion aux heures de pointe et le gaspillage de ressources, améliorant considérablement l’efficacité des livraisons inter‑étages.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_a0e3c4ed9a.webp",
+            "alt": "Ordonnancement prioritaire des ascenseurs disponibles"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Stratégie de trafic intelligente dans les allées étroites",
+          "description": "En fonction de la largeur du chemin et des dimensions de charge en temps réel des robots, le système détermine intelligemment s’il faut appliquer un mode de circulation à voie unique ou double. Il ajuste dynamiquement les stratégies d’itinéraire pour maximiser l’utilisation de l’espace et améliorer la coordination multi‑robots dans les environnements étroits.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_1_1_a04e76156f.webp",
+            "alt": "Stratégie de trafic intelligente dans les allées étroites"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Stratégie de trafic intelligente dans les allées étroites",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_2_2_ea7cb00684.webp",
+            "alt": "Stratégie de trafic intelligente dans les allées étroites"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Déploiement flexible",
+          "description": "La série T600 peut s’adapter rapidement aux changements de configuration de production sans nécessiter de reconfigurations longues ni de modifications d’infrastructure.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_9ff556d7e4.webp",
+            "alt": "Déploiement flexible"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Protocole VDA5050",
+          "description": "Compatible avec le protocole de communication standard VDA5050, permettant une planification collaborative avec d’autres robots et systèmes conformes. Aucun développement personnalisé ni intégration d’interface complexe n’est requis, permettant un déploiement rapide d’un réseau logistique unifié, efficace et évolutif.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_1_c008230c9a.webp",
+            "alt": "Protocole VDA5050"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Déploiement sur site",
+          "description": "Le système prend en charge un déploiement sur site afin de créer un environnement d’exploitation entièrement contrôlé et sécurisé.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/en_6ab0808903.webp",
+            "alt": "Déploiement sur site"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Évitement dynamique des obstacles",
+          "description": "Détecte de façon autonome les obstacles bas et les évite avec flexibilité afin d’assurer un fonctionnement sûr.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_2_2x_c0381dab40.webp",
+            "alt": "Évitement dynamique des obstacles"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonction d’évitement des catastrophes",
+          "description": "La série PUDU T600 est équipée d’un module dédié à l’évitement des catastrophes, capable de recevoir intelligemment des signaux tels que les alarmes incendie et les séismes, puis d’exécuter automatiquement des plans d’évacuation :\nNavigation autonome vers une zone sûre.\nDécision intelligente d’arrêt et de stationnement dans un endroit sécurisé.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_3_2x_72b6b77305.webp",
+            "alt": "Fonction d’évitement des catastrophes"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement continu 24 h/24, 7 j/7",
+          "description": "La série T600 offre une autonomie de 12 heures et prend en charge une charge rapide de 2 heures. Avec des options de recharge automatique et de remplacement de batterie, elle assure un service ininterrompu pour répondre aux exigences opérationnelles en continu.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_ce2acf1de9.webp",
+            "alt": "Fonctionnement continu 24 h/24, 7 j/7"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des portiques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_e_gates_9a1c48307e.webp",
+            "alt": "Contrôle des portiques"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_elevator_457653ef97.webp",
+            "alt": "Contrôle des ascenseurs"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Appel par téléavertisseur",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_pager_5a0f03e5de.webp",
+            "alt": "Appel par téléavertisseur"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Gestion avec l'application Pudu Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_app_en_81b612b8a6.webp",
+            "alt": "Gestion avec l'application Pudu Link"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Vue d’ensemble du produit - PUDU T600 Underride",
+        "image": "https://cdn.pudutech.com/T600_1bed7544c5.png",
+        "rows": [
+          [
+            "Référence du produit",
+            "WTIDU2"
+          ],
+          [
+            "Capacités de nettoyage",
+            "845 mm * 500 mm * 255 mm\n(33,3 in * 19,7 in * 10,0 in)"
+          ],
+          [
+            "Poids",
+            "94 KG\n(208 lbs)"
+          ],
+          [
+            "Charge maximale",
+            "600 KG\n(1322 lbs)"
+          ],
+          [
+            "Hauteur de levage",
+            "30 Ah"
+          ],
+          [
+            "Capacité de la batterie",
+            "30 Ah"
+          ],
+          [
+            "Temps de charge",
+            "2 H (0%→90%)"
+          ],
+          [
+            "运行时间",
+            "0.2~1.2 m/s"
+          ],
+          [
+            "巡航速度",
+            "0,2~1,2 m/s\n(0,67~3,94 ft/s)"
+          ],
+          [
+            "Méthode de navigation",
+            "65 cm"
+          ],
+          [
+            "Passage minimal",
+            "65 cm\n(25,6 in)"
+          ],
+          [
+            "Hauteur franchissable max.",
+            "10mm\n(0,39 in)"
+          ],
+          [
+            "Fente franchissable max.",
+            "35 mm\n(1,38 in)"
+          ],
+          [
+            "Environnement de fonctionnement",
+            "0°C ~ 40°C\n(32°F ~ 104°F)"
+          ]
+        ]
+      },
+      {
+        "kind": "Notes",
+        "notes": [
+          "1 : La version Underride ne prend pas en charge la projection au sol.",
+          "2 : La version Underride ne prend pas en charge l’interrupteur d’assistance à la poignée."
+        ]
+      }
+    ]
+  },
+  "pudu-bg1-series": {
+    "title": "PUDU BG1 Series",
+    "lead": "Robot laveur automatique grande capacité natif IA",
+    "image": "https://cdn.pudutech.com/S1_head_pc_23e2b21e9e.webp",
+    "mobileImage": "https://cdn.pudutech.com/S1_head_h5_331eca9d15.webp",
+    "video": "https://cdn.pudutech.com/final_version_en_d5a38ba7c7.mp4",
+    "blocks": [
+      {
+        "kind": "Faits saillants",
+        "highlights": [
+          {
+            "title": "Balayage et lavage en un seul passage",
+            "icon": "https://cdn.pudutech.com/S2_ic_01_c866169150.svg"
+          },
+          {
+            "title": "Nettoyage des bords extensible",
+            "icon": "https://cdn.pudutech.com/S2_ic_02_b4de09727c.svg"
+          },
+          {
+            "title": "Maintenance instantanée et conviviale",
+            "icon": "https://cdn.pudutech.com/S2_ic_03_8505dae14c.svg"
+          },
+          {
+            "title": "Nettoyage magique par IA",
+            "icon": "https://cdn.pudutech.com/S2_ic_04_f0ce997e52.svg"
+          },
+          {
+            "title": "Perception 3D améliorée",
+            "icon": "https://cdn.pudutech.com/S2_ic_05_4eb28a3e24.svg"
+          },
+          {
+            "title": "Fonctionnement continu 24h/24 et 7j/7",
+            "icon": "https://cdn.pudutech.com/S2_ic_06_69e650b7fb.svg"
+          }
+        ]
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Balayage et lavage en un seul passage",
+          "description": "Combine le balayage et le récurage intensif en un flux de travail efficace. Grâce au dosage intelligent, à une pression supérieure et à une largeur de travail étendue, couvrez plus de surface en moins de temps.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S3_cc41f45e9b.mp4",
+            "alt": "Balayage et lavage en un seul passage"
+          },
+          "stats": [
+            {
+              "value": "550 mm",
+              "label": "Largeur de lavage"
+            },
+            {
+              "value": "7,5 h",
+              "label": "Autonomie longue durée"
+            },
+            {
+              "value": "75 L + 60 L",
+              "label": "Réservoir d’eau propre / Réservoir d’eau usée"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage des bords extensible",
+          "description": "La brosse de lavage peut s'étendre physiquement pour atteindre les murs et les bords des étagères, éliminant ainsi la poussière et la saleté le long des bords, améliorant la couverture et minimisant les retouches manuelles.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S604_cbf134100f.mp4",
+            "alt": "Nettoyage des bords extensible"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Perception 3D améliorée",
+          "description": "La série PUDU BG1 intègre une détection 3D et un calcul IA hautes performances pour une reconnaissance précise et un évitement dynamique. Elle assure un mapping et une localisation stables dans des scénarios de grand dégagement, nocturnes et à fortes interférences, maximisant ainsi l'efficacité du nettoyage autonome.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S3_3d_a579270c06.mp4",
+            "alt": "Perception 3D améliorée"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mécanisme adaptatif AI-Native",
+          "description": "Dès la détection des déversements humides, il rétracte instantanément les modules de balayage pour éviter la propagation secondaire. Pour les taches tenaces, il augmente automatiquement la pression de la brosse pour un nettoyage impeccable en un seul passage.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S601_AI_1_2d6f11e32b.mp4",
+            "alt": "Mécanisme adaptatif AI-Native"
+          },
+          "eyebrow": "Nettoyage magique par IA"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Système de dosage automatique AI-Native",
+          "description": "Réservoirs de 7 L avec une précision au millilitre. Il adapte automatiquement la concentration du détergent aux conditions du sol, maximisant l'impact du nettoyage tout en minimisant le gaspillage.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S602_e8b0dc6769.mp4",
+            "alt": "Système de dosage automatique AI-Native"
+          },
+          "eyebrow": "Nettoyage magique par IA"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage ciblé AI-Native",
+          "description": "Propulsée par un champ de vision ultra-large et la vision IA, la série PUDU BG1 détecte et cible les salissures en temps réel. Cette approche « Voir et Nettoyer » transforme les opérations de passives à proactives, garantissant des sols impeccables dans les zones à fort trafic avec des temps de réponse infimes.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S603_1ce9e984fe.mp4",
+            "alt": "Nettoyage ciblé AI-Native"
+          },
+          "eyebrow": "Nettoyage magique par IA"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Maintenance instantanée et conviviale",
+          "description": "La série PUDU BG1 est dotée d'une fixation automatique de la brosse à disque, éliminant le positionnement et le réglage manuels. Associé à une conception ergonomique à encliquetage pour tous les consommables critiques, l'entretien courant peut être effectué en moins d'une minute. Cette approche rationalisée minimise les temps d'arrêt et maximise la disponibilité opérationnelle de la machine.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S7_e04552f266.mp4",
+            "alt": "Maintenance instantanée et conviviale"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fonctionnement continu 24h/24 et 7j/7",
+          "description": "La station tout-en-un automatise le remplissage, la vidange et la charge, garantissant une disponibilité 24h/24 et 7j/7. En bouclant la boucle entre l'exécution des tâches et la maintenance, le système évite l'accumulation de résidus et les odeurs, permettant un flux de travail transparent et sans intervention.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_6228047285.webp",
+            "alt": "Fonctionnement continu 24h/24 et 7j/7"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mode conduite",
+          "description": "Déployez la plateforme pour un contrôle manuel instantané. Il accélère le mapping du site et les transitions longue distance, assurant une réponse rapide aux situations imprévues au-delà de l'opération autonome.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_1_d05081b3e4.webp",
+            "alt": "Mode conduite"
+          },
+          "eyebrow": "Interaction homme-robot"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Alertes audio-visuelles",
+          "description": "Les signaux lumineux et sonores intégrés communiquent les intentions du robot. Il avertit de manière proactive les piétons ou les véhicules pour garantir un droit de passage sûr et une interaction harmonieuse dans les espaces publics très fréquentés.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S10_9dc767e1ee.mp4",
+            "alt": "Alertes audio-visuelles"
+          },
+          "eyebrow": "Interaction homme-robot"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des portiques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_e_gates_9a1c48307e.webp",
+            "alt": "Contrôle des portiques"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_elevator_457653ef97.webp",
+            "alt": "Contrôle des ascenseurs"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Appel par téléavertisseur",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_pager_5a0f03e5de.webp",
+            "alt": "Appel par téléavertisseur"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_img_app_en_h5_5c8bb7f236.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "Intégration IoT"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Brosse disque de lavage",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S1201_6ad3d0faec.webp",
+            "alt": "Brosse disque de lavage"
+          },
+          "eyebrow": "Accessoires et consommables"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Lame en caoutchouc",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S1202_787a8200d7.webp",
+            "alt": "Lame en caoutchouc"
+          },
+          "eyebrow": "Accessoires et consommables"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Tampon de récurage",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S1203_7f45fc4979.webp",
+            "alt": "Tampon de récurage"
+          },
+          "eyebrow": "Accessoires et consommables"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Brosse latérale",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S12_06_1_d85d97bb0f.webp",
+            "alt": "Brosse latérale"
+          },
+          "eyebrow": "Accessoires et consommables"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Brosse rouleau de balayage",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S12_07_1_95762dbb41.webp",
+            "alt": "Brosse rouleau de balayage"
+          },
+          "eyebrow": "Accessoires et consommables"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Bac à déchets",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S12_08_1_a893656983.webp",
+            "alt": "Bac à déchets"
+          },
+          "eyebrow": "Accessoires et consommables"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "PUDU BG1 Pro",
+        "image": "https://cdn.pudutech.com/S13_1_bed357081a.png",
+        "rows": [
+          [
+            "Capacité de la batterie",
+            "90 Ah (plateforme 48V, équivalent à 180 Ah en 24V)"
+          ],
+          [
+            "Temps de charge",
+            "Haute tension (AC ≥ 180V) : environ 3 h\nBasse tension (AC ≤ 180 V) : environ 4,5 h"
+          ],
+          [
+            "运行时间",
+            "Balayage et récurage : Max 7,5 h"
+          ],
+          [
+            "Capacité de nettoyage",
+            "Intégration Sweeper-Scrubber\nNettoyage de poussière (optionnel)\nPolissage (optionnel)\nPrend en charge le nettoyage des bords\nDosage automatique à double agent"
+          ],
+          [
+            "Poids",
+            "environ 344 kg"
+          ],
+          [
+            "Capacités de nettoyage",
+            "1195x760 x 1303 mm (avec raclette) 1120x660 x 1303 mm (sans raclette) 47,0x29,9 x 51,3 in (avec raclette) 44,1x25,9 x 51,3 in (sans raclette)"
+          ],
+          [
+            "Méthodes de navigation",
+            "Positionnement par fusion Lidar 3D + 3D VSLAM"
+          ],
+          [
+            "巡航速度",
+            "0,2 ~ 1,2 m/s"
+          ],
+          [
+            "Largeur minimale de passage",
+            "Min. 85 cm"
+          ],
+          [
+            "Largeur de nettoyage",
+            "550 mm / 708 mm (avec brosses latérales)\n21,65 in / 27,87 in (avec brosses latérales)"
+          ],
+          [
+            "Performance de nettoyage",
+            "Mode de nettoyage couvert : max. 2000 m²/h\nMode nettoyage spot : max. 6000 m²/h\nMode de nettoyage couvert : max. 21 528 ft²/h\nMode nettoyage spot : max. 64 583,4 ft²/h"
+          ],
+          [
+            "Capacité du bac à déchets",
+            "5L 1,32 Gal (US)"
+          ],
+          [
+            "Capacité du réservoir d'eau",
+            "Réservoir d'eau propre : 75 L\nRéservoir d'eaux usées : 60 L\nRéservoir d'eau propre : 19,81 gal (États-Unis)\nRéservoir d'eaux usées : 15,85 gal (US)"
+          ],
+          [
+            "Capacité du réservoir de détergent",
+            "Réservoirs à double agent, total d'environ 7 L 1,85 gal (US)"
+          ],
+          [
+            "Communications",
+            "Prend en charge la 4G, le Wi-Fi, le Bluetooth, la communication avec les portes électroniques/ascenseurs (en option)"
+          ],
+          [
+            "Fonctionnement sans surveillance",
+            "Pris en charge (nécessite une station de charge/station de travail en option)"
+          ]
+        ]
+      },
+      {
+        "kind": "Spécifications",
+        "title": "PUDU BG1",
+        "image": "https://cdn.pudutech.com/S13_2_79f275001a.png",
+        "rows": [
+          [
+            "Capacité de la batterie",
+            "90 Ah (plateforme 48V, équivalent à 180 Ah en 24V)"
+          ],
+          [
+            "Temps de charge",
+            "Détection automatique de tension : haute tension (CA≥180V) : environ 3 h ; Basse tension (AC≤180V) : environ 4,5 h"
+          ],
+          [
+            "运行时间",
+            "Balayage et récurage : Max 7,5 h"
+          ],
+          [
+            "Capacité de nettoyage",
+            "Balayage, récurage, franges (en option), prend en charge le récurage des bords, le dosage automatique de détergent double"
+          ],
+          [
+            "Poids",
+            "environ 344 kg"
+          ],
+          [
+            "Capacités de nettoyage",
+            "1195x760 x 1303 mm (avec raclette) 1120x660 x 1303 mm (sans raclette) 47,0x29,9 x 51,3 in (avec raclette) 44,1x25,9 x 51,3 in (sans raclette)"
+          ],
+          [
+            "Méthodes de navigation",
+            "Positionnement par fusion Lidar + 3D VSLAM"
+          ],
+          [
+            "巡航速度",
+            "0,2 ~ 1,0 m/s"
+          ],
+          [
+            "Largeur minimale de passage",
+            "Min. 85 cm"
+          ],
+          [
+            "Largeur de nettoyage",
+            "550 mm / 708 mm (avec brosses latérales)"
+          ],
+          [
+            "Performance de nettoyage",
+            "Mode de nettoyage couvert : Max 2000 m²/h\nMode de nettoyage localisé : Max 6000 m²/h"
+          ],
+          [
+            "Capacité du bac à déchets",
+            "5L 1,32 Gal (US)"
+          ],
+          [
+            "Capacité du réservoir d'eau",
+            "Réservoir d'eau propre : 75 L Réservoir d'eaux usées : 60 L Réservoir d'eau propre : 19,81 gal (US) Réservoir d'eaux usées : 15,85 gal (US)"
+          ],
+          [
+            "Capacité du réservoir de détergent",
+            "Réservoirs à double agent, total d'environ 7 L 1,85 gal (US)"
+          ],
+          [
+            "Communications",
+            "Prend en charge la 4G, le Wi-Fi, le Bluetooth, la communication avec les portes électroniques/ascenseurs (en option)"
+          ],
+          [
+            "Fonctionnement sans surveillance",
+            "Pris en charge (nécessite une station de travail optionnelle)"
+          ]
+        ]
+      },
+      {
+        "kind": "Notes",
+        "notes": [
+          "Le modèle présenté sur les visuels du site est le PUDU BG1 Pro. Pour consulter les différences de spécifications et de fonctionnalités entre les modèles de la série PUDU BG1, veuillez vous référer au tableau des spécifications."
+        ]
+      }
+    ]
+  },
+  "cc1": {
+    "title": "PUDU CC1",
+    "lead": "Robot de nettoyage commercial intelligent",
+    "notice": "Couleurs de coque personnalisables",
+    "image": "https://cdn.pudutech.com/CC_1_banner_c828032e7f.webp",
+    "mobileImage": "https://cdn.pudutech.com/CC_1_banner_h5_2a6051a037.webp",
+    "video": "https://cdn.pudutech.com/puducc1_en_ec4c1c8f24.mp4",
+    "blocks": [
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage polyvalent quatre-en-un",
+          "description": "Fonctions de balayage, lavage, aspiration et Récurage réunies. Répondez à tous vos besoins de nettoyage avec une seule machine.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/screen2_robot_de14101c38.mp4",
+            "alt": "Nettoyage polyvalent quatre-en-un"
+          }
+        }
+      },
+      {
+        "kind": "Faits saillants",
+        "highlights": [
+          {
+            "title": "Récurage",
+            "icon": "https://cdn.pudutech.com/footer_item_1_88903330e1.svg"
+          },
+          {
+            "title": "Lavage",
+            "icon": "https://cdn.pudutech.com/footer_item_2_38bd8ce81a.svg"
+          },
+          {
+            "title": "Balayage",
+            "icon": "https://cdn.pudutech.com/footer_item_3_9e7c725a41.svg"
+          },
+          {
+            "title": "Aspiration",
+            "icon": "https://cdn.pudutech.com/footer_item_4_e1793fce84.svg"
+          }
+        ]
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Puissance d'aspiration super 17000 PA",
+          "description": "Aucune tache laissée",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s3_6083161632.mp4",
+            "alt": "Puissance d'aspiration super 17000 PA"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Adapté à divers types de sols",
+          "description": "Convient aux sols durs et aux moquettes",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/Fit_Corners_Perfectly_d6ad84e38e.mp4",
+            "alt": "Adapté à divers types de sols"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Poignée de direction extensible pour une utilisation facile",
+          "description": "La poignée extensible facilite la création de cartes de nettoyage et la gestion des urgences imprévues",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_fa31230797.webp",
+            "alt": "Poignée de direction extensible pour une utilisation facile"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Poignée de direction extensible pour une utilisation facile",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_fe30478430.webp",
+            "alt": "Poignée de direction extensible pour une utilisation facile"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Reprise du nettoyage au point d'arrêt",
+          "description": "Si la batterie est faible mais que la tâche n'est pas terminée, le CC1 mémorise la progression et reprend le nettoyage après recharge complète.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_8c9af929f4.mp4",
+            "alt": "Reprise du nettoyage au point d'arrêt"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle intelligent de la levée",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_925b44e0e7.mp4",
+            "alt": "Contrôle intelligent de la levée"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU SLAM Navigation Solution",
+          "description": "Propulsé par le système de positionnement PUDU SLAM, le CC1 prend en charge le VSLAM et laser pour plus d'efficacité dans des environnements complexes.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/slam_b1b4e58ff3.mp4",
+            "alt": "PUDU SLAM Navigation Solution"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Ajout et vidange d'eau automatiques",
+          "description": "Station d'accueil + station d'eau mobile :\nAucune modification de plomberie requise, prise en charge de la recharge, alimentation et vidange d'eau, ajout de détergent automatiques.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Automatic_Water_Addition_and_Drainage_420ed2741b.webp",
+            "alt": "Ajout et vidange d'eau automatiques"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Recharge automatique",
+          "description": "Station de charge :\nLe robot retourne automatiquement à la station de charge lorsque la batterie est faible.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/charge_img_e6f642d8f8.png",
+            "alt": "Recharge automatique"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage numérique",
+          "description": "Recevez des notifications en temps réel concernant la performance du nettoyage, telles que l'heure et la surface de nettoyage.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/APP_2x_ec528c0622.png",
+            "alt": "Nettoyage numérique"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Numérisation et visualisation des résultats de nettoyage",
+          "description": "Synthétise l'état de chaque unité et génère automatiquement un rapport de nettoyage.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/cleaning_effects_67e48d6e39.png",
+            "alt": "Numérisation et visualisation des résultats de nettoyage"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "产品配件",
+          "description": "激发无限可能",
+          "link": {
+            "href": "https://www.pudurobotics.com/fr/accessory",
+            "label": "Découvrez les accessoires PUDU"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Bureaux",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Office_Building_a811e22bb8.webp",
+            "alt": "Bureaux"
+          },
+          "eyebrow": "Scénarios d'utilisation"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Éducation",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Education_80c34ebe41.webp",
+            "alt": "Éducation"
+          },
+          "eyebrow": "Scénarios d'utilisation"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Vente au détail",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Retail_c1378b6b69.webp",
+            "alt": "Vente au détail"
+          },
+          "eyebrow": "Scénarios d'utilisation"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Restauration",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Food_and_Beverage_ea476eb7de.webp",
+            "alt": "Restauration"
+          },
+          "eyebrow": "Scénarios d'utilisation"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Transports publics",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Public_Transportation_478753f2fa.webp",
+            "alt": "Transports publics"
+          },
+          "eyebrow": "Scénarios d'utilisation"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Soins de Santé",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Health_Care_b0c0b11a78.webp",
+            "alt": "Soins de Santé"
+          },
+          "eyebrow": "Scénarios d'utilisation"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Fabrication",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Manufacturing_def26159d7.webp",
+            "alt": "Fabrication"
+          },
+          "eyebrow": "Scénarios d'utilisation"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Hôtels",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Hospitality_9ddcdf6c0f.webp",
+            "alt": "Hôtels"
+          },
+          "eyebrow": "Scénarios d'utilisation"
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/parameters_robot_en_4ad12f66a7.png",
+        "rows": [
+          [
+            "Mode de nettoyage",
+            "Balayage/Nettoyage humide/Lavage/Aspiration"
+          ],
+          [
+            "Capacité du réservoir d'eau",
+            "Réservoir d'eau propre 15 L\nRéservoir d'eaux usées 15 L"
+          ],
+          [
+            "Temps de charge",
+            ""
+          ],
+          [
+            "Autonomie",
+            "Frottage : 5 h\nBalayage+Aspiration+Lavage : 5 h\nAspirateur de tapis : 4 h\nNettoyage silencieux : 9 h"
+          ],
+          [
+            "Niveau sonore en fonctionnement",
+            ""
+          ],
+          [
+            "巡航速度",
+            "Max 1,2 m/s\n(Max 3,94 ft/s)"
+          ],
+          [
+            "Aspiration",
+            "Max 17000 Pa"
+          ],
+          [
+            "Efficacité de nettoyage",
+            "700-1000 ㎡/h\n(7534,74-10763,92 ft²/h)"
+          ]
+        ]
+      },
+      {
+        "kind": "Notes",
+        "notes": [
+          "1. Pour nettoyer les tapis mous, le CC1 doit être fixé à l'assemblage aspirateur de moquette, et l'unité de nettoyage de tapis doit être achetée séparément.",
+          "2. ＜2cm bord à bord.",
+          "3, 4, 5. Les station d'accueil sont à acheter séparément."
+        ]
+      }
+    ]
+  },
+  "cc1-pro": {
+    "title": "PUDU CC1 Pro",
+    "lead": "Robot de nettoyage autonome alimenté par IA",
+    "notice": "Couleurs de coque personnalisables",
+    "image": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-2.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-2H5.webp",
+    "video": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-4-en.mp4",
+    "blocks": [
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU CC1 Pro en action",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S2-1.mov",
+            "alt": "PUDU CC1 Pro en action"
+          }
+        }
+      },
+      {
+        "kind": "Faits saillants",
+        "highlights": [
+          {
+            "title": "Récurage localisé piloté par IA",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-1.svg"
+          },
+          {
+            "title": "Détection des performances de nettoyage en temps réel par IA",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-2.svg"
+          },
+          {
+            "title": "Contrôle de l’intensité de nettoyage par IA",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-3.svg"
+          },
+          {
+            "title": "Auto-surveillance des composants par IA",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-4.svg"
+          },
+          {
+            "title": "Nettoyage polyvalent 4-en-1",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-5.svg"
+          },
+          {
+            "title": "Positionnement VSLAM+",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-6.svg"
+          },
+          {
+            "title": "Perception pilotée par IA",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-7.svg"
+          },
+          {
+            "title": "Certification IEC 63327",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-8.svg"
+          }
+        ]
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "PUDU VSLAM+",
+          "description": "Illimité par l'espace, inégalé en propreté : propulsé par une fusion de VSLAM et de LiDAR, le robot navigue dans des environnements complexes avec une grande précision — aucun code QR requis. Associé au nettoyage spot alimenté par l'IA, il couvre entre 5 000 et 8 000 m², permettant des améliorations intelligentes dans des espaces à grande échelle.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S4-1-H5.webp",
+            "alt": "PUDU VSLAM+"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Récurage localisé piloté par IA",
+          "description": "1500–3000㎡/h\nTaux de nettoyage\nNettoyage ciblé pour la précision et l'efficacité : Combinant la reconnaissance visuelle IA et la planification dynamique du chemin, le système détecte en temps réel les taches humides courantes — comme les déversements de café, les sauces et les flaques d'eau — lors des inspections et génère instantanément des itinéraires de nettoyage optimaux. Avec un taux de nettoyage de 1 500 à 3 000 m²/h, il offre des temps de réponse plus rapides et une couverture plus efficace.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S5-1.webp",
+            "alt": "Récurage localisé piloté par IA"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle de l’intensité de nettoyage par IA",
+          "description": "Détection de taches tenaces\nDétecte les taches tenaces et augmente la puissance nettoyante selon les besoins, assurant un nettoyage plus profond et approfondi.\nSurveillance de la propreté des sols\nDétecte les niveaux de propreté et change automatiquement de mode — mode éco pour les zones propres, nettoyage en profondeur pour les zones sales afin d'optimiser la consommation d'énergie et d'eau.\nDétection de type de sol\nAjuste automatiquement les modes de nettoyage en fonction du type de sol — active le balai et aspirateur sur les sols durs et passe à l'aspirateur uniquement sur les moquettes pour un élimination efficace de la poussière et des débris.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S6-1.webp",
+            "alt": "Contrôle de l’intensité de nettoyage par IA"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Détection des performances de nettoyage en temps réel par IA",
+          "description": "Le CC1 Pro est doté de la première caméra IA arrière au monde pour surveiller les performances de nettoyage en temps réel. Il détecte les taches tenaces, déclenche un nouveau nettoyage localisé et génère des cartes thermiques après chaque tache pour visualiser clairement le résultat du nettoyage.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S7-1.webp",
+            "alt": "Détection des performances de nettoyage en temps réel par IA"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Auto-surveillance des composants par IA",
+          "description": "La surveillance en temps réel élimine tout nettoyage inefficace : le système d’IA arrière du CC1 Pro surveille les composants de nettoyage en temps réel, détecte les problèmes liés à l’entretien qui provoquent une contamination secondaire, et déclenche le marquage automatique, le nettoyage de retouche ou l’auto-nettoyage pour une boucle de nettoyage fiable et intelligente.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S8-1.webp",
+            "alt": "Auto-surveillance des composants par IA"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Sécurité par détection à 360°",
+          "description": "La surveillance en temps réel élimine tout nettoyage inefficace : le CC1 Pro dispose d’un système de perception pilotée par IA qui détecte en permanence les obstacles statiques et en mouvement pour un fonctionnement en toute sécurité et une couverture de nettoyage complète. Son modèle de reconnaissance évolue en permanence et offre des types d’obstacles de plus en plus nombreux pour s’adapter à différents environnements.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S9-1.webp",
+            "alt": "Sécurité par détection à 360°"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Nettoyage polyvalent",
+          "description": "Solution de nettoyage tout-en-un : balayage, récurage, aspiration et nettoyage à la serpillière",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S-10.mp4",
+            "alt": "Nettoyage polyvalent"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Transformation des données en informations exploitables",
+          "description": "Carte des points chauds des déchets\nMet en lumière les zones avec la plus forte accumulation de déchets, permettant une planification précise des opérations de nettoyage.\nCarte thermique des performances de nettoyage\nMarque les taches tenaces qui restent après plusieurs cycles de nettoyage, facilitant ainsi l'inspection manuelle et le nettoyage supplémentaire.\nTableau de bord opérationnel\nVisualise des indicateurs clés — taux d'exécution et d'achèvement des tâches, fréquence de maintenance — et émet des alertes en temps réel pour toute anomalie d'équipement.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S11-1-en.webp",
+            "alt": "Transformation des données en informations exploitables"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S11-2-en.webp",
+              "alt": ""
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Mise à niveau du système de nettoyage",
+          "description": "Conforme aux normes IEC 63327\nDurabilité et entretien améliorés\nPuissance de nettoyage améliorée",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S12-1.webp",
+            "alt": "Mise à niveau du système de nettoyage"
+          }
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Gestion avec l'application Pudu Link",
+          "description": "Aucune opération complexe d'ouverture du système n'est nécessaire : le robot peut être connecté de façon modulaire au processus de production et utilisé efficacement.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S13-1.webp",
+            "alt": "Gestion avec l'application Pudu Link"
+          },
+          "eyebrow": "Compatibilité IoT exceptionnelle, au-delà de vos attentes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des portiques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S13-2.webp",
+            "alt": "Contrôle des portiques"
+          },
+          "eyebrow": "Compatibilité IoT exceptionnelle, au-delà de vos attentes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Contrôle des ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S13-3-en.webp",
+            "alt": "Contrôle des ascenseurs"
+          },
+          "eyebrow": "Compatibilité IoT exceptionnelle, au-delà de vos attentes"
+        }
+      },
+      {
+        "kind": "Fonctionnalité",
+        "feature": {
+          "title": "Série pour poste de travail",
+          "description": "Recharge d'eau et drainage automatiques\nPrend en charge automatiquement le remplissage et le drainage d'eau pour une expérience de nettoyage plus efficace et sans effort.\nCharge automatique de l'alimentation\nRetourne automatiquement à la station d'accueil pour la charge, garantissant une durée d'exécution prolongée.\nAuto-nettoyage\nPermet l'autonettoyage de la brosse à rouleaux et de la raclette.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S14.webp",
+            "alt": "Série pour poste de travail"
+          }
+        }
+      },
+      {
+        "kind": "Spécifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/official-website/product/CC1Pro/S15.webp",
+        "rows": [
+          [
+            "Capacité de la batterie",
+            "23 V à 29,2 V CC"
+          ],
+          [
+            "Temps de charge",
+            "Batterie au phosphate de fer lithié (LiFePO₄)"
+          ],
+          [
+            "运行时间",
+            "Frottage : 5h\nBalayage et aspiration : 5h\nAspirateur de tapis : 4h\nSilencieux moppage : 9h"
+          ],
+          [
+            "Durée de rechargement",
+            "Environ 3 h"
+          ],
+          [
+            "Poids",
+            "Récurage : 5 h"
+          ],
+          [
+            "Capacités de nettoyage",
+            "Balayage, aspiration (moquettes/tapis), nettoyage à la serpillière, récurage"
+          ],
+          [
+            "Poids",
+            "75 kg (165,35 lbs)"
+          ],
+          [
+            "导航",
+            "629 x 552 x 695 mm (24,76 x 21,73 x 27,36 po)"
+          ],
+          [
+            "Écran",
+            "Écran LCD de 10,1 pouces"
+          ],
+          [
+            "Navigation",
+            "Positionnement par fusion LiDAR et Visuel"
+          ],
+          [
+            "Vitesse de croisière",
+            "0,2 m/s à 1,2 m/s (0,66 pi/s à 3,94 pi/s) (réglable)"
+          ],
+          [
+            "Efficacité de nettoyage",
+            "700-1000 ㎡/h (837,19-1195,99 yr²/h) (Nettoyage entièrement couvert)\n1500-3000 ㎡/h (1 793,99–3 587,97 yd²/h)"
+          ],
+          [
+            "Hauteur de franchissement de seuil",
+            "2,5 L (0,66 gal)\n6 L (1,59 gal) (sac à poussière)"
+          ],
+          [
+            "Capacité du réservoir d'eau",
+            "8° (mode Sans nettoyage)"
+          ],
+          [
+            "Largeur de rainure franchissable",
+            "35 mm (1,38 po) (mode Sans nettoyage)"
+          ],
+          [
+            "Largeur de nettoyage (avec la brosse latérale)",
+            "500 mm (19,69 po)"
+          ]
+        ]
+      }
+    ]
+  }
+}

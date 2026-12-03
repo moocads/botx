@@ -11,7 +11,12 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(url);
   }
 
-  if (pathname === "/zh" || pathname.startsWith("/zh/")) {
+  if (
+    pathname === "/zh" ||
+    pathname.startsWith("/zh/") ||
+    pathname === "/fr" ||
+    pathname.startsWith("/fr/")
+  ) {
     return NextResponse.next();
   }
 

@@ -4233,6 +4233,7 @@
   "cc1": {
     "title": "PUDU CC1",
     "lead": "智能商用清洁机器人",
+    "notice": "外壳颜色可定制",
     "image": "https://cdn.pudutech.com/CC_1_banner_c828032e7f.webp",
     "mobileImage": "https://cdn.pudutech.com/CC_1_banner_h5_2a6051a037.webp",
     "video": "https://cdn.pudutech.com/puducc1_en_ec4c1c8f24.mp4",
@@ -4569,6 +4570,7 @@
   "cc1-pro": {
     "title": "PUDU CC1 Pro",
     "lead": "人工智能自主清洁机器人",
+    "notice": "外壳颜色可定制",
     "image": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-2.webp",
     "mobileImage": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-2H5.webp",
     "video": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-4.mp4",

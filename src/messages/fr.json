@@ -1,0 +1,1535 @@
+{
+  "Metadata": {
+    "title": "BotX Robotics | Robots de service commerciaux",
+    "description": "Robots de service commerciaux pour le nettoyage, la livraison, les applications industrielles et l’entretien des espaces extérieurs.",
+    "gt7Title": "PUDU GT7",
+    "gt7Description": "Découvrez la tondeuse robotisée de précision à cylindres PUDU GT7, offerte avec le déploiement et le soutien de BotX Robotics.",
+    "gt5Title": "PUDU GT5",
+    "gt5Description": "Découvrez la tondeuse robotisée commerciale PUDU GT5, offerte avec le déploiement et le soutien de BotX Robotics.",
+    "gt3Title": "PUDU GT3",
+    "gt3Description": "Découvrez la tondeuse robotisée commerciale compacte PUDU GT3, offerte avec le déploiement et le soutien de BotX Robotics.",
+    "et1Title": "PUDU ET1",
+    "et1Description": "Découvrez le robot autolaveuse compact natif IA PUDU ET1, offert avec le déploiement et le soutien de BotX Robotics."
+  },
+  "Common": {
+    "skipToContent": "Passer au contenu",
+    "language": "Langue",
+    "toggleTheme": "Basculer le thème",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "bookDemo": "Réserver une démo",
+    "close": "Fermer",
+    "loading": "Chargement…",
+    "primaryNavigation": "Navigation principale",
+    "mobileNavigation": "Navigation mobile",
+    "footerNavigation": "Navigation en pied de page"
+  },
+  "Nav": {
+    "products": "Produits",
+    "industries": "Secteurs",
+    "about": "À propos"
+  },
+  "HomeHero": {
+    "ariaLabel": "Robots BotX mis en avant",
+    "chooseSlide": "Choisissez une diapositive",
+    "previousSlide": "Diapositive précédente",
+    "nextSlide": "Diapositive suivante",
+    "playCarousel": "Lancer le carrousel",
+    "pauseCarousel": "Mettre le carrousel en pause",
+    "slidePosition": "{current} sur {total}",
+    "showSlide": "Afficher {title}",
+    "slides": {
+      "et1": {
+        "title": "Série ET1",
+        "description": "Robot autolaveuse compact AI-native",
+        "primaryLabel": "Découvrir le robot ET1",
+        "secondaryLabel": "Demander un devis",
+        "imageAlt": "Robots de nettoyage commercial de la série ET1"
+      },
+      "mp2000": {
+        "title": "PUDU MP 2000",
+        "description": "Robot mobile autonome",
+        "primaryLabel": "Découvrir le MP 2000",
+        "secondaryLabel": "Demander un devis",
+        "imageAlt": "Robots mobiles autonomes PUDU MP 2000"
+      },
+      "gt": {
+        "title": "PUDU GT SERIES",
+        "description": "Tondeuses robotisées commerciales",
+        "primaryLabel": "Découvrir la série GT",
+        "secondaryLabel": "Demander un devis",
+        "imageAlt": "Tondeuses robotisées commerciales PUDU GT Series"
+      }
+    }
+  },
+  "Categories": {
+    "label": "Catégories de robots",
+    "title": "Trouvez le bon robot pour le métier.",
+    "items": {
+      "delivery": {
+        "name": "Robots de livraison",
+        "description": "Service fiable pour restaurants, hôtels et espaces partagés."
+      },
+      "cleaning": {
+        "name": "Robots de nettoyage",
+        "description": "Entretien autonome des sols pour des environnements commerciaux exigeants."
+      },
+      "industrial": {
+        "name": "Robots industriels",
+        "description": "Transport flexible et manutention des matériaux pour des installations modernes."
+      },
+      "groundskeeping": {
+        "name": "Robots d'entretien des terrains",
+        "description": "Entretien extérieur régulier sur de grandes propriétés."
+      }
+    }
+  },
+  "Brands": {
+    "title": "Les entreprises grandissent avec PUDU Robotics",
+    "ariaLabel": "Marques utilisant les produits PUDU Robotics",
+    "previousSlide": "Logos clients précédents",
+    "nextSlide": "Logos clients suivants",
+    "playSlider": "Lancer le carrousel de logos clients",
+    "pauseSlider": "Mettre le carrousel de logos clients en pause",
+    "slidePosition": "Diapositive {current} sur {total}",
+    "showSlide": "Afficher la diapositive {current} sur {total}",
+    "names": [
+      "Walmart",
+      "Dunkin'",
+      "M&M's",
+      "Panasonic",
+      "Sheraton",
+      "Pizza Hut",
+      "Carrefour",
+      "MediaMarkt",
+      "Haidilao",
+      "Tim Ho Wan",
+      "Bar-B-Q Plaza",
+      "Black Canyon",
+      "Saizeriya",
+      "Jollibee",
+      "MK Restaurants",
+      "Gami Chicken & Beer",
+      "Shell",
+      "Maxim's",
+      "Marriott",
+      "China Southern Airlines",
+      "Coca-Cola",
+      "Johnny's Restaurants",
+      "PappaRich",
+      "Din Tai Fung",
+      "Joyfull",
+      "Syabu-Yo",
+      "Pepsi",
+      "KFC",
+      "Giovanni L.",
+      "Café de Coral"
+    ]
+  },
+  "WhyBotx": {
+    "label": "Pourquoi BotX",
+    "title": "Une solution robotique complète, de bout en bout.",
+    "description": "Du choix de la plateforme au déploiement et au soutien continu, BotX aide les équipes à adopter l’automatisation en toute confiance.",
+    "cta": "Parlez à notre équipe robotique",
+    "services": {
+      "selection": {
+        "title": "Sélection des produits",
+        "description": "Faites correspondre le robot, le flux de travail et l’environnement avant d’investir."
+      },
+      "deployment": {
+        "title": "Déploiement",
+        "description": "Planification du site, installation, cartographie, tests et formation d'équipe."
+      },
+      "support": {
+        "title": "Soutien après-vente",
+        "description": "Un service réactif qui assure la continuité de vos activités."
+      }
+    }
+  },
+  "Featured": {
+    "label": "Robots vedettes",
+    "title": "Des plateformes éprouvées pour les opérations quotidiennes.",
+    "description": "Découvrez une sélection ciblée de robots commerciaux de PUDU Robotics.",
+    "viewRobot": "Voir le robot",
+    "viewAll": "Voir tous les produits",
+    "products": {
+      "mt1": {
+        "name": "PUDU MT1 MAX",
+        "category": "Robots de nettoyage",
+        "description": "Une balayeuse grande capacité conçue pour les environnements commerciaux vastes et complexes."
+      },
+      "cc1": {
+        "name": "PUDU CC1",
+        "category": "Robots de nettoyage",
+        "description": "Frotter, balayer, passer l'aspirateur et passer la serpillière sur une seule plateforme compacte."
+      },
+      "t300": {
+        "name": "PUDU T300",
+        "category": "Robots industriels",
+        "description": "Un robot de livraison industriel agile conçu pour un mouvement flexible des matériaux."
+      },
+      "bellabot": {
+        "name": "BellaBot Pro",
+        "category": "Robots de livraison",
+        "description": "Une expérience de livraison raffinée pour l’hôtellerie et la restauration."
+      }
+    }
+  },
+  "Industries": {
+    "label": "Secteurs",
+    "title": "La robotique adaptée aux réalités de votre secteur.",
+    "description": "Découvrez des applications concrètes dans dix environnements opérationnels, du service et de la livraison au nettoyage et à la manutention des matériaux.",
+    "carouselLabel": "Applications par secteur",
+    "pauseCarousel": "Mettre le carrousel des secteurs en pause",
+    "playCarousel": "Lancer le carrousel des secteurs",
+    "position": "{current} sur {total}",
+    "showIndustry": "Afficher {industry}",
+    "items": {
+      "foodAndBeverage": {
+        "name": "Restauration",
+        "description": "Soutenez la livraison de nourriture, la restitution de la vaisselle, la réception des invités et le nettoyage de sol de routine afin que les équipes puissent se concentrer sur le service.",
+        "imageAlt": "Robot de service fonctionnant dans un environnement alimentaire et de boissons"
+      },
+      "retail": {
+        "name": "Vente au détail",
+        "description": "Améliorez le service en contact avec le client et la fluidité en arrière-salle grâce à l'accueil, la promotion, la livraison et un nettoyage régulier des sols.",
+        "imageAlt": "Robot de service opérant dans un environnement de vente au détail"
+      },
+      "hospitality": {
+        "name": "Hôtels",
+        "description": "Coordonnez l'accueil de la chambre, la livraison de chambre, le service au restaurant et l'entretien des étages dans les environnements clients très fréquentés.",
+        "imageAlt": "Robot de service opérant dans un environnement hôtelier"
+      },
+      "industrialLogistics": {
+        "name": "Industrie et logistique",
+        "description": "Automatisez l'alimentation des matériaux, le transport interne, la distribution et le nettoyage dans les usines, entrepôts et sites logistiques.",
+        "imageAlt": "Robot industriel opérant dans un entrepôt ou une installation logistique"
+      },
+      "healthcare": {
+        "name": "Soins de santé",
+        "description": "Réduisez les tâches répétitives lors de la livraison, du transport lourd, du soutien à l'accueil et du nettoyage régulier des sols dans les environnements de soins.",
+        "imageAlt": "Robot de service opérant dans un établissement de santé"
+      },
+      "transportation": {
+        "name": "Transport",
+        "description": "Soutenir les aéroports, gares, terminaux et zones de service par le nettoyage, la livraison et l'assistance à l'information.",
+        "imageAlt": "Robot de service opérant dans un hub de transport"
+      },
+      "entertainmentSports": {
+        "name": "Divertissement & Sports",
+        "description": "Aidez les lieux à gérer la livraison de nourriture, le nettoyage et la promotion mobile tout en restant concentré sur l'expérience client.",
+        "imageAlt": "Robot de service opérant dans un lieu de divertissement ou sportif"
+      },
+      "propertyServices": {
+        "name": "Services immobiliers",
+        "description": "Connectez les étages et les équipes grâce à une livraison automatisée, un nettoyage de routine et un déplacement de charges lourdes dans les bureaux et les propriétés gérées.",
+        "imageAlt": "Robot de service opérant dans un bureau ou une propriété gérée"
+      },
+      "education": {
+        "name": "Éducation",
+        "description": "Soutenez les campus par le nettoyage des sols, la livraison des bâtiments et l'accueil guidé tout en respectant des normes d'hygiène exigeantes.",
+        "imageAlt": "Robot de service opérant dans un établissement éducatif"
+      },
+      "publicService": {
+        "name": "Services publics",
+        "description": "Apportez le nettoyage automatisé, des visites guidées et des services d'information mobile dans les musées, galeries, stades et lieux civiques.",
+        "imageAlt": "Robot de service opérant dans un lieu public"
+      }
+    }
+  },
+  "Process": {
+    "label": "Comment nous travaillons",
+    "title": "Une démarche concrète, de l’évaluation à l’exploitation.",
+    "steps": {
+      "assess": {
+        "title": "Évaluer",
+        "description": "Nous passons en revue le site, les objectifs, les habitudes de trafic et le flux de travail quotidien."
+      },
+      "deploy": {
+        "title": "Déployer",
+        "description": "Nous configurons le robot, cartographions l'environnement et formons l'équipe."
+      },
+      "support": {
+        "title": "Assistance",
+        "description": "Nous fournissons service et accompagnement après que le robot commence à travailler."
+      }
+    }
+  },
+  "HomeCta": {
+    "title": "Prêt à mettre les robots au travail ?",
+    "description": "Parlez-nous de vos activités. Nous vous aiderons à trouver la solution adaptée."
+  },
+  "BookDemo": {
+    "metadata": {
+      "title": "Réserver une démo",
+      "description": "Demandez une démonstration de deux heures du robot BOTX pour votre site et votre flux de travail."
+    },
+    "eyebrow": "Réserver une démo",
+    "bannerDescription": "Une démonstration ciblée de deux heures, disponible sept jours sur sept et adaptée à votre activité.",
+    "title": "Identifiez le bon robot dans votre flux de travail.",
+    "description": "Parlez-nous de votre site et de votre fonctionnement. Nous préparerons une démonstration ciblée autour du travail que vous devez automatiser.",
+    "benefits": {
+      "product": {
+        "title": "Un produit adapté à votre opération",
+        "description": "Choisissez le robot que vous envisagez et dites-nous ce que vous avez besoin qu'il fasse."
+      },
+      "duration": {
+        "title": "Une démonstration ciblée de deux heures",
+        "description": "Chaque session réserve deux heures pour les capacités produit, l'adéquation au flux de travail et les questions."
+      },
+      "availability": {
+        "title": "Disponible sept jours sur sept",
+        "description": "Sélectionnez une date et une heure préférées en heure de Toronto. Notre équipe confirmera le rendez-vous final."
+      }
+    },
+    "form": {
+      "eyebrow": "Demande de démo",
+      "title": "Planifiez votre démonstration",
+      "stepCount": "Étape {current} sur 2",
+      "progressLabel": "Progression de la demande de démonstration",
+      "requiredNote": "Les champs marqués d'un astérisque sont obligatoires.",
+      "contactConsent": "En soumettant cette demande, vous acceptez que BOTX puisse vous contacter pour organiser et confirmer la démonstration."
+    },
+    "steps": {
+      "personal": "Informations de contact",
+      "business": "Détails de la démonstration"
+    },
+    "fields": {
+      "firstName": "Prénom",
+      "lastName": "Nom de famille",
+      "email": "Courriel professionnel",
+      "phone": "Téléphone",
+      "phoneHelp": "Nous utiliserons ce numéro uniquement pour donner suite à votre demande.",
+      "product": "Produit d'intérêt",
+      "company": "Entreprise",
+      "provinceState": "Province / État",
+      "industry": "Industrie",
+      "city": "Ville (optionnel)",
+      "postalCode": "Code postal (optionnel)",
+      "primaryUseCase": "Cas d'usage principal",
+      "primaryUseCaseHelp": "Décrivez la tâche, le site, la charge de travail, les contraintes ou le calendrier.",
+      "message": "Autre chose que nous devrions savoir? (optionnel)",
+      "date": "Date de démonstration préférée",
+      "dateHelp": "Des dates en semaine et le week-end sont disponibles.",
+      "timeSlot": "Créneau horaire préféré de deux heures",
+      "timeSlotHelp": "Tous les horaires sont affichés à l'heure de Toronto. Votre sélection est une demande jusqu'à confirmation par BOTX.",
+      "marketingConsent": "J'aimerais recevoir occasionnellement des actualités et mises à jour sur les produits de BOTX."
+    },
+    "placeholders": {
+      "email": "you@company.com",
+      "phone": "+1 416 555 0123",
+      "product": "Sélectionnez un produit",
+      "provinceState": "Ontario",
+      "industry": "Par exemple, hôtellerie ou logistique",
+      "primaryUseCase": "Dites-nous ce que vous souhaitez transporter, nettoyer, livrer ou entretenir."
+    },
+    "timeSlots": {
+      "nine": "9h00–11h00",
+      "eleven": "11h00–13h00",
+      "thirteen": "13h00–15h00",
+      "fifteen": "15h00–17h00"
+    },
+    "actions": {
+      "continue": "Continuer",
+      "back": "Retour",
+      "submit": "Demander ma démo",
+      "submitting": "Envoi de la demande"
+    },
+    "success": {
+    "title": "Votre demande de démo a bien été reçue.",
+    "description": "Merci. L’équipe BOTX examinera vos renseignements et vous contactera pour confirmer le rendez-vous de deux heures.",
+      "another": "Soumettre une autre demande"
+    },
+    "error": "Nous n'avons pas pu soumettre votre demande. Veuillez vérifier vos coordonnées et réessayer."
+  },
+  "Products": {
+    "metadata": {
+      "title": "Produits",
+      "description": "Découvrez les robots de nettoyage commercial, de livraison industrielle et d'entretien des terrains disponibles chez BotX Robotics."
+    },
+    "hero": {
+      "label": "Produits",
+      "title": "Des robots faits pour le vrai travail.",
+      "description": "Découvrez des plateformes robotiques éprouvées pour le nettoyage commercial, la livraison industrielle et l’entretien des espaces extérieurs."
+    },
+    "viewProduct": "Voir le produit",
+    "products": {
+      "gt7": {
+        "name": "PUDU GT7",
+        "category": "Robot d’entretien des espaces verts",
+        "description": "Tondeuse robotisée de précision à cylindres pour l’entretien professionnel des terrains.",
+        "imageAlt": "Tondeuse robotisée commerciale à cylindres PUDU GT7"
+      },
+      "gt5": {
+        "name": "PUDU GT5",
+        "category": "Robot d’entretien des espaces verts",
+        "description": "Tondeuse robotisée commerciale conçue pour une maintenance efficace sur grande surface.",
+        "imageAlt": "Tondeuse robotisée commerciale PUDU GT5"
+      },
+      "gt3": {
+        "name": "PUDU GT3",
+        "category": "Robot d’entretien des espaces verts",
+        "description": "Tondeuse robotisée compacte commerciale pour un entretien précis et autonome de la pelouse.",
+        "imageAlt": "Tondeuse robotisée compacte commerciale PUDU GT3"
+      },
+      "mp2000": {
+        "name": "PUDU MP2000",
+        "category": "Robot de livraison industrielle",
+        "description": "Robot de manipulation des palettes natif de l'IA pour un mouvement flexible des matériaux.",
+        "imageAlt": "Robot de manutention de palettes PUDU MP2000"
+      },
+      "mt1": {
+        "name": "PUDU MT1",
+        "category": "Robot de nettoyage commercial",
+        "description": "Balayeuse robotisée propulsée par l’IA pour l’entretien autonome des sols commerciaux.",
+        "imageAlt": "Balayeuse robotisée commerciale PUDU MT1"
+      },
+      "mt1Max": {
+        "name": "PUDU MT1 Max",
+        "category": "Robot de nettoyage commercial",
+        "description": "Robot de perception 3D propulsé par l'IA pour des espaces exigeants.",
+        "imageAlt": "Balay robotisé commercial PUDU MT1 Max"
+      },
+      "mt1Vac": {
+        "name": "PUDU MT1 Vac",
+        "category": "Robot de nettoyage commercial",
+        "description": "Balayeuse et aspirateur robotisés propulsés par l’IA pour un entretien polyvalent des sols.",
+        "imageAlt": "Robot de nettoyage commercial PUDU MT1 Vacuum"
+      },
+      "d5": {
+        "name": "PUDU D5",
+        "category": "Robot IA incarné",
+        "description": "Robot quadrupède autonome de niveau industriel pour environnements complexes.",
+        "imageAlt": "Robot quadrupède autonome PUDU D5"
+      },
+      "sh1": {
+        "name": "PUDU SH1",
+        "category": "Robot de nettoyage commercial",
+        "description": "Autolaveuse verticale intelligente pour un nettoyage manuel efficace.",
+        "imageAlt": "Autolaveuse verticale intelligente PUDU SH1"
+      },
+      "et1": {
+        "name": "PUDU ET1",
+        "category": "Robot de nettoyage commercial",
+        "description": "Robot autolaveuse compact natif IA pour un entretien flexible et automatisé des sols.",
+        "imageAlt": "Robot compact de nettoyage commercial PUDU ET1"
+      },
+      "t150": {
+        "name": "PUDU T150",
+        "category": "Robot de livraison industrielle",
+        "description": "Robot industriel de livraison à charge légère pour un transport agile des matériaux.",
+        "imageAlt": "Robot de livraison industriel PUDU T150"
+      },
+      "t300": {
+        "name": "PUDU T300",
+        "category": "Robot de livraison industrielle",
+        "description": "Robot de livraison industriel agile pour un mouvement flexible des matériaux.",
+        "imageAlt": "Robot de livraison industriel PUDU T300"
+      },
+      "t600": {
+        "name": "PUDU T600",
+        "category": "Robot de livraison industrielle",
+        "description": "Robot de livraison industriel à charge lourde pour des opérations exigeantes.",
+        "imageAlt": "Robot industriel de livraison PUDU T600 à charge lourde"
+      },
+      "t600Underride": {
+        "name": "PUDU T600 Underride",
+        "category": "Robot de livraison industrielle",
+        "description": "Plateforme de livraison industrielle flexible et efficace pour la manutention des charges.",
+        "imageAlt": "Plateforme de livraison industrielle PUDU T600 Underride"
+      },
+      "bg1": {
+        "name": "PUDU BG1",
+        "category": "Robot de nettoyage commercial",
+        "description": "Robot autolaveuse grande capacité natif IA pour de vastes surfaces.",
+        "imageAlt": "PUDU BG1 grand robot de nettoyage commercial"
+      },
+      "bg1Pro": {
+        "name": "PUDU BG1 Pro",
+        "category": "Robot de nettoyage commercial",
+        "description": "Robot autolaveuse grande capacité natif IA pour les environnements exigeants.",
+        "imageAlt": "PUDU BG1 Pro grand robot de nettoyage commercial"
+      },
+      "cc1": {
+        "name": "PUDU CC1",
+        "category": "Robot de nettoyage commercial",
+        "description": "Robot commercial quatre-en-un pour balayer, frotter, aspirer et passer la serpillière.",
+        "imageAlt": "Robot intelligent de nettoyage commercial PUDU CC1"
+      },
+      "cc1Pro": {
+        "name": "PUDU CC1 Pro",
+        "category": "Robot de nettoyage commercial",
+        "description": "Robot de nettoyage autonome alimenté par l'IA pour un entretien quotidien régulier des sols.",
+        "imageAlt": "Robot autonome de nettoyage commercial PUDU CC1 Pro"
+      }
+    }
+  },
+  "CatalogProduct": {
+    "watchVideo": "Regarder la vidéo",
+    "videoFallback": "Votre navigateur ne prend pas en charge la vidéo intégrée.",
+    "ctaTitle": "Découvrez {product} en action",
+    "ctaDescription": "Réservez une démo pour découvrir comment {product} peut s’intégrer à vos opérations."
+  },
+  "Gt7": {
+    "hero": {
+      "eyebrow": "Robot Tondeuse à Cylindre Triplex",
+      "title": "PUDU GT7",
+      "lead": "",
+      "watchVideo": "Regarder la vidéo",
+      "video": "https://cdn.pudutech.com/PUDU_GT_7_EN_1080_P_24d21e241a.mp4",
+      "imageAlt": "Tondeuse robotisée à bobines PUDU GT7 découpée de précision sur un terrain de sport"
+    },
+    "highlights": [
+      {
+        "title": "Fusion Multicapteurs & Positionnement de Précision",
+        "icon": "https://cdn.pudutech.com/S2_1_eef66d6adf.svg"
+      },
+      {
+        "title": "Tonte de Précision & Contrôle Avancé des Motifs",
+        "icon": "https://cdn.pudutech.com/S2_2_967f87a075.svg"
+      },
+      {
+        "title": "Opération multi-zones et transfert autonome",
+        "icon": "https://cdn.pudutech.com/S2_3_d84782694d.svg"
+      },
+      {
+        "title": "Large Couverture, Agilité dans les Espaces Restreints",
+        "icon": "https://cdn.pudutech.com/S2_4_e4aadc9f96.svg"
+      },
+      {
+        "title": "Traction 4x4 : Venir à bout des terrains Accidentés",
+        "icon": "https://cdn.pudutech.com/S2_5_9e32fe3760.svg"
+      },
+      {
+        "title": "Autonomie Prolongée",
+        "icon": "https://cdn.pudutech.com/S2_6_27af99968f.svg"
+      },
+      {
+        "title": "Fonctionnement Électrique Silencieux",
+        "icon": "https://cdn.pudutech.com/S2_7_c146c2ab6b.svg"
+      },
+      {
+        "title": "Plateaux de coupe flottants à suivi de profil",
+        "icon": "https://cdn.pudutech.com/S2_8_8346545243.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "Fusion Multicapteurs & Positionnement de Précision",
+        "description": "En combinant RTK, LiDAR et systèmes de vision, le GT7 offre un positionnement au centimètre près et une navigation stable. Sa précision RTK de ±2,5 cm garantit une régularité irréprochable et permet un fonctionnement entièrement automatisé et sans intervention pour chaque tâche.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_ec9fbe7bd7.webp",
+          "alt": "PUDU GT7 utilisant fusion multi-capteurs et positionnement de précision"
+        }
+      },
+      {
+        "title": "Tonte de Précision & Contrôle Avancé des Motifs",
+        "description": "Le GT7 prend en charge des réglages avancés d'angles de coupe, de sens de rotation et de décalage des passages. Cette planification automatisée des trajectoires au permet GT7 de réaliser des rayures de gazon (striping) impeccables répondant aux exigences les plus strictes des terrains de sport professionnels.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S4_c88937d4df.mp4",
+          "alt": "Tonte de précision PUDU GT7 et contrôle de motifs"
+        }
+      },
+      {
+        "title": "Opération multi-zones et transfert autonome",
+        "description": "Le GT7 se déplace en toute fluidité d'un terrain ou d'une zone de gazon à l'autre en empruntant des itinéraires internes pré- cartographiés. Éliminant tout besoin de repositionnement manuel, le GT7 transite automatiquement et reprend la tonte dès son arrivée, permettant ainsi à une seule machine de couvrir facilement plusieurs terrains de sport.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_4ec29a7468.webp",
+          "alt": "PUDU GT7 se déplaçant de manière autonome entre les zones de gazon"
+        }
+      },
+      {
+        "title": "Large Couverture, Agilité dans les Espaces Restreints",
+        "description": "Grâce à son large ensemble de coupe triplex de 62 pouces, le GT7 associe un rendement de coupe élevé à une excellente maniabilité dans les espaces restreints. Il se déplace aisément dans les passages étroits et sinueux, assurant une couverture continue des terrains de sport aux configurations complexes.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S6_1_492d34d588.mp4",
+          "alt": "PUDU GT7 combinant une large couverture et une agilité en espace restreint"
+        }
+      },
+      {
+        "title": "Traction 4x4 : Venir à bout des terrains Accidentés",
+        "description": "Doté d'un système robuste 4x4 et d'une capacité de franchissement de 30°, le GT7 conserve une motricité fiable sur les pentes raides et les terrains vallonnés, éliminant le patinage et garantissant une couverture autonome de l'ensemble du terrain.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_2_d9669bf24a.webp",
+          "alt": "Traction intégrale PUDU GT7 sur gazon inégal"
+        }
+      },
+      {
+        "title": "Fonctionnement Électrique Silencieux",
+        "description": "Un châssis 100 % électrique assure un fonctionnementdiscret, tandis que la désactivation du moteur de soufflerie en mode sans ramassage permet un fonctionnementquasi silencieux. Le GT7 peut ainsi tondre tôt le matin, en soirée ou pendant les heures d'ouverture du site sans géner personne.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_86a5a00b14.webp",
+          "alt": "PUDU GT7 circulant discrètement sur un terrain de sport"
+        }
+      },
+      {
+        "title": "Autonomie Prolongée",
+        "description": "Le GT7 assure jusqu'à 12 heures en continu, couvrant jusqu'à 17 acres (env. 6,9 ha) en une seule charge (en mode sans ramassage). Cette autonomie étendue lui permet de répondre aux besoins des grands espaces sans interruption de recharge en milieu de journée.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_9bc3dc5fe8.webp",
+          "alt": "Durée d'exploitation étendue et couverture du PUDU GT7"
+        },
+        "stats": [
+          {
+            "value": "12 heures",
+            "label": "Autonomie Maximale"
+          },
+          {
+            "value": "17 acres",
+            "label": "Surface de Couverture Maximale"
+          }
+        ]
+      },
+      {
+        "title": "Flexibilité à Double Mode",
+        "description": "Le GT7 propose deux modes de fonctionnement : tonte standard ou ramassage actif, selon l'état du terrain. En mode ramassage, il intègre la détection de trémie pleine et la reprise automatique de la tâche afin de réduire au minimum les interventions humaines.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S9_157ef77427.mp4",
+          "alt": "Modes de tonte standard PUDU GT7 et collecte active de gazon"
+        }
+      },
+      {
+        "title": "Ramassage par Aspiration Renforcée",
+        "description": "Un système d'aspiration à double turbine aspire instantanémentdéchets de tontes, feuilles mortes et débris légers dans un vaste bac de collecte. Cette puissante aspiration laisse un terrain de sport impeccable en un seul passage.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S10_c8a3ee345e.mp4",
+          "alt": "Système de collecte de vide PUDU GT7 à suralimentation"
+        }
+      },
+      {
+        "title": "Plateaux de coupe flottants à suivi de profil",
+        "description": "Le GT7 est équipé de trois unités de coupe flottantes indépendantes qui épousent au plus près le relief du sol. Cette suspension articulée garantit une hauteur de coupe (HOC) d'une régularité exceptionnelle, pour une qualité de coupe uniforme même sur les gazons sportifs très vallonnés.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S11_ce593ad114.mp4",
+          "alt": "Unités de découpe flottantes PUDU GT7 à suivi de contour"
+        }
+      },
+      {
+        "title": "Conscience Omnidirectionnelle à 360°",
+        "description": "En fusionnant la vision panoramique RGB, RGBD, les capteurs à ultrasons et le LiDAR, le GT7 maintient une conscience spatiale continue de son environnement.Cette perception globale assure une sécurité de fonctionnementabsolue sur les installations ouvertes.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S12_1_e097f84cc9.mp4",
+          "alt": "PUDU GT7 Perception omnidirectionnelle à 360 degrés"
+        }
+      },
+      {
+        "title": "Évitement Adaptatif des Obstacles",
+        "description": "Grâce aux données multicapteurs et les algorithmes de vision IA, le GT7 identifie instantanémentles limites du gazon, les piétons et les véhicules. Le GT7 appplique alors intelligemment les protocoles d'arrêt, d'attente ou de contournement pour garantir la sécurité dans des environnements imprévisibles.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_2_9840061ea0.webp",
+          "alt": "PUDU GT7 détectant et évitant les obstacles"
+        }
+      },
+      {
+        "title": "Gestion à Distance de la Flotte",
+        "description": "Le GT7 permet aux gestionnaires de suivre en temps réel la localisation, l'avancement des tâches et l'état du système, où qu'ils soient. Les notifications d'erreur instantanées réduisent les contrôles manuels sur site et optimisent nettement l'efficacité opérationnelle.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_3_e453731acc.webp",
+          "alt": "Interface de gestion de flotte à distance PUDU GT7"
+        }
+      },
+      {
+        "title": "Réglage de hauteur par numérotation sans outil",
+        "description": "Le GT7 dispose d'une molette de réglage simplifiée pour sélectionner rapidement la hauteur de coupe (HOC). Les opérateurs peuvent modifier les hauteurs de coupe en quelques minutes sans outil, ce qui simplifie la préparation quotidienne.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S13_75f02cad9e.webp",
+          "alt": "Réglage sans outil de la hauteur de coupe PUDU GT7"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "Présentation du produit",
+      "description": "",
+      "imageAlt": "Vue produit PUDU GT7",
+      "caption": "Spécifications du produit PUDU GT7",
+      "rows": [
+        [
+          "Dimensions (L × l × H)",
+          "1950x1600x1400 mm / 76,8 × 63,0 × 55,1 in ; 1950x1500x1400 mm / 76,8 × 59,1 × 55,1 in (relevé)"
+        ],
+        [
+          "Poids (avec batteries)",
+          "900 kg / 1984 lb"
+        ],
+        [
+          "Rendement de tonte",
+          "2 acres/h ; 8000 ㎡/h"
+        ],
+        [
+          "Largeur de coupe",
+          "62 in / 1600 mm"
+        ],
+        [
+          "Lames par cylindre de coupe",
+          "8 ou 11"
+        ],
+        [
+          "Hauteur de coupe (HOC)",
+          "5～50 mm / 0.197～1.97 in"
+        ],
+        [
+          "Vitesse maximale de tonte",
+          "10 km/h / 6.21 mile/h"
+        ],
+        [
+          "Capacité de la batterie",
+          "26 kWh"
+        ],
+        [
+          "Autonomie",
+          "10～12 h"
+        ],
+        [
+          "Surface par charge complète",
+          "70000 m² / 17 acres / 7 ha"
+        ],
+        [
+          "Temps de charge",
+          "Recharge standard : 8 h (3 kW) ; Recharge rapide optionnelle : 4 h (6 kW)"
+        ],
+        [
+          "Pente maximale pendant la tonte",
+          "30°"
+        ]
+      ]
+    },
+    "cta": {
+      "title": "Découvrez comment GT7 s'adapte à votre activité d’entretien des espaces verts.",
+      "description": "Discutez avec BotX des conditions sur le terrain, des objectifs de couverture, des exigences de tonte et de la planification du déploiement."
+    },
+    "videoFallback": "Votre navigateur ne prend pas en charge la vidéo intégrée."
+  },
+  "Gt5": {
+    "hero": {
+      "eyebrow": "Robot autoporté de tonte à lame rotative pour usage commercial",
+      "title": "PUDU GT5",
+      "lead": "",
+      "watchVideo": "Regarder la vidéo",
+      "video": "https://cdn.pudutech.com/PUDU_GT_5_EN_1080p_bda11133cc.mp4",
+      "imageAlt": "Tondeuse robotisée commerciale PUDU GT5 sur gazon"
+    },
+    "highlights": [
+      {
+        "title": "Coupe et aspiration en un seul passage",
+        "icon": "https://cdn.pudutech.com/S2_1_03f592e3f6.svg"
+      },
+      {
+        "title": "Vidage automatique et reprise sur interruption",
+        "icon": "https://cdn.pudutech.com/S2_2_9e7368d393.svg"
+      },
+      {
+        "title": "Autonomie Prolongée",
+        "icon": "https://cdn.pudutech.com/S2_3_0fe886cf4f.svg"
+      },
+      {
+        "title": "Cartographie Automatique et Déploiement Rapide",
+        "icon": "https://cdn.pudutech.com/S2_4_5c22583d5a.svg"
+      },
+      {
+        "title": "Opération multi-zones et transfert autonome",
+        "icon": "https://cdn.pudutech.com/S2_5_a16696c4a1.svg"
+      },
+      {
+        "title": "Conscience Omnidirectionnelle à 360°",
+        "icon": "https://cdn.pudutech.com/S2_6_02b9063adb.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "Coupe et aspiration en un seul passage",
+        "description": "La GT5 coupe, aspire et collecte simultanément les tontes de gazon, les feuilles mortes et les débris légers du gazon pendant la tonte rotative à grande échelle. Ce système continu laisse un terrain impeccable, éliminant complètement la nécessité de nettoyages secondaires ou d'équipes de suivi.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_b592761d1a.webp",
+          "alt": "Découpage et collecte du PUDU GT5 en un seul passage"
+        }
+      },
+      {
+        "title": "Vidage automatique et reprise sur interruption",
+        "description": "La GT5 se déplace de manière autonome pour vider sa trémie lorsqu'elle est pleine, puis revient précisément au point d'interruption pour poursuivre sa tâche. Cette fonction intégrée garantit des performances transparentes sans nécessiter l'intervention de l'opérateur.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S4_f7523e2299.webp",
+          "alt": "PUDU GT5 vidant automatiquement sa tâche et reprenant sa tâche"
+        }
+      },
+      {
+        "title": "Autonomie Prolongée",
+        "description": "Le GT5 supporte jusqu'à 10 heures de fonctionnement continu, couvrant jusqu'à 16 acres sur une seule charge. Ce temps de fonctionnement prolongé garantit au GT5 de satisfaire les flux de travail à grande échelle sans interruptions de recharge en milieu de journée.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_42508be632.webp",
+          "alt": "Durée d'exploitation étendue et couverture du PUDU GT5"
+        }
+      },
+      {
+        "title": "Tonte de Grande Surface de 60 Pouces",
+        "description": "Équipée d'un plateau de coupe rotatif robuste de 60 pouces, la GT5 atteint une efficacité cible de 2 acres par heure. Cette largeur de coupe étendue augmente considérablement la couverture de surface et accélère les flux de travail quotidiens.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_9902f0749a.webp",
+          "alt": "Terrasse de tonte PUDU GT5 de 60 pouces à grande surface"
+        }
+      },
+      {
+        "title": "Opération multi-zones et transfert autonome",
+        "description": "La GT5 se déplace sans problème entre différents terrains ou zones de gazon le long d'itinéraires internes précartographiés. Éliminant le besoin de manipulation manuelle, la GT5 transite et reprend la tonte automatiquement à l'arrivée pour couvrir sans effort plusieurs terrains.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_be2e5b33f5.webp",
+          "alt": "PUDU GT5 se déplaçant de manière autonome entre les zones de gazon gazonné"
+        }
+      },
+      {
+        "title": "Cartographie Automatique et Déploiement Rapide",
+        "description": "La GT5 explore le terrain de manière autonome pour générer des cartes opérationnelles de précision. Combinée à des images en ligne ou satellite pour géorepérer les zones cibles, elle élimine la cartographie manuelle du périmètre pour commencer à tondre sur de nouveaux sites instantanément.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_c1104c07da.webp",
+          "alt": "PUDU GT5 mappant automatiquement un champ"
+        }
+      },
+      {
+        "title": "Suivi de Précision et Coupe des Bords",
+        "description": "Le positionnement de haute précision maintient la GT5 sur une trajectoire stable pour tondre à moins de 5 cm des bords. Cela minimise les bordures non coupées et garantit une finition complètement uniforme sur l'ensemble du terrain.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S9_8f9feb92fe.webp",
+          "alt": "Suivi de précision et découpage des contours PUDU GT5"
+        }
+      },
+      {
+        "title": "Conscience Omnidirectionnelle à 360°",
+        "description": "En fusionnant la vision panoramique RGB, RGB-D et LiDAR, la GT5 maintient une conscience spatiale continue de son environnement. Cette perception complète garantit une sécurité opérationnelle absolue sur les installations ouvertes.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S10_1_e62cdb7111.webp",
+          "alt": "PUDU GT5 Perception omnidirectionnelle à 360 degrés"
+        }
+      },
+      {
+        "title": "Évitement Adaptatif des Obstacles",
+        "description": "La GT5 reconnaît instantanément les piétons, les véhicules et des éléments tels que les tuyaux ou les poteaux d'éclairage. Selon les niveaux de risque, elle ralentit automatiquement, contourne ou s'arrête pour éliminer les risques de collision sur les gazons publics.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S10_2_5b07b069a8.webp",
+          "alt": "PUDU GT5 détection et évitement des obstacles"
+        }
+      },
+      {
+        "title": "Protection Anti-Chute Active",
+        "description": "Détecte instantanément les dénivelés dangereux, notamment les rives d'eau, les marches et les talus abrupts. Combiné à des zones d'exclusion numériques, le système dévie ou freine pour éliminer les risques de sortie de route et de retournement.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S11_2970361930.webp",
+          "alt": "Protection active anti-chute PUDU GT5"
+        }
+      },
+      {
+        "title": "Châssis Tout Métal et Protection IP66",
+        "description": "Construite avec un châssis tout métal en acier de calibre 7, la GT5 résiste à l'usure commerciale quotidienne intensive. Une classification distincte de résistance aux intempéries IP66 garantit que les composants internes restent complètement protégés contre la pluie et l'humidité.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S12_c7b14bf19c.webp",
+          "alt": "Châssis PUDU GT5 entièrement métallique et protection IP66"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "Présentation du produit",
+      "description": "",
+      "imageAlt": "Vue du produit PUDU GT5",
+      "caption": "Spécifications du produit PUDU GT5",
+      "rows": [
+        [
+          "Dimensions (L × l × H)",
+          "1910 × 1586 × 1293 mm / 75.2 × 62.44 × 50.91 in"
+        ],
+        [
+          "Poids (avec batteries)",
+          "850 kg / 1873,93 lb"
+        ],
+        [
+          "Largeur de coupe",
+          "60 in (1,52 m)"
+        ],
+        [
+          "Hauteur de coupe",
+          "26 mm~15 2 mm / 1 in ~ 6 in"
+        ],
+        [
+          "Rendement de tonte",
+          "2 acre/h / 8000 m²/h"
+        ],
+        [
+          "Vitesse maximale de tonte",
+          "10 km/h / 6.21 mile/h"
+        ],
+        [
+          "Pente maximale pendant la tonte",
+          "20°"
+        ],
+        [
+          "Capacité de la batterie",
+          "26 kWh"
+        ],
+        [
+          "Autonomie",
+          "8～10 h"
+        ],
+        [
+          "Surface par charge complète",
+          "65000 m² / 16 acres / 6.5 ha"
+        ],
+        [
+          "Temps de charge",
+          "Recharge standard : 8 h (3 kW) ; Recharge rapide optionnelle : 4 h (6 kW)"
+        ]
+      ]
+    },
+    "cta": {
+      "title": "Découvrez comment GT5 s'adapte à votre activité d’entretien des espaces verts.",
+      "description": "Discutez avec BotX des conditions sur le terrain, des objectifs de couverture, des exigences de tonte et de la planification du déploiement."
+    },
+    "videoFallback": "Votre navigateur ne prend pas en charge la vidéo intégrée."
+  },
+  "Gt3": {
+    "hero": {
+      "eyebrow": "Robot de maintenance compact polyvalent",
+      "title": "PUDU GT3",
+      "lead": "",
+      "watchVideo": "Regarder la vidéo",
+      "video": "https://cdn.pudutech.com/PUDU_GT_3_EN_1080_P_05580a2b43.mp4",
+      "imageAlt": "Tondeuse robotisée compacte commerciale PUDU GT3 sur gazon"
+    },
+    "highlights": [
+      {
+        "title": "Coupe et aspiration en un seul passage",
+        "icon": "https://cdn.pudutech.com/S2_1_2a159773a5.svg"
+      },
+      {
+        "title": "Polyvalence toute l’année",
+        "icon": "https://cdn.pudutech.com/S2_2_6f395fbaaf.svg"
+      },
+      {
+        "title": "Vidage automatique et reprise sur interruption",
+        "icon": "https://cdn.pudutech.com/S2_3_b07704513b.svg"
+      },
+      {
+        "title": "Cartographie autonome et déploiement rapide",
+        "icon": "https://cdn.pudutech.com/S2_4_183d41dc39.svg"
+      },
+      {
+        "title": "Opération multi-zones et transfert autonome",
+        "icon": "https://cdn.pudutech.com/S2_5_694e8d9517.svg"
+      },
+      {
+        "title": "Coupe en bordure – aucun angle oublié",
+        "icon": "https://cdn.pudutech.com/S2_6_4ac9ba857f.svg"
+      }
+    ],
+    "features": [
+      {
+        "title": "Coupe et aspiration en un seul passage",
+        "description": "La coupe, l’aspiration et la collecte de l’herbe se font simultanément. Lors de la coupe rotative sur de grandes surfaces, les déchets de tonte, feuilles et résidus légers sont immédiatement aspirés, réduisant ainsi le nettoyage ultérieur et les interventions supplémentaires.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S3_9a91ecea8c.webp",
+          "alt": "Découpage et collecte du PUDU GT3 en un seul passage"
+        }
+      },
+      {
+        "title": "Polyvalence toute l’année",
+        "description": "La GT3 gère à la fois la tonte et le balayage. Désactiver les lames transforme la machine en nettoyeur de sentiers, gardant votre actif productif toute l'année.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S4_c60403abec.webp",
+          "alt": "Tondeur et balayage du PUDU GT3"
+        }
+      },
+      {
+        "title": "Vidage automatique et reprise sur interruption",
+        "description": "Une fois le bac plein, il se rend automatiquement au point de déchargement défini, se vide et retourne à l’endroit interrompu pour poursuivre la tâche – réduit l’intervention manuelle et assure un fonctionnement autonome continu.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S5_ea441dba46.webp",
+          "alt": "PUDU GT3 vidant automatiquement sa tâche et reprenant sa tâche"
+        }
+      },
+      {
+        "title": "Cartographie autonome et déploiement rapide",
+        "description": "Un simple tour suffit pour réaliser la cartographie, avec reconnaissance automatique de la limite entre pelouse et surface dure. La carte peut être sauvegardée et réutilisée, avec modification manuelle des zones interdites et des zones de passage.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_1_473f4e2e83.webp",
+          "alt": "Cartographie automatique PUDU GT3 et reconnaissance des bordures"
+        }
+      },
+      {
+        "title": "Opération multi-zones et transfert autonome",
+        "description": "Plusieurs pelouses dispersées sur un site peuvent être configurées en une tâche continue. Une fois la zone actuelle terminée, le robot se déplace de manière autonome vers la zone suivante via des itinéraires autorisés – sans déplacement manuel.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_2_f9a9595ed5.webp",
+          "alt": "PUDU GT3 se déplaçant de manière autonome entre les zones gazonnées"
+        }
+      },
+      {
+        "title": "Coupe en bordure – aucun angle oublié",
+        "description": "Des brosses latérales de part et d’autre de la bouche d’aspiration rabattent feuilles et débris vers le centre, améliorant le nettoyage des bords et réduisant les retouches manuelles.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S6_3_1c7f4aab79.webp",
+          "alt": "Balayage des bords à double pinceau PUDU GT3"
+        }
+      },
+      {
+        "title": "Évitement Adaptatif des Obstacles",
+        "description": "Combine la vision sémantique et le Lidar pour reconnaître en temps réel personnes, véhicules, animaux, objets fixes et cibles inconnues. Selon le niveau de risque, il applique ralentissement, attente, contournement ou arrêt.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S7_8eba56fc74.webp",
+          "alt": "PUDU GT3 détectant et évitant les obstacles"
+        }
+      },
+      {
+        "title": "Protection complète – sûr et fiable",
+        "description": "Indice de protection IP66 contre la poussière, les projections d’eau et le nettoyage quotidien. Équipé d’un arrêt d’urgence, d’un verrouillage de lame, d’un verrouillage en cas de soulèvement/inclinaison et de signaux lumineux – multiples mécanismes de sécurité.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/S8_f4232fdf46.webp",
+          "alt": "Protection PUDU GT3 IP66 et systèmes de sécurité multicouches"
+        }
+      }
+    ],
+    "specifications": {
+      "label": "",
+      "title": "Présentation du produit",
+      "description": "",
+      "imageAlt": "Vue produit PUDU GT3",
+      "caption": "Spécifications du produit PUDU GT3",
+      "rows": [
+        [
+          "Dimensions (L × l × H)",
+          "1602 x 946,6 x 1203 mm / 63 x 37,3 x 47,4 in"
+        ],
+        [
+          "Poids (avec batteries)",
+          "450 kg / 992 lb"
+        ],
+        [
+          "Largeur de coupe",
+          "36 in / 914,4 mm"
+        ],
+        [
+          "Hauteur de coupe",
+          "26~114 mm / 1~4,5 in"
+        ],
+        [
+          "Vitesse maximale de tonte",
+          "10 km/h / 6.21 mile/h"
+        ],
+        [
+          "Capacité de la batterie",
+          "13 kWh"
+        ],
+        [
+          "Autonomie",
+          "4～6 h"
+        ],
+        [
+          "Surface par charge complète",
+          "20000 m² / 5 acres / 2 ha"
+        ],
+        [
+          "Temps de charge",
+          "De série : 4 h (3 kW) ; Rapide : 2 h (6 kW) Optionnel"
+        ]
+      ]
+    },
+    "cta": {
+      "title": "Découvrez comment GT3 s'adapte à votre activité d’entretien des espaces verts.",
+      "description": "Discutez avec BotX des conditions sur le terrain, des objectifs de couverture, des exigences de tonte et de la planification du déploiement."
+    },
+    "videoFallback": "Votre navigateur ne prend pas en charge la vidéo intégrée."
+  },
+  "Et1": {
+    "hero": {
+      "eyebrow": "Robot de nettoyage commercial",
+      "title": "PUDU ET1",
+      "lead": "Robot autolaveuse compact AI-native",
+      "watchVideo": "Regarder la vidéo",
+      "video": "https://cdn.pudutech.com/ET_1_En_cb773c5eee.mp4",
+      "imageAlt": "Robot autolaveuse compact PUDU ET1 avec station d’accueil"
+    },
+    "overview": {
+      "label": "ET1 en un coup d'œil",
+      "title": "Compact par conception. Complet par ses capacités.",
+      "description": "Une plateforme de nettoyage ciblée pour les équipes commerciales qui ont besoin de résultats constants, d'une opération plus simple et d'un entretien quotidien réduit."
+    },
+    "highlights": [
+      {
+        "title": "Nettoyage polyvalent 4-en-1",
+        "description": "Balayez, frottez, aspirez et passez la serpillière.",
+        "icon": "https://cdn.pudutech.com/s2_1_e3e0396818.svg"
+      },
+      {
+        "title": "Autonettoyage à rouleaux en temps réel",
+        "description": "Nettoie le rouleau en continu pendant le travail.",
+        "icon": "https://cdn.pudutech.com/s2_2_01b9b73844.svg"
+      },
+      {
+        "title": "Séchage sans traces en un seul passage",
+        "description": "Récupère l'eau sale pour les sols à séchage rapide.",
+        "icon": "https://cdn.pudutech.com/s2_6_cd838c57d9.svg"
+      },
+      {
+        "title": "Station auto-nettoyante 8-en-1",
+        "description": "Automatise la recharge et la maintenance de routine.",
+        "icon": "https://cdn.pudutech.com/s2_4_110154324a.svg"
+      },
+      {
+        "title": "Nettoyage magique par IA",
+        "description": "Adapte ses décisions de nettoyage à l'environnement.",
+        "icon": "https://cdn.pudutech.com/s2_5_c9681f231d.svg"
+      },
+      {
+        "title": "Navigation compacte et agile",
+        "description": "Se déplace à travers des espaces étroits et complexes.",
+        "icon": "https://cdn.pudutech.com/s2_7_36bf526238.svg"
+      },
+      {
+        "title": "Écran publicitaire de 21,5 pouces",
+        "description": "Ajoute une plateforme optionnelle pour la messagerie dynamique.",
+        "icon": "https://cdn.pudutech.com/s2_3_4ed0b739df.svg"
+      },
+      {
+        "title": "Cartographie automatique, démarrage en un clic",
+        "description": "Simplifie la configuration pour un déploiement plus rapide.",
+        "icon": "https://cdn.pudutech.com/s2_8_59985d7328.svg"
+      }
+    ],
+    "features": [
+      {
+        "eyebrow": "Un robot, quatre modes de nettoyage",
+        "title": "Nettoyez plus de types de sols en une seule fois.",
+        "description": "PUDU ET1 combine le balayage avant avec le frottage arrière pour collecter les débris secs et enlever les taches humides en même temps. La même plateforme compacte permet également l'aspirateur et le lavage de poussière pour un fonctionnement quotidien flexible.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/S4_EN_6ab082c9c7.mp4",
+          "alt": "PUDU ET1 démontrant ses quatre modes de nettoyage"
+        },
+        "stats": [
+          {
+            "value": "800 tr/min",
+            "label": "Vitesse maximale des rouleaux"
+          },
+          {
+            "value": "5 000 Pa",
+            "label": "Pression descendante"
+          }
+        ]
+      },
+      {
+        "eyebrow": "Nettoyage à l'eau chaude",
+        "title": "Éliminez la graisse tout en laissant les sols prêts à être utilisés.",
+        "description": "La station d'amarrage fournit de l'eau chaude et le système embarqué maintient sa température pendant le fonctionnement. La récupération immédiate de l'eau sale aide à réduire les résidus, les marques d'eau et le risque de glissade sur des surfaces telles que le bois dur et le marbre.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/s5_36783cb2c9.mp4",
+          "alt": "Système de nettoyage et de récupération d'eau chaude PUDU ET1"
+        },
+        "stats": [
+          {
+            "value": "85°C",
+            "label": "température maximale de l'eau"
+          },
+          {
+            "value": "1 passage",
+            "label": "Frottage et récupération d'eau"
+          }
+        ]
+      },
+      {
+        "eyebrow": "Maintenance automatisée",
+        "title": "Revenez, rechargez-vous et préparez-vous pour la tâche suivante.",
+        "description": "Après chaque passage de nettoyage, ET1 peut retourner à sa station d'accueil pour un cycle de maintenance coordonné qui réduit le travail manuel quotidien et maintient le système de nettoyage prêt à être utilisé à nouveau.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/s7_9_78362ce2cd.mp4",
+          "alt": "PUDU ET1 utilisant sa station auto-nettoyante automatisée"
+        },
+        "bullets": [
+          "Recharge automatique et recharge d'eau propre",
+          "Nettoyage de rouleaux, rinçage de la raclette et séchage au centrifugage",
+          "Drainage des eaux usées, dosage des agents et chauffage de l'eau"
+        ]
+      },
+      {
+        "eyebrow": "Nettoyage magique par IA",
+        "title": "Prenez des décisions de nettoyage en temps réel.",
+        "description": "ET1 réunit les systèmes de perception, de contrôle du mouvement et de nettoyage dans une seule boucle de décision. Il peut construire une carte, identifier les conditions changeantes et affiner le comportement de nettoyage pour améliorer la cohérence entre les tâches répétées.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/s10_EN_c09ca45caf.webp",
+          "alt": "Schéma de la boucle de décision de nettoyage intelligent PUDU ET1"
+        },
+        "bullets": [
+          "Cartographie automatique sans préconfiguration complexe",
+          "Nettoyage des heatmaps et exécution adaptative des tâches",
+          "Reconnaissance des surfaces de sol et des taches"
+        ]
+      },
+      {
+        "eyebrow": "Fonctionnement en connaissance de surface",
+        "title": "Réagissez aux bords de la moquette, aux éclaboussures et aux taches tenaces.",
+        "description": "Le robot ajuste son mode de nettoyage à mesure que les matériaux du sol et les conditions de tache changent. Il peut soulever le rouleau de frottage au bord de la moquette et élever les brosses de balayage au-dessus des déversements de liquide pour aider à prévenir la contamination secondaire.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/s11_1_7a66d2f9a3.webp",
+          "alt": "PUDU ET1 reconnaissance des bords de la moquette pendant le nettoyage"
+        },
+        "bullets": [
+          "Protège les zones moquettes en soulevant le rouleau à frotter",
+          "Évite la dispersion du liquide grâce au levage automatique de la brosse",
+          "Équilibre performance de nettoyage avec autonomie de batterie"
+        ]
+      },
+      {
+        "eyebrow": "Nettoyage adaptatif par IA",
+        "title": "Appliquez plus de puissance nettoyante là où c'est nécessaire.",
+        "description": "Lorsque ET1 reconnaît une tache tenace, il peut coordonner trois réponses : augmenter la vitesse du rouleau, ralentir la vitesse de déplacement et augmenter la sortie d'eau. Le résultat est un passage de nettoyage plus concentré sans modifier le flux de travail de l'opérateur.",
+        "media": {
+          "type": "video",
+          "src": "https://cdn.pudutech.com/s12_4_15e8bf88c7.mp4",
+          "alt": "PUDU ET1 adaptant ses réglages de frottage à une tache tenace"
+        },
+        "stats": [
+          {
+            "value": "+",
+            "label": "Vitesse du rouleau et sortie d'eau"
+          },
+          {
+            "value": "−",
+            "label": "vitesse de déplacement sur les taches"
+          }
+        ]
+      },
+      {
+        "eyebrow": "Flexibilité commerciale",
+        "title": "Transformez une plateforme de nettoyage en point de contact pour une marque.",
+        "description": "Un écran HD optionnel de 21,5 pouces peut présenter des promotions, du contenu événementiel ou des informations opérationnelles. Les grandes surfaces plates de carrosserie supportent également des enveloppes personnalisées pour les campagnes de marque et l'identification spécifique au site.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/s13_1_037fc04df3.webp",
+          "alt": "PUDU ET1 avec l'affichage publicitaire optionnel"
+        },
+        "stats": [
+          {
+            "value": "21,5 in",
+            "label": "Affichage HD optionnel"
+          },
+          {
+            "value": "Personnalisé",
+            "label": "Support de protection pour le corps"
+          }
+        ]
+      },
+      {
+        "eyebrow": "Navigation compacte",
+        "title": "Continuez à nettoyer pendant que l'espace reste ouvert.",
+        "description": "Une empreinte compacte et une mobilité agile aident ET1 à se déplacer dans des allées étroites et des environnements commerciaux actifs. Il est conçu pour s'adapter aux opérations normales avec moins de perturbations pour le personnel et les visiteurs.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/s14_f0ca78b380.webp",
+          "alt": "PUDU ET1 naviguant dans une allée commerciale étroite"
+        },
+        "stats": [
+          {
+            "value": "50 cm",
+            "label": "Largeur de passage minimale"
+          },
+          {
+            "value": "60 cm",
+            "label": "Hauteur minimale de passage"
+          }
+        ]
+      },
+      {
+        "eyebrow": "Fonctionnement quotidien simple",
+      "title": "Donnez aux gestionnaires le contrôle et aux opérateurs des consignes claires.",
+        "description": "Les modes Administrateur dédié et Utilisateur séparent la configuration avancée des tâches de nettoyage quotidiennes. Des conseils intégrés et des alertes de maintenance proactive facilitent la transmission et le support du système au fil du temps.",
+        "media": {
+          "type": "image",
+          "src": "https://cdn.pudutech.com/s15_1_EN_95ab883d5b.webp",
+          "alt": "Interface d'exploitation PUDU ET1 avec modes administrateur et utilisateur"
+        },
+        "bullets": [
+          "Modes d'exploitation administrateur et utilisateur séparés",
+          "Soutien à la formation intégré",
+          "Alertes de maintenance proactive"
+        ]
+      }
+    ],
+    "specifications": {
+      "label": "Présentation du produit",
+      "title": "Spécifications ET1",
+      "description": "Dimensions fondamentales, chiffres de performance et exigences opérationnelles pour l'évaluation du site.",
+      "imageAlt": "Vue du produit PUDU ET1",
+      "caption": "Spécifications du produit PUDU ET1",
+      "rows": [
+        [
+          "Dimensions (L × l × H)",
+          "500 × 380 × 580 mm (19,69 × 14,96 × 22,83 in)"
+        ],
+        [
+          "Poids",
+          "Environ 45 kg (99,2 lb)"
+        ],
+        [
+          "Vitesse de croisière maximale",
+          "1,0 m/s (3,28 ft/s)"
+        ],
+        [
+          "Efficacité du nettoyage",
+          "300–720 m²/h (3 229–7 750 ft²/h)"
+        ],
+        [
+          "Largeur de nettoyage",
+          "Frottage / mop à poussière : 30 cm ; balayage / aspirateur : 39 cm"
+        ],
+        [
+          "Capacité du réservoir d'eau",
+          "Eau propre : 8 L ; eaux usées : 7,2 L"
+        ],
+        [
+          "Capacité du bac à poussière",
+          "20 mm (0,79 po) (mode Sans nettoyage)"
+        ],
+        [
+          "Garde minimale",
+          "Largeur : 50 cm ; hauteur : 60 cm"
+        ],
+        [
+          "Durée d'exécution",
+          "2,5–4 heures"
+        ],
+        [
+          "Capacité de la batterie",
+          "35 Ah"
+        ],
+        [
+          "Temps de charge",
+          "Environ 3 heures"
+        ]
+      ]
+    },
+    "cta": {
+      "title": "Voyez comment ET1 s'adapte à votre établissement.",
+      "description": "Discutez avec BotX des conditions du sol, du trafic, des objectifs de nettoyage et des exigences de déploiement."
+    },
+    "videoFallback": "Votre navigateur ne prend pas en charge la vidéo intégrée."
+  },
+  "About": {
+    "metadata": {
+      "title": "À propos de BOTX",
+      "description": "BOTX aide les entreprises canadiennes à évaluer, déployer et soutenir les robots pour le nettoyage commercial, la manutention des matériaux et l'entretien des terres."
+    },
+    "hero": {
+      "label": "À propos de BOTX",
+      "title": "Une robotique qui fonctionne pour les entreprises canadiennes.",
+      "description": "BOTX aide les entreprises à choisir, déployer et soutenir les robots pour le nettoyage commercial, la manutention des matériaux et l'entretien des terrains.",
+      "location": {
+        "title": "Basé à Toronto",
+        "description": "Notre équipe canadienne travaille avec des organisations qui souhaitent un chemin pratique allant de l'évaluation de l'automatisation à son exploitation en toute confiance.",
+        "serviceArea": "Servir des clients professionnels à travers le Canada"
+      }
+    },
+    "company": {
+      "label": "Ce que nous faisons",
+      "title": "De l'évaluation au fonctionnement quotidien.",
+      "intro": "Nous travaillons avec les clients pour comprendre leurs opérations, démontrer l'équipement et identifier une solution adaptée au site, au flux de travail et à l'équipe.",
+      "details": "Une fois un robot sélectionné, nous soutenons la configuration, la formation et l'utilisation continue afin que les équipes puissent passer de l'exploration de l'automatisation à sa mise en œuvre en toute confiance.",
+      "services": {
+        "understand": {
+          "title": "Comprendre le fonctionnement",
+          "description": "Nous examinons l'environnement, le flux de travail, les priorités et les exigences pratiques en matière de déploiement."
+        },
+        "demonstrate": {
+          "title": "Démontrer l'équipement",
+          "description": "Les équipes peuvent évaluer comment le robot fonctionne et s'il correspond à l'application prévue."
+        },
+        "support": {
+          "title": "Soutenez l'équipe",
+          "description": "La configuration, la formation, le service et le dépannage contribuent à maintenir la solution utile après le déploiement."
+        }
+      }
+    },
+    "proof": {
+      "label": "Pourquoi BOTX",
+      "title": "Nous rendons la robotique plus facile à évaluer, déployer et exploiter.",
+      "description": "BOTX combine des plateformes robotiques éprouvées avec des conseils locaux, aidant les entreprises à réduire l'incertitude et à avancer avec une solution conçue autour des opérations réelles.",
+      "metrics": {
+        "robots": {
+          "value": "130,000+",
+          "title": "Robots expédiés dans le monde entier",
+          "description": "La technologie derrière nos solutions est soutenue par des déploiements à grande échelle dans des environnements commerciaux et industriels."
+        },
+        "countries": {
+          "value": "85+",
+          "title": "Pays atteints",
+          "description": "Des plateformes robotiques éprouvées soutiennent les organisations sur un large éventail de marchés et de conditions opérationnelles."
+        }
+      }
+    },
+    "local": {
+      "eyebrow": "Expert local",
+      "title": "Une équipe canadienne qui reste responsable.",
+      "description": "Notre rôle se poursuit après que l'équipement atteigne votre étage. Depuis Toronto, BOTX soutient les clients canadiens lors du déploiement, de la formation, du service et du dépannage.",
+      "capabilities": {
+        "assessment": {
+          "title": "Évaluation et planification du site",
+          "description": "Évaluez l'application, les conditions du site et les exigences de déploiement avant le déploiement."
+        },
+        "training": {
+          "title": "Préparation et formation de l'équipe",
+          "description": "Aidez les opérateurs à comprendre le flux de travail et à utiliser l'équipement en toute confiance."
+        },
+        "service": {
+          "title": "Service continu et dépannage",
+          "description": "Fournir un point de contact local lorsque des questions ou des problèmes opérationnels surviennent."
+        }
+      }
+    },
+    "care": {
+      "label": "BOTX Care",
+      "title": "Choisissez le niveau de couverture adapté à votre exploitation.",
+      "description": "Contactez BOTX Sales pour comparer les plans Care et sélectionner la couverture de service et de support qui convient à votre équipe.",
+      "cta": "Parlez avec BOTX Sales"
+    }
+  },
+  "PrivacyPolicy": {
+    "metadata": {
+      "title": "Politique de confidentialité de Pudu Robotics",
+      "description": "Découvrez comment BOTX gère les informations fournies via son site web et ses communications."
+    },
+    "label": "Juridique",
+    "title": "Politique de confidentialité de Pudu Robotics",
+    "intro": "Cette politique explique comment BOTX peut collecter, utiliser et protéger les informations lorsque vous visitez notre site web ou contactez notre équipe.",
+    "lastUpdated": "Dernière mise à jour : 30 novembre 2026",
+    "sections": {
+      "collection": {
+        "title": "Informations que nous recueillons",
+        "body": "Nous pouvons collecter des informations que vous choisissez de fournir, telles que votre nom, vos coordonnées professionnelles, votre organisation et le contenu d'une demande. Les informations techniques peuvent également être traitées par nos services d'hébergement, de sécurité et d'analyse lorsque ces outils sont activés."
+      },
+      "use": {
+        "title": "Comment l'information est utilisée",
+        "body": "Les informations peuvent être utilisées pour répondre aux demandes, fournir des informations sur les produits et services, organiser des démonstrations, améliorer notre site web, maintenir la sécurité et envoyer des mises à jour lorsque vous en demandez de les recevoir."
+      },
+      "sharing": {
+        "title": "Prestataires de services et divulgation",
+        "body": "BOTX peut collaborer avec des prestataires de services qui soutiennent l'hébergement de sites web, les communications, l'analyse et les opérations commerciales. Les informations peuvent également être divulguées lorsque la loi l'exige ou pour protéger nos droits, nos utilisateurs ou nos services."
+      },
+      "cookies": {
+        "title": "Cookies et analyses",
+        "body": "Le site peut utiliser des cookies essentiels et, lorsque c'est activé, des technologies d'analyse pour comprendre la performance et l'utilisation du site. Les paramètres du navigateur peuvent être utilisés pour limiter ou bloquer les cookies, bien que certaines fonctionnalités ne fonctionnent pas comme prévu."
+      },
+      "retention": {
+        "title": "Rétention et sécurité",
+        "body": "Nous conservons les informations uniquement aussi longtemps que raisonnablement nécessaire pour les fins décrites dans cette politique, les exigences légales et les archives commerciales légitimes. Des garanties raisonnables sont utilisées, mais aucun système en ligne ne peut garantir une sécurité absolue."
+      },
+      "rights": {
+        "title": "Vos choix",
+        "body": "Vous pouvez contacter BOTX pour vous renseigner sur les informations personnelles que nous détenons, demander une correction ou demander que les communications marketing cessent. Certaines informations peuvent devoir être conservées lorsque la loi l'exige ou à des fins commerciales légitimes."
+      }
+    },
+    "contact": {
+      "title": "Questions de confidentialité",
+      "description": "Pour toute question ou demande liée à cette politique, contactez BOTX à Toronto, Ontario, Canada."
+    }
+  },
+  "TermsOfUse": {
+    "metadata": {
+      "title": "Conditions d'utilisation",
+      "description": "Examinez les conditions applicables lors de l'utilisation du site web de BOTX."
+    },
+    "label": "Juridique",
+    "title": "Conditions d'utilisation",
+    "intro": "Ces conditions s'appliquent à votre utilisation du site web BOTX. En utilisant le site, vous acceptez de l'utiliser de manière légale et conformément à ces conditions.",
+    "lastUpdated": "Dernière mise à jour : 30 novembre 2026",
+    "sections": {
+      "websiteUse": {
+        "title": "Utilisation du site web",
+        "body": "Vous pouvez utiliser ce site web à des fins informationnelles et commerciales légitimes. Vous ne devez pas interférer avec le fonctionnement ou la sécurité du site, tenter d'accéder sans autorisation ou utiliser son contenu d'une manière qui viole la loi applicable."
+      },
+      "information": {
+        "title": "Informations sur les produits et services",
+        "body": "Le contenu du site web est fourni à titre d'information générale. La disponibilité des produits, les spécifications, les prix, les démonstrations, la couverture du service et les détails du plan de soins doivent être confirmés directement avec BOTX avant de prendre une décision commerciale."
+      },
+      "intellectualProperty": {
+        "title": "Propriété intellectuelle",
+        "body": "Sauf indication contraire, le contenu du site, l'image de marque, les graphismes et les documents écrits appartiennent à BOTX ou sont sous licence de BOTX et ne peuvent être reproduits ou distribués sans autorisation. Les noms et marques de produits tiers appartiennent à leurs propriétaires respectifs."
+      },
+      "thirdParty": {
+        "title": "Liens tiers",
+        "body": "Le site peut faire des liens vers des sites ou services tiers. BOTX ne contrôle pas ces ressources et n'est pas responsable de leur contenu, de leur disponibilité, de leur sécurité ou de leurs pratiques de confidentialité."
+      },
+      "liability": {
+        "title": "Disponibilité et responsabilité",
+        "body": "Nous visons à maintenir l'utilité et la mise à jour des informations sur le site, mais ne garantissons pas un accès ininterrompu ni que tout le contenu soit complet ou exempt d'erreurs. Dans la mesure permise par la loi, BOTX n'est pas responsable des pertes résultant uniquement de la confiance sur le contenu général du site."
+      },
+      "changes": {
+        "title": "Modifications et droit applicable",
+        "body": "BOTX peut mettre à jour le site web ou ces conditions de temps à autre. Ces conditions sont régies par les lois applicables de l'Ontario et du Canada, sans limiter des droits qui ne peuvent être légalement exclus."
+      }
+    },
+    "contact": {
+      "title": "Questions concernant ces termes",
+      "description": "Contactez BOTX si vous avez des questions concernant l'utilisation du site web, les informations sur les produits ou ces conditions."
+    }
+  },
+  "Footer": {
+    "description": "Solutions robotiques pratiques pour le nettoyage commercial, la manipulation des matériaux et l'entretien des terrains à travers le Canada.",
+    "location": "Toronto, Ontario, Canada",
+    "explore": "Explorer",
+    "solutions": "Solutions",
+    "socialMedia": "Média social",
+    "solutionLinks": {
+      "cleaning": "Nettoyage commercial",
+      "materialHandling": "Manutention des matériaux",
+      "groundsCare": "Entretien des terrains"
+    },
+    "subscribe": {
+      "title": "Restez à jour",
+      "description": "Obtenez des mises à jour sur les produits, le déploiement et le service BOTX.",
+      "emailLabel": "Email professionnel",
+      "placeholder": "Email professionnel",
+      "button": "Abonnez-vous",
+      "pending": "Les abonnements ne sont pas encore activés. Écrivez à info@botx.com pour rester informé."
+    },
+    "privacyPolicy": "Politique de confidentialité de Pudu Robotics",
+    "termsOfUse": "Conditions d'utilisation",
+    "rights": "Tous droits réservés."
+  },
+  "NotFound": {
+    "title": "Page non trouvée",
+    "description": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l’accueil"
+  }
+}

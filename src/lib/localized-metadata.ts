@@ -30,6 +30,7 @@ export function createLocalizedMetadata({
       languages: {
         en: localizedPath(pathname, "en"),
         zh: localizedPath(pathname, "zh"),
+        fr: localizedPath(pathname, "fr"),
         "x-default": localizedPath(pathname, routing.defaultLocale),
       },
     },
@@ -37,7 +38,7 @@ export function createLocalizedMetadata({
       title,
       description,
       url: new URL(canonical, siteConfig.url).toString(),
-      locale: locale === "zh" ? "zh_CN" : "en_CA",
+      locale: locale === "zh" ? "zh_CN" : locale === "fr" ? "fr_CA" : "en_CA",
       images: [{ url: ogImage, alt: title }],
     },
     twitter: {

@@ -17,6 +17,7 @@ import {
 const LOCALE_LABELS: Record<Locale, { short: string; full: string }> = {
   en: { short: "EN", full: "English" },
   zh: { short: "中文", full: "中文" },
+  fr: { short: "FR", full: "Français" },
 };
 
 interface LanguageSwitcherProps {
