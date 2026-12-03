@@ -1,0 +1,4888 @@
+{
+  "mp2000": {
+    "title": "PUDU MP2000",
+    "lead": "AI 原生托盘搬运机器人",
+    "image": "https://cdn.pudutech.com/s1_head_pc_7b6f7c63ce.webp",
+    "mobileImage": "https://cdn.pudutech.com/s1_head_H5_5fdfc52c9b.webp",
+    "video": "https://cdn.pudutech.com/PUDU_MP_2000_1080_aa11ea505a.mp4",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "开箱即用，智能速启",
+            "icon": "https://cdn.pudutech.com/S2_1_ff1c35d208.svg"
+          },
+          {
+            "title": "AI 原生智能，全域自主作业",
+            "icon": "https://cdn.pudutech.com/S2_2_dc0e2577b8.svg"
+          },
+          {
+            "title": "集群调度，群智协同",
+            "icon": "https://cdn.pudutech.com/S2_3_c570d2e348.svg"
+          },
+          {
+            "title": "20 秒进叉，高效取货",
+            "icon": "https://cdn.pudutech.com/S2_4_7b11f24a3b.svg"
+          },
+          {
+            "title": "全维智感，安全守护",
+            "icon": "https://cdn.pudutech.com/S2_5_5d55d862e6.svg"
+          },
+          {
+            "title": "万物互联，灵活控制",
+            "icon": "https://cdn.pudutech.com/S2_6_d4c64c8bbc.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "开箱即用，智能速启",
+          "description": "以多传感器导航与边缘智能为核心，无需场地改造、平台整合或复杂部署，即可快速完成建图与配置并投入稳定作业，大幅缩短部署周期，加速自动化落地与价值实现。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S3_6d1c591d64.mp4",
+            "alt": "开箱即用，智能速启"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 原生智能，全域自主作业",
+          "description": "AI 原生智能贯通储位空占识别、载具识别与通行空间判断，让设备在动态仓储环境中自主感知、自主适配与自主作业，减少人工确认、场地改造与设备调试。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_1_3ac0541ae2.webp",
+            "alt": "AI 原生智能，全域自主作业"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 载具识别",
+          "description": "支持川字、田字等标准托盘，并可自动学习识别非标准载具，实现精准叉取与稳定搬运。\n相容三条底梁及全周底座托盘",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S4_2_en_a36dcf51a5.webp",
+            "alt": "AI 载具识别"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 载具识别",
+          "description": "相容非标准载具",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_3_0ee486f642.webp",
+            "alt": "AI 载具识别"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 自主识别储位，智能取放一步到位",
+          "description": "自动识别储位空占状态与托盘位置，依据任务需求智能选择取放目标并规划路径，无需人工逐一确认，即可高效完成完整取放流程。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s4_4_1651fc201b.mp4",
+            "alt": "AI 自主识别储位，智能取放一步到位"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "偏位自适应，精准叉取",
+          "description": "可自动适应人工摆放的托盘偏差，支持最大 15 cm 位置偏移与 15° 角度偏差，减少人工介入，即使在复杂环境下也能稳定作业。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s4_5_937b888963.mp4",
+            "alt": "偏位自适应，精准叉取"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能测算，从容稳行",
+          "description": "自动识别货物尺寸与轮廓，即时测算安全通行所需空间；可通过最大 10 mm 门槛与 35 mm 沟隙，在复杂环境中精准判断并稳定通行。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_6_a37186e672.webp",
+            "alt": "智能测算，从容稳行"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能集群调度",
+          "description": "分散式集群调度让每台机器人自主决策与规划路径，并通过机器人间通讯实现高效协同。即使离线，集群也能保持同步、有序运行。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s5_1_14b9012651.mp4",
+            "alt": "智能集群调度"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "20 秒进叉，高效取货",
+          "description": "20 秒即可完成进叉，空载速度最高 1.6 m/s、满载最高 1.2 m/s，有效缩短任务周期并加速物料流转，提升高频作业吞吐能力。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s6_37ac0cb9a3.webp",
+            "alt": "20 秒进叉，高效取货"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "窄巷灵活作业，释放更多库容",
+          "description": "可在最窄 2 m 通道内完成 90° 托盘叉取，托盘间距低至 15 cm，提升仓储空间利用率，无需扩建场地即可支持业务增长。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_4a8f4d1bd8.webp",
+            "alt": "窄巷灵活作业，释放更多库容"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全维智感，安全守护",
+          "description": "深度相机、3D LiDAR 等多重传感器构筑多层安全防护，即时侦测人员、设备与障碍物。即使在人机混行等复杂环境中，也能提前识别风险、主动避让并清晰预警。\n360° 环境感知，导航更安全",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_1_21d90446d8.webp",
+            "alt": "全维智感，安全守护"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全维智感，安全守护",
+          "description": "动态障碍物，智能避障与停车",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_2_8eba548cd8.webp",
+            "alt": "全维智感，安全守护"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全维智感，安全守护",
+          "description": "静态障碍物，自主重新规划路径",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_3_4a74df0309.webp",
+            "alt": "全维智感，安全守护"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双模式灵活切换，作业高效从容",
+          "description": "可在自主与手动模式间灵活切换，日常任务自主高效运行，必要时支持人工操作，在自动化效率与现场掌控之间取得平衡，保障连续稳定作业。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_1_980d6f4ff4.webp",
+            "alt": "双模式灵活切换，作业高效从容"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双模式灵活切换，作业高效从容",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_2_EN_a768f49cef.webp",
+            "alt": "双模式灵活切换，作业高效从容"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "万物 IoT 互联，全场景灵活控制",
+          "description": "任务可通过 PUDU Link、API、语音指令或任务按钮下发，并可按需整合电梯控制、自动门禁及其他 IoT 设备，灵活支持不同场景的任务触发与设备协同。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_1en_b2e287ef7a.webp",
+            "alt": "万物 IoT 互联，全场景灵活控制"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "万物 IoT 互联，全场景灵活控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_2_9dc93be730.webp",
+            "alt": "万物 IoT 互联，全场景灵活控制"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "万物 IoT 互联，全场景灵活控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_3_acbca9d9e4.webp",
+            "alt": "万物 IoT 互联，全场景灵活控制"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "万物 IoT 互联，全场景灵活控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_4_e51252554e.webp",
+            "alt": "万物 IoT 互联，全场景灵活控制"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "制造业",
+          "description": "深入物料流转的关键节点：\n产线边物料配送",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s11_1_08815059fb.webp",
+            "alt": "制造业"
+          },
+          "eyebrow": "PUDU MP2000 核心应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "仓储",
+          "description": "托盘搬运",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s11_2_2463551af4.webp",
+            "alt": "仓储"
+          },
+          "eyebrow": "PUDU MP2000 核心应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "物流",
+          "description": "配送中心转运",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s11_3_e3aa8420ed.webp",
+            "alt": "物流"
+          },
+          "eyebrow": "PUDU MP2000 核心应用场景"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品规格 - MP2000 标准版",
+        "image": "https://cdn.pudutech.com/S14_fb76ac7a7e.webp",
+        "rows": [
+          [
+            "型号",
+            "MPID01-M"
+          ],
+          [
+            "整机尺寸",
+            "1585 x 910 x 1870 mm（62.40 x 35.83 x 73.62 inches）"
+          ],
+          [
+            "最大载重",
+            "2000 kg（4409.25 lbs）"
+          ],
+          [
+            "最大举升高度",
+            "200±5 mm（7.87±0.20 inches）"
+          ],
+          [
+            "货叉最低高度",
+            "80±5 mm（3.15±0.20 inches）"
+          ],
+          [
+            "直角堆垛通道宽度",
+            "≤2000 mm，1200 × 1000 mm 托盘（1200 mm 沿货叉方向）* (≤78.74 英寸，48 × 40 英寸托盘（48 英寸沿货叉方向）*)\n≤1960 mm，1200 × 800 mm 托盘（1200 mm 沿货叉方向） (≤77.17 英寸，48 × 31.5 英寸托盘（48 英寸沿货叉方向）)"
+          ],
+          [
+            "货叉外宽",
+            "620 mm （24.41 inches)"
+          ],
+          [
+            "导航方式",
+            "3D LiDAR-SLAM, VSLAM"
+          ],
+          [
+            "最大越障高度 / 沟宽",
+            "10 mm（0.39 inch）\n35 mm（1.38 inches）"
+          ],
+          [
+            "爬坡能力",
+            "3° / 8°（满载 / 空载）"
+          ],
+          [
+            "充电时间",
+            "约 2 h，输入电压 200–240 VAC\n约 3.2 h，输入电压 100–120 VAC"
+          ],
+          [
+            "续航时间",
+            "12 h（空载）\n6 h（最大载重）"
+          ]
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "产品规格 - MP2000 窄叉版",
+        "image": "https://cdn.pudutech.com/S14_fb76ac7a7e.webp",
+        "rows": [
+          [
+            "型号",
+            "MPID01-N"
+          ],
+          [
+            "整机尺寸",
+            "1585 x 910 x 1870 mm（62.40 x 35.83 x 73.62 inches）"
+          ],
+          [
+            "最大载重",
+            "2000 kg（4409.25 lbs）"
+          ],
+          [
+            "最大举升高度",
+            "200±5 mm（7.87±0.20 inches）"
+          ],
+          [
+            "货叉最低高度",
+            "80±5 mm（3.15±0.20 inches）"
+          ],
+          [
+            "直角堆垛通道宽度",
+            "≤2000 mm，1200 × 1000 mm 托盘（1200 mm 沿货叉方向）* ≤1960 mm，1200 × 800 mm 托盘（1200 mm 沿货叉方向）\n≤78.74 英寸，48 × 40 英寸托盘（48 英寸沿货叉方向）* ≤77.17 英寸，48 × 31.5 英寸托盘（48 英寸沿货叉方向）"
+          ],
+          [
+            "货叉外宽",
+            "550 mm （21.65 inches）"
+          ],
+          [
+            "导航方式",
+            "3D LiDAR-SLAM, VSLAM"
+          ],
+          [
+            "最大越障高度 / 沟宽",
+            "10 mm （0.39 inches）/35 mm （1.38 inches）"
+          ],
+          [
+            "爬坡能力",
+            "3° / 8°（满载 / 空载）"
+          ],
+          [
+            "充电时间",
+            "约 2 h，输入电压 200–240 VAC\n约 3.2 h，输入电压 100–120 VAC"
+          ],
+          [
+            "续航时间",
+            "12 h（空载）\n6 h（最大载重）"
+          ]
+        ]
+      }
+    ]
+  },
+  "mt1": {
+    "title": "PUDU MT1",
+    "lead": "人工智能扫地机器人",
+    "image": "https://cdn.pudutech.com/official-website/mt1/S1-1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/mt1/S1-1-h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/mt1/video_mt1_zh.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU MT1-「清空」设施内的所有污垢和垃圾",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S2-1.mp4",
+            "alt": "PUDU MT1-「清空」设施内的所有污垢和垃圾"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "不论大小垃圾皆可处理",
+          "description": "双盘刷轻松处理树叶和瓶子等较大碎片，同时高效清扫细小灰尘和污垢，确保不遗留任何小颗粒。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S3-1.mp4",
+            "alt": "不论大小垃圾皆可处理"
+          },
+          "stats": [
+            {
+              "value": "35 L",
+              "label": "垃圾箱容量"
+            },
+            {
+              "value": "70 cm",
+              "label": "实用清扫宽度"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "主动除尘控制",
+          "description": "采用高流量负压通风和高效过滤器将颗粒捕捉到碎屑箱中，有效防止二次污染。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S3-2.mp4",
+            "alt": "主动除尘控制"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "专为大型场所设计",
+          "description": "专为处理高达 10 万平方米的区域而设计，提供专业级干式清洁。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S4-1.mp4",
+            "alt": "专为大型场所设计"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "人工智能垃圾识别",
+          "description": "PUDU MT1 配备人工智能摄像头，能够即时识别各种类型的垃圾，并通过深度学习和资料库更新持续学习和进化。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S5-1.webp",
+            "alt": "人工智能垃圾识别"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "人工智能定点清洁",
+          "description": "效率提升 5 倍\n精准定位：PUDU MT1 具有超宽扫描视野，轻松覆盖大面积区域。在例行巡逻期间，它能准确检测并高效清理废物，使清洁更加智能和便捷。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S6-1.mp4",
+            "alt": "人工智能定点清洁"
+          },
+          "stats": [
+            {
+              "value": "500%",
+              "label": "效率提升"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "无缝适应动态环境",
+          "description": "雷达 SLAM + VSLAM 整合定位：PUDU MT1 确保灵活和适应性强的操作，能快速适应动态环境。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S7-1.mp4",
+            "alt": "无缝适应动态环境"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多重感知安全",
+          "description": "凭藉三维深度感知和多传感器融合技术进行导航和避障，MT1 能轻松驾驭复杂空间。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S7-2.webp",
+            "alt": "多重感知安全"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "窄道通行",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S8-1.mp4",
+            "alt": "窄道通行"
+          },
+          "eyebrow": "卓越的移动性",
+          "stats": [
+            {
+              "value": "75 cm",
+              "label": "窄道通行能力"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "零间隙边缘清洁",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S8-3.mp4",
+            "alt": "零间隙边缘清洁"
+          },
+          "eyebrow": "卓越的移动性"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "可伸缩转向把手",
+          "description": "此功能特别适用于人工干预，让员工可以轻松地将机器人在不同区域间转移。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S9-1.webp",
+            "alt": "可伸缩转向把手"
+          },
+          "eyebrow": "使用者友善设计"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "模组化设计",
+          "description": "垃圾箱和其他清洁耗材采用快拆模组化设计，便于维护和更换。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S9-2.webp",
+            "alt": "模组化设计"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/mt1/S9-3.webp",
+              "alt": ""
+            }
+          ],
+          "eyebrow": "使用者友善设计"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动排空工作站[1]",
+          "description": "触发排空 → 前往工作站 → 自动排空 → 继续清扫\nPUDU MT1 会自动前往工作站，并将垃圾排入现场的垃圾桶中。完成后，机器人会返回并继续清扫，无需人工介入。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Auto_dumping_Station_1_b1aa966d1c.webp",
+            "alt": "自动排空工作站[1]"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全天候不间断运行",
+          "description": "凭藉长时间运行、快速充电和自动对接功能，PUDU MT1 可全天候运行，每天完成三个完整充电周期，确保连续不间断的清洁服务。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S10-1.webp",
+            "alt": "全天候不间断运行"
+          },
+          "stats": [
+            {
+              "value": "8 h",
+              "label": "最长 8 小时运行时间"
+            },
+            {
+              "value": "3 h",
+              "label": "3 小时快速充电"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S11-1.webp",
+            "alt": "电梯"
+          },
+          "eyebrow": "释放物联网力量"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电子闸门",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S11-2.webp",
+            "alt": "电子闸门"
+          },
+          "eyebrow": "释放物联网力量"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S11-3-en.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "释放物联网力量"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "美学设计",
+          "description": "本产品巧妙融合方形和圆形元素，展现简约科技美学。机身侧面的流线型线条和曲面设计赋予强烈的性能感。\n在功能元件方面，垃圾箱与机身的无缝连接突显了其大容量特性。全黑配色方案，结合各种材料和工艺，创造丰富的层次感，提升质感和耐久性。\n在人机互动方面，创新的可伸缩把手和快拆屏幕设计极大提高了使用者的舒适度和便利性。翻盖式前盖进一步优化了维护体验。整体设计实现了功能性与美学之间的完美平衡。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/mt1/S12-1.webp",
+            "alt": "美学设计"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/mt1/S12-2.webp",
+              "alt": ""
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/mt1/S12-3.webp",
+              "alt": ""
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/official-website/mt1/S13-1.webp",
+        "rows": [
+          [
+            "机器人尺寸 (长 × 宽 × 高)",
+            "840 × 600 × 490 毫米\n(33.1 英寸 × 23.6 英寸 × 19.3 英寸)"
+          ],
+          [
+            "机器人重量",
+            "65 公斤 (143 磅)"
+          ],
+          [
+            "清洁性能",
+            "最高 1800 平方米/小时 (标准清洁模式)\n最高 19375.04 平方英尺/小时 (标准清洁模式)\n最高 6000 平方米/小时 (定点清洁模式)\n最高 64583.46 平方英尺/小时 (定点清洁模式)"
+          ],
+          [
+            "垃圾箱容量",
+            "35 升 (1.2 立方英尺)"
+          ],
+          [
+            "运行时间",
+            "4-8 小时 (依清洁级别而异)"
+          ],
+          [
+            "充电时间",
+            "< 3 小时"
+          ],
+          [
+            "导航方法",
+            "VSLAM+标记+雷达 SLAM"
+          ],
+          [
+            "巡航速度",
+            "0.2 米/秒 ~ 1.2 米/秒\n(0.66 英尺/秒-3.94 英尺/秒) (可调节)"
+          ]
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "自动排空工作站",
+        "image": "https://cdn.pudutech.com/Auto_dumping_Station_2_65c3d0c98c.webp",
+        "rows": [
+          [
+            "尺寸（长 × 宽 × 高）",
+            "760 mm × 2,010 mm × 680 mm\n（29.9 × 79.1 × 26.8 英寸）"
+          ],
+          [
+            "重量",
+            "57.8 kg（127.4 lb）"
+          ],
+          [
+            "相容型号",
+            "MT1、MT1 Max（搭配垃圾箱使用）"
+          ],
+          [
+            "支持的垃圾桶最大高度",
+            "1,350 mm（53.1 英寸）"
+          ],
+          [
+            "输入电压",
+            "100–240 V AC"
+          ],
+          [
+            "输入电流",
+            "1.5 A，最大 10 A"
+          ],
+          [
+            "工作温度",
+            "−10～45°C（14～113°F）"
+          ],
+          [
+            "储存温度",
+            "−20～70°C（−4～158°F）"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "[1] 自动清空站与垃圾箱为选配的配套附件。"
+        ]
+      }
+    ]
+  },
+  "mt1-max": {
+    "title": "PUDU MT1 Max",
+    "lead": "AI驱动3D感知扫地机器人",
+    "image": "https://cdn.pudutech.com/PC_198ae18ea2.webp",
+    "mobileImage": "https://cdn.pudutech.com/H5_9f0075cd09.webp",
+    "video": "https://cdn.pudutech.com/mt1_max_en_e4929448aa.mp4",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "3D感知整合",
+            "icon": "https://cdn.pudutech.com/3_D_7655e3046b.svg"
+          },
+          {
+            "title": "魔术清扫",
+            "icon": "https://cdn.pudutech.com/Magic_Cleaning_55355144b5.svg"
+          },
+          {
+            "title": "智能主动互动",
+            "icon": "https://cdn.pudutech.com/_b562b930f1.svg"
+          },
+          {
+            "title": "彻底清除场地所有灰尘与垃圾",
+            "icon": "https://cdn.pudutech.com/_35527b57d5.svg"
+          },
+          {
+            "title": "AI自适应清扫",
+            "icon": "https://cdn.pudutech.com/AI_0a43d08810.svg"
+          },
+          {
+            "title": "覆盖面积高达100,000㎡",
+            "icon": "https://cdn.pudutech.com/100_000_566b40e16a.svg"
+          },
+          {
+            "title": "智能避障升级",
+            "icon": "https://cdn.pudutech.com/_d1a028a3ed.svg"
+          },
+          {
+            "title": "自动排空工作站",
+            "icon": "https://cdn.pudutech.com/Auto_dumping_Station_ic_74004fff98.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "3D感知增强",
+          "description": "配备3D感知系统（3D LiDAR + 多传感器融合），MT1 Max可精确建图、即时侦测障碍物，即使在高天花板、夜间或强干扰环境下也能高效导航，确保复杂清扫任务的稳定表现。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/3_D_251d4da32b.mp4",
+            "alt": "3D感知增强"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "彻底清除场地所有灰尘与垃圾",
+          "description": "MT1 Max一次性清除烟蒂、纸屑至大型瓶罐等各类垃圾。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_52ee0d8785.mp4",
+            "alt": "彻底清除场地所有灰尘与垃圾"
+          },
+          "stats": [
+            {
+              "value": "70 cm",
+              "label": "清扫宽度"
+            },
+            {
+              "value": "35 L",
+              "label": "垃圾箱容量"
+            },
+            {
+              "value": "0 cm",
+              "label": "边缘到边缘清扫"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动滤网清洁",
+          "description": "自动清洁滤网，实现运维一体化，减少人工干预，最大化连续生产力。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_fd5c9ccba3.webp",
+            "alt": "自动滤网清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "魔术清扫",
+          "description": "MT1 Max采用双芯架构，AI运算更快更精准并具备冗余。软硬件协同，传感器与马达同步运作，实现AI自适应清扫、垃圾识别与重点清扫。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Magic_cleaning_PC_8622df645a.webp",
+            "alt": "魔术清扫"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI自适应清扫策略",
+          "description": "清扫模式自适应：轻微垃圾自动降功率防止飞散，重度垃圾提升功率彻底清洁。\n清扫姿态自适应：自动调整角度，引导垃圾进入双刷间隙，减少遗漏。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/Ai_8750fac080.mp4",
+            "alt": "AI自适应清扫策略"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "动态车辆避让",
+          "description": "MT1 Max配备全新升级的3D LiDAR避障系统，实现更智能的动态避障与差异化策略。\nMT1 Max可主动停下让车辆通行，在车道口暂停，或侧移让路，确保路线畅通不影响交通。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_3e2485bf77.webp",
+            "alt": "动态车辆避让"
+          },
+          "eyebrow": "智能避障升级"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "行人与动物避让",
+          "description": "对突发“弹出”动作或动物穿越迅速反应，提升整体安全性。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_f4d24d53b1.webp",
+            "alt": "行人与动物避让"
+          },
+          "eyebrow": "智能避障升级"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动排空工作站",
+          "description": "触发排空 → 前往工作站 → 自动排空 → 继续清扫\nPUDU MT1 Max会自动前往工作站，并将垃圾排入现场的垃圾桶中。完成后，机器人会返回并继续清扫，无需人工介入。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Auto_dumping_Station_1_a8edbd08fa.webp",
+            "alt": "自动排空工作站"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能主动互动",
+          "description": "MT1 Max多维安全升级，结合结构防护与智能响应，配备声光警示、爬坡越障、主动避雨，能主动感知并智能应对环境。\n全机IP54密封防尘防水，确保稳定可靠。\n水滴传感器*：自动侦测水滴并启动保护避让模式，引导机器人至安全区，降低电气风险。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_3ba0bcad5a.webp",
+            "alt": "智能主动互动"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能主动互动",
+          "description": "配备1.2米高警示灯与安全投影灯，结合声光警报，MT1 Max提升行人与车辆可视性，主动预防潜在风险。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_a8dd27aa28.webp",
+            "alt": "智能主动互动"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "24/7全天候连续运作",
+          "description": "大容量电池、快速充电与自动回充技术，实现24小时连续运作，满足高频清扫需求无需停机。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_ecf3900c8d.webp",
+            "alt": "24/7全天候连续运作"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_1_ba75490ed1.webp",
+            "alt": "电梯"
+          },
+          "eyebrow": "释放IoT智能连接力"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电子门禁",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_2_f470268692.webp",
+            "alt": "电子门禁"
+          },
+          "eyebrow": "释放IoT智能连接力"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/pdlink_a4a36ac94a.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "释放IoT智能连接力"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/parameters_robot_db8ac9e6cc.png",
+        "rows": [
+          [
+            "尺寸",
+            "840 × 600 × 675 mm\n（33*23.6*26.6 in）"
+          ],
+          [
+            "重量",
+            "85 kg\n（187.39 lbs）"
+          ],
+          [
+            "清扫能力",
+            "扫地"
+          ],
+          [
+            "清扫效能",
+            "最大覆盖清扫2200㎡/h\n（23680.6 ft²/h）\n重点清扫最大7000㎡/h\n（75,347 ft²/h）"
+          ],
+          [
+            "充电时间",
+            "＜3.5 h"
+          ],
+          [
+            "运行时长",
+            "5-10 h，标准模式8 h"
+          ],
+          [
+            "电池容量",
+            "60 Ah"
+          ],
+          [
+            "巡航速度",
+            "0.2 m/s ~ 1.2 m/s（可调）\n（0.66 ft/s–3.94 ft/s）"
+          ],
+          [
+            "清扫宽度",
+            "70 cm（含侧刷）\n（27.6 in）"
+          ],
+          [
+            "导航",
+            "VSLAM + Marker + 3D LiDAR SLAM"
+          ],
+          [
+            "垃圾箱容量",
+            "35 L\n（9.25 US gal）"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "*请勿在极端天气下执行清扫任务。"
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "自动集尘站规格",
+        "image": "https://cdn.pudutech.com/Auto_dumping_Station_2_1c1016d164.webp",
+        "rows": [
+          [
+            "尺寸（长 × 宽 × 高）",
+            "760 mm × 2,010 mm × 680 mm（29.9 × 79.1 × 26.8 英寸）"
+          ],
+          [
+            "重量",
+            "57.8 kg（127.4 lb）"
+          ],
+          [
+            "相容型号",
+            "MT1、MT1 Max（搭配垃圾箱使用）"
+          ],
+          [
+            "支持的垃圾桶最大高度",
+            "1,350 mm（53.1 英寸）"
+          ],
+          [
+            "输入电压",
+            "100–240 V AC"
+          ],
+          [
+            "输入电流",
+            "1.5 A，最大 10 A"
+          ],
+          [
+            "工作温度",
+            "−10～45°C（14～113°F）"
+          ],
+          [
+            "储存温度",
+            "−20～70°C（−4～158°F）"
+          ]
+        ]
+      }
+    ]
+  },
+  "mt1-vac": {
+    "title": "PUDU MT1 Vac",
+    "lead": "AI 驱动扫吸机器人",
+    "image": "https://cdn.pudutech.com/PC_50e31c6dce.webp",
+    "mobileImage": "https://cdn.pudutech.com/H5_faf66d19ba.webp",
+    "video": "https://cdn.pudutech.com/mt1_vac_en_2782175e1b.mp4",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "强劲吸力",
+            "icon": "https://cdn.pudutech.com/1_9e5c74a337.png"
+          },
+          {
+            "title": "高效能",
+            "icon": "https://cdn.pudutech.com/2_ecc46d2fa8.png"
+          },
+          {
+            "title": "超长续航",
+            "icon": "https://cdn.pudutech.com/3_b8e3fee0aa.png"
+          },
+          {
+            "title": "AI 自适应清洁",
+            "icon": "https://cdn.pudutech.com/4_d97004e64a.png"
+          },
+          {
+            "title": "快拆式集尘拖布模组",
+            "icon": "https://cdn.pudutech.com/5_846b67d2b3.png"
+          },
+          {
+            "title": "手持吸尘延伸模组",
+            "icon": "https://cdn.pudutech.com/6_5645152c96.png"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "效率加倍，无尘清洁",
+          "description": "双风扇深层吸尘：采用全新双独立风道系统，吸力效率提升 200%。强力吸附抑制粉尘扩散，轻松应对各类复杂地面状况。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_ec8c89ddad.mp4",
+            "alt": "效率加倍，无尘清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "强劲吸力 深度清洁",
+          "description": "强大真空吸力，轻松清除深藏污垢与顽固碎屑。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_85130ee9d1.mp4",
+            "alt": "强劲吸力 深度清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "大面积清洁覆盖",
+          "description": "55 cm 超宽吸尘路径：相较多数传统商用吸尘器，每次通过覆盖面积加倍，大幅缩短清洁时间并提升效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_eea15b1943.webp",
+            "alt": "大面积清洁覆盖"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "尘废分离，长效清洁",
+          "description": "大容量系统可一次完成大面积清洁，显著降低频繁清空的需求。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_b0754a7bb0.webp",
+            "alt": "尘废分离，长效清洁"
+          },
+          "stats": [
+            {
+              "value": "6 L",
+              "label": "垃圾箱"
+            },
+            {
+              "value": "14 L",
+              "label": "集尘袋"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "超细微空气过滤",
+          "description": "HEPA 等级过滤系统可拦截 0.3 µm 极细微粒子超过 98%，在清洁过程中维持空气洁净。若有更高过滤需求，可选配 HEPA 13 滤网，效率最高达 99.97%。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_5fa17b9140.mp4",
+            "alt": "超细微空气过滤"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "动态环境无缝适应",
+          "description": "LiDAR SLAM + VSLAM 整合定位：PUDU MT1 可灵活调整作业策略，迅速因应动态环境。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/vslam_db913f0466.webp",
+            "alt": "动态环境无缝适应"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "适用地毯与硬质地面",
+          "description": "AI 地面辨识可即时识别地毯与硬质地面，自动调整吸力与刷速；在保护精细材质的同时，仍维持高效且强力的清洁效果。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_97dd8bc59d.webp",
+            "alt": "适用地毯与硬质地面"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能局部清洁",
+          "description": "基于 AI 视觉的侦测与智能路径规划：拥有广域视角，MT1 Vac 能扫描大面积区域，在巡检时发现垃圾即刻处理，让清洁更聪明、更便捷。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_2af982a350.mp4",
+            "alt": "智能局部清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "维护容易，免工具快换",
+          "description": "模组化设计便于快速更换。集尘拖布、集尘盒、垃圾箱、滚刷与边刷皆可在数秒内免工具拆换，降低维护时间与成本。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_b39cad0b5c.webp",
+            "alt": "维护容易，免工具快换"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "贴边清洁无死角",
+          "description": "通过高精度传感器与动态演算法，紧贴墙面与柱体，确保贴边清扫不遗漏任何角落。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_885c0f5515.mp4",
+            "alt": "贴边清洁无死角"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "52 cm 低净高作业",
+          "description": "可轻松滑入货架、沙发下方，清洁难以触及的角落与缝隙。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_dd5b5b846e.mp4",
+            "alt": " 52 cm 低净高作业"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "75 cm 通行净宽 & 智能避障",
+          "description": "灵活穿梭狭窄通道，结合即时障碍物辨识与智能改道，安全处理复杂动线。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_25cdf2ab66.mp4",
+            "alt": "75 cm 通行净宽 & 智能避障"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "手持吸尘延伸模组",
+          "description": "手持吸尘延伸模组可清洁沙发侧边、墙面与玻璃表面。\n灵活延伸至边角、高处与布料等一般机器人难以到达的区域，实现全空间清洁。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_64df6955f8.mp4",
+            "alt": "手持吸尘延伸模组"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "延长续航，随时在线",
+          "description": "大容量电池、快速充电系统与自动充电座，让 MT1 Vac 支持 24/7 不间断运作，应对高频次清洁需求随时待命。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_b27dae1e4f.webp",
+            "alt": "延长续航，随时在线"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_1_ba75490ed1.webp",
+            "alt": "电梯"
+          },
+          "eyebrow": "释放物联网的力量"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电子闸门",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_2_f470268692.webp",
+            "alt": "电子闸门"
+          },
+          "eyebrow": "释放物联网的力量"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/IOT_3_13bc66f3fd.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "释放物联网的力量"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品总览",
+        "image": "https://cdn.pudutech.com/product_overview_e76e5ebf8c.png",
+        "rows": [
+          [
+            "尺寸",
+            "840 x 600 x 490 mm\n(33*23.6*19.3 in)"
+          ],
+          [
+            "重量",
+            "75 kg\n(165.35 lbs)"
+          ],
+          [
+            "清洁效率",
+            "Max.1400 ㎡/h\n(15,069.47 ft²/h)"
+          ],
+          [
+            "清洁能力",
+            "扫地、吸尘、除尘拖拭"
+          ],
+          [
+            "充电时间",
+            "＜ 3.5 h"
+          ],
+          [
+            "续航时间",
+            "3-6.5 h\n硬质地面标准扫吸模式：约 4 h"
+          ],
+          [
+            "巡航速度",
+            "0.2 m/s ~ 1.2 m/s\n(0.66 ft/s – 3.94 ft/s)（可调）"
+          ],
+          [
+            "空气过滤等级",
+            "H11（可选 H13）"
+          ],
+          [
+            "吸尘宽度",
+            "55 cm\n(21.7 in)"
+          ],
+          [
+            "扫地宽度",
+            "70 cm\n(27.6 in)（含边刷）"
+          ],
+          [
+            "导航方式",
+            "VSLAM + Marker + LiDAR SLAM"
+          ],
+          [
+            "通行净空",
+            "最小宽度：75 cm (29.53 in)\n最小高度：52 cm(20.47 in)"
+          ],
+          [
+            "集尘袋容量",
+            "14 L (7 L*2 )\n0.494 ft³ (0.247 ft³*2)"
+          ],
+          [
+            "垃圾箱容量",
+            "6 L\n(0.21 ft³)"
+          ]
+        ]
+      }
+    ]
+  },
+  "d5": {
+    "title": "PUDU D5 Series",
+    "lead": "工业级自主四足机器人",
+    "image": "https://cdn.pudutech.com/head_PC_683bbf1424.webp",
+    "mobileImage": "https://cdn.pudutech.com/head_H5_47fb774031.webp",
+    "video": "https://cdn.pudutech.com/D5_1080p_eefa98e614.mp4",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "275 TOPS运算平台",
+            "icon": "https://cdn.pudutech.com/NVIDIA_2b45a7b936.svg"
+          },
+          {
+            "title": "360°全方位感知安全",
+            "icon": "https://cdn.pudutech.com/360_6ae923a53a.svg"
+          },
+          {
+            "title": "全地形机动力",
+            "icon": "https://cdn.pudutech.com/_a5275c2bb9.svg"
+          },
+          {
+            "title": "全天候适应性",
+            "icon": "https://cdn.pudutech.com/_eb55841995.svg"
+          },
+          {
+            "title": "直觉语音与手势互动",
+            "icon": "https://cdn.pudutech.com/_12c0a5713f.svg"
+          },
+          {
+            "title": "多种外接设备相容",
+            "icon": "https://cdn.pudutech.com/_e7d6a8a14a.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "360°感知自主导航",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_179a69f8e9.mp4",
+            "alt": "360°感知自主导航"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "高效能运算",
+          "description": "采用NVIDIA Orin + RK3588双处理器架构，运算效能高达275 TOPS。均热板与双风扇散热系统，确保长时间高负载下稳定运行。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_18fb48a189.webp",
+            "alt": "高效能运算"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "360°精准感知",
+          "description": "采用双96线*球面雷达与四目鱼眼摄像头组合，构建360°全景感知系统，实现厘米级精准定位与动态避障。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_edfe2b854a.webp",
+            "alt": "360°精准感知"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "复杂环境全地形机动力",
+          "description": "轻松应对 25 厘米高的台阶与 45° 斜坡。最高时速5 m/s，城市与越野皆可稳定高速行进。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_0770cb9c27.mp4",
+            "alt": "复杂环境全地形机动力"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全天候耐用与极致韧性",
+          "description": "D5系列支持-10°C冷启动，整机适应宽温工作环境，达到IP67防护等级，雨雪尘沙与气候变化下皆可稳定运行。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_15a7a71e4c.webp",
+            "alt": "全天候耐用与极致韧性"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全天候耐用与极致韧性",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/2_0dcc64b901.webp",
+            "alt": "全天候耐用与极致韧性"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多模态互动",
+          "description": "D5结合语音与手势控制，支持10+自然手势，搭载深度视觉感知与6麦克风阵列。AI降噪与声源定位，嘈杂环境下亦能精准回应。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_e3f0d01c66.webp",
+            "alt": "多模态互动"
+          },
+          "eyebrow": "直觉互动与智能跟随"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能跟随",
+          "description": "具备动态避障与路径预测，D5可在人群中精准跟随用户，实时调整路径，移动平顺安全。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_0bc23ef7b4.mp4",
+            "alt": "智能跟随"
+          },
+          "eyebrow": "直觉互动与智能跟随"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "远程视觉与控制，随时掌控",
+          "description": "RCOS远程控制系统：即时监控运行状态，快速下达指令。\n影像回传：摄像头即时全景画面，现场环境一览无遗。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_zh_eb419f7239.webp",
+            "alt": "远程视觉与控制，随时掌控"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "金属配送箱",
+          "description": "开放架构支持配送箱、巡检云台等扩充，适用于安防、巡检、物流、科研等多元场景。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_440162cb7c.webp",
+            "alt": "金属配送箱"
+          },
+          "eyebrow": "模组化扩充，无限可能"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "巡检套件",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/2_a135f8a335.webp",
+            "alt": "巡检套件"
+          },
+          "eyebrow": "模组化扩充，无限可能"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "充电座",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/3_9c7814aeae.webp",
+            "alt": "充电座"
+          },
+          "eyebrow": "模组化扩充，无限可能"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双型态，全地形掌控",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_532b3cabc7.mp4",
+            "alt": "双型态，全地形掌控"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "PUDU D5",
+        "image": "https://cdn.pudutech.com/PUDU_D5_567f811337.png",
+        "rows": [
+          [
+            "站立尺寸",
+            "900 × 543 × 572 mm\n(35.4* 21.4*22.5 in)"
+          ],
+          [
+            "重量（含电池）",
+            "56kg (123.4lbs)"
+          ],
+          [
+            "运算平台",
+            "NVIDIA Jetson Orin AGX 64GB + RK3588"
+          ],
+          [
+            "感知传感器",
+            "双3D LiDAR + 四颗鱼眼相机"
+          ],
+          [
+            "最大关节扭力",
+            "165 Nm (121.7 lb·ft)"
+          ],
+          [
+            "电池容量",
+            "1000 Wh"
+          ],
+          [
+            "续航时间",
+            "2 ~ 2.5 小时"
+          ],
+          [
+            "连续行走载重",
+            "20–30 kg (44–66 lbs)"
+          ],
+          [
+            "最大跨越高度",
+            "30 cm (11.8 in)"
+          ],
+          [
+            "坡度能力",
+            "45°上坡，45°下坡"
+          ],
+          [
+            "冷启动能力",
+            "低于–10°C (低于14°F)"
+          ],
+          [
+            "防护等级",
+            "IP67"
+          ],
+          [
+            "自主导航",
+            "支持"
+          ],
+          [
+            "自主跟随",
+            "支持"
+          ],
+          [
+            "语音互动",
+            "支持"
+          ]
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "PUDU D5-W",
+        "image": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
+        "rows": [
+          [
+            "站立尺寸",
+            "900 mm × 543 mm × 572 mm (35.4* 21.4*22.5 in)"
+          ],
+          [
+            "重量（含电池）",
+            "56kg (123.4lbs)"
+          ],
+          [
+            "运算平台",
+            "NVIDIA Jetson Orin AGX 64GB + RK3588"
+          ],
+          [
+            "感知传感器",
+            "双3D LiDAR + 四颗鱼眼相机"
+          ],
+          [
+            "最大关节扭力",
+            "165 Nm (121.7 lb·ft)"
+          ],
+          [
+            "电池容量",
+            "1000 Wh"
+          ],
+          [
+            "续航时间",
+            "2 ~ 3 小时"
+          ],
+          [
+            "连续行走载重",
+            "20–30 kg (44–66 lbs)"
+          ],
+          [
+            "最大跨越高度",
+            "25 cm (9.84 in)"
+          ],
+          [
+            "坡度能力",
+            "45°上坡，45°下坡"
+          ],
+          [
+            "冷启动能力",
+            "低于–10°C (低于14°F)"
+          ],
+          [
+            "防护等级",
+            "IP67"
+          ],
+          [
+            "自主导航",
+            "支持"
+          ],
+          [
+            "自主跟随",
+            "支持"
+          ],
+          [
+            "语音互动",
+            "支持"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "1. 部分功能尚未开放，请参阅最新产品文件。",
+          "2. 产品持续升级，实际交付版本可能与宣传资料略有不同，请向业务确认细节。",
+          "3. 巡检套件、充电座等配件为选购，需另行购买。",
+          "4. 所有性能数据均来自实验室测试，实际表现依环境而异。",
+          "5. PUDU D5系列量产标准配置为高精度双96线激光雷达。可根据特定场景需求，提供双192线雷达的定制化选配方案。"
+        ]
+      }
+    ]
+  },
+  "sh1": {
+    "title": "PUDU SH1",
+    "lead": "智能直立式洗地机",
+    "image": "https://cdn.pudutech.com/official-website/pudush/screen01/1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/pudush/screen01/1_h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/pudush/screen01/video_pudush1_cn.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "不留任何污渍",
+          "description": "与传统拖把相比，SH1 节省 80% 的水和清洁剂使用量，并将清洁时间缩短 70%。强劲的高压、高频清洁能迅速溶解最顽固的污渍，即时恢复地面洁净如新的状态。\n27 公斤\n刷子压力\n350rpm\n刷子速度\n70%\n清洁效率\n80%\n水与清洁剂使用量",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen02/1.mp4",
+            "alt": "不留任何污渍"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "即时洗刷与干燥能力",
+          "description": "20000pa\n吸力\n强力的无刷马达和刮水器能快速高效地干燥地面、避免二次污染，并呈现出色的清洁效果。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen03/1.mp4",
+            "alt": "即时洗刷与干燥能力"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "气液垃圾分离",
+          "description": "PUDU SH1 配备了市场首创的废水箱，具有气固液垃圾分离系统 ，轻松分离气体、液体和固体颗粒，促进湿垃圾和干垃圾的顺畅处理，并消除排水管堵塞的风险。\n[*]",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen04/1.mp4",
+            "alt": "气液垃圾分离"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多维度清洁",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen05/1_hk.webp",
+            "alt": "多维度清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "垂直表面清洁",
+          "description": "PUDU SH1 配备创新配件，在清洁垂直表面方面表现出色，能轻松精准地有效去除玻璃展示柜、瓷砖墙、镜子和窗户上的污垢。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen06/1.mp4",
+            "alt": "垂直表面清洁"
+          },
+          "eyebrow": "多维度清洁"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "死角清洁",
+          "description": "PUDU SH1 配备了专业附件，能轻松扩展其清洁能力，确保即使是最难触及的区域也能保持一尘不染。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen06/2.mp4",
+            "alt": "死角清洁"
+          },
+          "eyebrow": "多维度清洁"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "水平表面清洁",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen07/1.webp",
+            "alt": "水平表面清洁"
+          },
+          "eyebrow": "多维度清洁"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "低矮空间清洁",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen07/4.webp",
+            "alt": "低矮空间清洁"
+          },
+          "eyebrow": "多维度清洁"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "360° 全方位清洁",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen07/2.webp",
+            "alt": "360° 全方位清洁"
+          },
+          "eyebrow": "多维度清洁"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "边缘清洁",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen07/3.webp",
+            "alt": "边缘清洁"
+          },
+          "eyebrow": "多维度清洁"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "正常",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/1.webp",
+            "alt": "正常"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "重度清洁",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/2.webp",
+            "alt": "重度清洁"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "环保模式",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/3.webp",
+            "alt": "环保模式"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "环保配件",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/4.webp",
+            "alt": "环保配件"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "低残留",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/5.webp",
+            "alt": "低残留"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "浸泡",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/6.webp",
+            "alt": "浸泡"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "配件",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/7.webp",
+            "alt": "配件"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "吸水",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/8.webp",
+            "alt": "吸水"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "刷子最大功率",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen08/9.webp",
+            "alt": "刷子最大功率"
+          },
+          "eyebrow": "多种清洁模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "餐饮业",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/1.svg",
+            "alt": "餐饮业"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "合约清洁商",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/2.svg",
+            "alt": "合约清洁商"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "超市",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/3.svg",
+            "alt": "超市"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "医疗保健",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/4.svg",
+            "alt": "医疗保健"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "零售",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/5.svg",
+            "alt": "零售"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "运输",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/6.svg",
+            "alt": "运输"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "医院",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/7.svg",
+            "alt": "医院"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "制造业",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/8.svg",
+            "alt": "制造业"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "教育",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/9.svg",
+            "alt": "教育"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "更多",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen09/10.svg",
+            "alt": "更多"
+          },
+          "eyebrow": "产业"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "元件监控",
+          "description": "回收箱已满、清洁剂箱液位低、真空马达故障、刷子马达故障。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen10/1_cn.webp",
+            "alt": "元件监控"
+          },
+          "eyebrow": "触控屏幕接口"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "耗材监控",
+          "description": "洗刷刷子、抛光垫、刮水胶条。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen10/2_cn.webp",
+            "alt": "耗材监控"
+          },
+          "eyebrow": "触控屏幕接口"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "屏幕上的培训",
+          "description": "提供全面的使用者指导，包括电池保养、刷子类型选择、刮水器功能和水箱维护，配有直观的安装手册和教学影片。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen10/3_cn.webp",
+            "alt": "屏幕上的培训"
+          },
+          "eyebrow": "触控屏幕接口"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU 清洁报告",
+          "description": "接收清洁后通知，提供关于您清洁过程的见解。您将获得关于清洁时长、用水量和清洁面积的详细报告，在工作完成后为您提供清洁表现的全面概览。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen11/1_en.webp",
+            "alt": "PUDU 清洁报告"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "模组化设计",
+          "description": "PUDU SH1 的快速释放设计简化了清洁和维护过程。洗刷刷子、刮水器、水箱和电池均设计为易于拆卸和重新安装，实现无忧维修和高效周转。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudush/screen12/1.webp",
+            "alt": "模组化设计"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/official-website/pudush/robot-pudush.png",
+        "rows": [
+          [
+            "产品尺寸",
+            "49 厘米 * 53 厘米 * 120 厘米"
+          ],
+          [
+            "产品重量",
+            "17 公斤"
+          ],
+          [
+            "清洁生产力",
+            "1100-1600 平方米/小时"
+          ],
+          [
+            "工作宽度",
+            "44 厘米"
+          ],
+          [
+            "刮水器宽度",
+            "49 厘米"
+          ],
+          [
+            "清洁剂箱容量",
+            "4 升"
+          ],
+          [
+            "回收箱容量",
+            "4 升"
+          ],
+          [
+            "电池容量",
+            "18 AH"
+          ],
+          [
+            "运行时间",
+            "标准模式：70 分钟\n环保模式：100 分钟"
+          ],
+          [
+            "充电时间",
+            "2.5 小时"
+          ],
+          [
+            "噪音",
+            "标准模式：72dB (A)\n环保模式： 69dB (A)"
+          ],
+          [
+            "耗材",
+            "刷子：软质、中质和硬质材料\n垫：软质、中质和硬质材料\n刮水胶： PRIMOthane、LINATEX"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "*：内部过滤盒需另行购买。"
+        ]
+      }
+    ]
+  },
+  "t150": {
+    "title": "PUDU T150",
+    "lead": "轻载型工业配送机器人",
+    "image": "https://cdn.pudutech.com/S1_head_pc_9ef3d31693.webp",
+    "mobileImage": "https://cdn.pudutech.com/S1_head_h5_3dceffdaea.webp",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU T150 顶升版",
+          "description": "PUDU T150 顶升版的最大顶升高度为 60 mm（2.36 英寸），面向工业和仓储环境中的物料顶升与运输任务，提供高效、稳定的自动化搬运能力。\n机器人通过多传感器融合持续感知环境特征和障碍物分布，构建高精度地图，实现自主定位和导航。接到任务后，系统根据地图上的路径和点位规划最优路线，稳定执行搬运，实现复杂环境中的连续化、自动化物料流转。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/T150_7bf3c39e90.webp",
+            "alt": "PUDU T150 顶升版"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU T150 标准版",
+          "description": "PUDU T150 是面向 150 kg（330 磅）负载应用的工业配送机器人，具备部署快、运行稳定、运输效率高的特点，可降低制造企业和物流运营商采用工业自动化的门槛。\n机器人以高强度承载底盘为核心，采用高度开放的架构，配有直观的触摸屏，易于操作和上手。适用于 3C 电子产品、塑料零件、快消品、美妆和快时尚等行业的小件仓储和内部物流。\nT150 支持自主乘梯、通过闸机和远程呼叫等核心 IoT 功能，可在复杂的工业环境中灵活运行。丰富的软硬件接口支持系统集成及硬件扩展，帮助用户快速建立稳定、可扩展的自动化物流系统。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/T150_png_dd96ae1cb0.png",
+            "alt": "PUDU T150 标准版"
+          }
+        }
+      },
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "1 小时快速部署",
+            "icon": "https://cdn.pudutech.com/S2_ic_1_1458139025.svg"
+          },
+          {
+            "title": "高精度稳定导航",
+            "icon": "https://cdn.pudutech.com/S2_ic_2_90d352040a.svg"
+          },
+          {
+            "title": "航空级一体化设计",
+            "icon": "https://cdn.pudutech.com/S2_ic_3_ebcbc86452.svg"
+          },
+          {
+            "title": "直观操作",
+            "icon": "https://cdn.pudutech.com/S2_ic_4_e6c01fc5c1.svg"
+          },
+          {
+            "title": "轻松适应复杂环境",
+            "icon": "https://cdn.pudutech.com/S2_ic_5_6744690522.svg"
+          },
+          {
+            "title": "全天候不间断运行",
+            "icon": "https://cdn.pudutech.com/S2_ic_6_3c83f0072c.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "60 分钟内完成部署并投入运行",
+          "description": "无需改造现场。机器人支持车载建图和多机自组网，无需部署本地服务器或网络，实现工业场景即插即用。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S3_pc_c37ba82187.webp",
+            "alt": "60 分钟内完成部署并投入运行"
+          },
+          "stats": [
+            {
+              "value": "10 分钟",
+              "label": "完成建图"
+            },
+            {
+              "value": "1 小时",
+              "label": "稳定运行"
+            },
+            {
+              "value": "3 个月",
+              "label": "收回投资"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "高精度稳定导航",
+          "description": "VSLAM 与 LiDAR SLAM 融合定位可实时适应动态环境，在复杂条件下保持定位精确、运行稳定，支持生产不中断。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S4_pc_3f99cc7122.jpg",
+            "alt": "高精度稳定导航"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "航空级一体化设计",
+          "description": "高强度航空级材料和一体化设计提供出色的抗冲击能力。面向高强度作业周期设计，可保证 5 年可靠、高效运行。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_ebce32168c.webp",
+            "alt": "航空级一体化设计"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "操作直观，即刻上手",
+          "description": "T150 配有运行自研操作系统的机载触摸屏，可直接下发任务、切换模式并调整配置。它支持按键呼叫器、PUDU Link 和 API 集成，便于直观、高效地操作。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_zh_pc_6080449340.webp",
+            "alt": "操作直观，即刻上手"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "窄巷货架间稳定导航",
+          "description": "机器人集成两台 RGBD 摄像头与双 LiDAR 的 360° 感知，结合 AI 驱动的多层级导航和避障，在复杂工业环境中实现精确定位和稳定、连贯的运行。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_01_pc_b0462791a8.webp",
+            "alt": "窄巷货架间稳定导航"
+          },
+          "eyebrow": "轻松适应复杂环境"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "灵活通过非标准通道",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_02_pc_1cf807e459.webp",
+            "alt": "灵活通过非标准通道"
+          },
+          "eyebrow": "轻松适应复杂环境"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "在人机混行环境中安全运行",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_03_pc_2be3357c62.webp",
+            "alt": "在人机混行环境中安全运行"
+          },
+          "eyebrow": "轻松适应复杂环境"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "在狭窄通道中快速避障",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_04_pc_9e49848e13.webp",
+            "alt": "在狭窄通道中快速避障"
+          },
+          "eyebrow": "轻松适应复杂环境"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "通过工业级认证",
+          "description": "符合严格的 ISO 3691-4 标准，并通过面向工业用途的 CE 认证，以专业合规和质量保障确保作业安全和生产稳定。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_ISO_pc_bc627ebc7f.webp",
+            "alt": "通过工业级认证"
+          },
+          "eyebrow": "轻松适应复杂环境"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "快速更换电池",
+          "description": "T150 支持快速更换电池、自动充电和有线供电，可全天候连续运行。灵活的供电方式可提高工厂吞吐量并最大限度提升生产投资回报。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_01_edb770af5c.webp",
+            "alt": "快速更换电池"
+          },
+          "eyebrow": "全天候不间断运行"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动充电",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_02_e8dcf439ea.webp",
+            "alt": "自动充电"
+          },
+          "eyebrow": "全天候不间断运行"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "有线充电",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_03_ec29bc55e8.webp",
+            "alt": "有线充电"
+          },
+          "eyebrow": "全天候不间断运行"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "闸机控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_e_gates_9a1c48307e.webp",
+            "alt": "闸机控制"
+          },
+          "eyebrow": "IoT 集成"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_elevator_457653ef97.webp",
+            "alt": "电梯控制"
+          },
+          "eyebrow": "IoT 集成"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "呼叫器呼叫",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_pager_5a0f03e5de.webp",
+            "alt": "呼叫器呼叫"
+          },
+          "eyebrow": "IoT 集成"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_app_en_81b612b8a6.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "IoT 集成"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "内部物流循环配送",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_01_b43db2fff8.webp",
+            "alt": "内部物流循环配送"
+          },
+          "eyebrow": "T150 应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "物料补给与回收",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_02_0e6e06e8bc.webp",
+            "alt": "物料补给与回收"
+          },
+          "eyebrow": "T150 应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "跨产线物料搬运",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_03_a7e671a595.webp",
+            "alt": "跨产线物料搬运"
+          },
+          "eyebrow": "T150 应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "组件和零部件配送",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_04_35eb003522.webp",
+            "alt": "组件和零部件配送"
+          },
+          "eyebrow": "T150 应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "仓库拣选与分拨",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S10_new_06_86c776838d.webp",
+            "alt": "仓库拣选与分拨"
+          },
+          "eyebrow": "T150 应用场景"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品规格 - PUDU T150 顶升版",
+        "image": "https://cdn.pudutech.com/S11_1_parameters_robot_6d20b37304.png",
+        "rows": [
+          [
+            "产品型号",
+            "WTIDL0"
+          ],
+          [
+            "整机尺寸",
+            "835mm×500mm×1350mm\n(32.8 in × 19.7 in × 53.1 in)"
+          ],
+          [
+            "整机重量",
+            "81KG\n(178.57lbs)"
+          ],
+          [
+            "顶升高度",
+            "60mm\n(2.36 in)"
+          ],
+          [
+            "最大载重",
+            "150KG\n(330.7 lbs)"
+          ],
+          [
+            "电池容量",
+            "30 AH"
+          ],
+          [
+            "充电时间",
+            "2h\n(0%-90%)"
+          ],
+          [
+            "运行时间",
+            "12h\n(空载)"
+          ],
+          [
+            "最高运行速度",
+            "0.2~1.2 m/s\n(0.66~3.94 ft/s)"
+          ],
+          [
+            "导航方式",
+            "VSLAM+LiDAR"
+          ],
+          [
+            "最小通过宽度",
+            "60cm\n(23.6 in)"
+          ],
+          [
+            "越障高度",
+            "20 mm\n(0.79 in)"
+          ],
+          [
+            "跨沟宽度",
+            "35 mm\n(1.38 in)"
+          ],
+          [
+            "工作环境",
+            "0 ℃~ 40 ℃\n(32°F ~ 104°F)"
+          ]
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "产品规格 - PUDU T150 标准版",
+        "image": "https://cdn.pudutech.com/S11_1_parameters_robot_385c810393.png",
+        "rows": [
+          [
+            "产品型号",
+            "WTID00"
+          ],
+          [
+            "整机尺寸",
+            "835mm×500mm×1350mm\n(32.8 in × 19.7 in × 53.1 in)"
+          ],
+          [
+            "整机重量",
+            "65KG\n(143.4lbs)"
+          ],
+          [
+            "最大载重",
+            "150KG\n(330.7 lbs)"
+          ],
+          [
+            "电池容量",
+            "30 AH"
+          ],
+          [
+            "充电时间",
+            "2h\n(0%-90%)"
+          ],
+          [
+            "运行时间",
+            "12h\n(空载)"
+          ],
+          [
+            "最高运行速度",
+            "0.2~1.2 m/s\n(0.66~3.94 ft/s)"
+          ],
+          [
+            "导航方式",
+            "VSLAM+LiDAR"
+          ],
+          [
+            "最小通过宽度",
+            "60cm\n(23.6 in)"
+          ],
+          [
+            "越障高度",
+            "20 mm\n(0.79 in)"
+          ],
+          [
+            "跨沟宽度",
+            "35 mm\n(1.38 in)"
+          ],
+          [
+            "工作环境",
+            "0 ℃~ 40 ℃\n(32°F ~ 104°F)"
+          ]
+        ]
+      }
+    ]
+  },
+  "t300": {
+    "title": "PUDU T300",
+    "lead": "工业配送机器人",
+    "image": "https://cdn.pudutech.com/official-website/pudut300/t300-banner-pc.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/pudut300/t300-banner-h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/pudut300/t300_cn.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU T300 标准版",
+          "description": "PUDU T300 标准版是一款面向工业物料转运及商用大负载配送场景的运载机器人，提供高效、稳定的重载搬运能力。\n整机以高强度载重底盘为核心，具备良好的开放性及扩展性，并配备互动式触控屏幕，提升操作便利性及工作效率。\n最大载重可达 661 lbs（300 kg），并支持乘搭升降机、门禁／闸机联动及遥距呼叫，实现跨空间的连续作业。同时提供丰富的软硬件接口，方便连接企业系统，并支持后续功能扩展及二次开发，满足多元化的行业应用需求。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/tab_PUDUT300Standard.png",
+            "alt": "PUDU T300 标准版"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU T300 顶升版",
+          "description": "PUDU T300 顶升版的最大顶升高度可达 60 mm（2.36 in），专为工业及商用场景中的物料升降与转运作业而设，实现高效、灵活的自动化搬运。\n通过多传感器融合技术，机器人可感知环境特征及障碍物分布，构建高精度地图，实现自主定位及导航。接收任务后，系统会根据地图路径及点位信息自主规划最佳路线并执行搬运任务，实现物料的自动化、连续化运输。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/tab_PUDUT300Lifting.png",
+            "alt": "PUDU T300 顶升版"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "T300 参与工业配送流程",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section2-pc.webp",
+            "alt": "T300 参与工业配送流程"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "主要规格",
+          "description": "500 mm\n835 mm\n1350 mm",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/product-body-size.webp",
+            "alt": "主要规格"
+          },
+          "stats": [
+            {
+              "value": "300",
+              "label": "最大载重（kg）"
+            },
+            {
+              "value": "60",
+              "label": "最小通过宽度（cm）"
+            },
+            {
+              "value": "12",
+              "label": "续航时间（空载）（小时）"
+            },
+            {
+              "value": "VSLAM 与 LiDAR SLAM",
+              "label": "导航方式"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动配送模式",
+          "description": "T300 可自主导航，并将货物运送至任何指定目的地。此外，地图可快速调整，以配合生产线的变化。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/Auto-transport.webp",
+            "alt": "自动配送模式"
+          },
+          "eyebrow": "自动及半自动配送模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "跟随模式",
+          "description": "T300 采用视觉辨识技术，让多部机器人有序排队及跟随，主要应用于物料准备及各类货物运输。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/follow.webp",
+            "alt": "跟随模式"
+          },
+          "eyebrow": "自动及半自动配送模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "助力模式",
+          "description": "当特定任务或建图需要人工介入时，T300 的电动助力系统可协助手推操作，提升配送效率及便利性。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/Power-assist.webp",
+            "alt": "助力模式"
+          },
+          "eyebrow": "自动及半自动配送模式"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "标准模式",
+          "description": "多元化的应用扩展大幅提升机器人的适应能力及通用性，同时提高运营效率、简化流程，令配送过程更高效、顺畅及无缝。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/robot-function-1.webp",
+            "alt": "标准模式"
+          },
+          "eyebrow": "配合 PUDU 配件，拓展更多应用"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "货架模式",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/robot-function-2.webp",
+            "alt": "货架模式"
+          },
+          "eyebrow": "配合 PUDU 配件，拓展更多应用"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "顶升模式",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/robot-function-3.webp",
+            "alt": "顶升模式"
+          },
+          "eyebrow": "配合 PUDU 配件，拓展更多应用"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "牵引模式",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/robot-function-4.webp",
+            "alt": "牵引模式"
+          },
+          "eyebrow": "配合 PUDU 配件，拓展更多应用"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU VSLAM+",
+          "description": "PUDU T300 可快速适应生产布局的变化，毋须耗时重新配置或改建设施。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section7-bg.webp",
+            "alt": "PUDU VSLAM+"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全面安全防护",
+          "description": "T300 符合 ISO 3691-4 标准，并配备多重安全措施，包括 LiDAR 传感器、深度镜头、防碰撞传感器及紧急停止按钮。系统可识别各类低矮或悬空障碍物，以及地面的黄色安全线，满足工厂安全管理要求。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section9.webp",
+            "alt": "全面安全防护"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "出色的 60 cm 通过宽度",
+          "description": "T300 可在狭窄的人机共用空间灵活通行",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section10-1.webp",
+            "alt": "出色的 60 cm 通过宽度"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "轻松跨越 20 mm 门槛及 35 mm 沟槽",
+          "description": "支持生产线之间的精准物料运输，并可配合升降机控制要求。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section10-2.webp",
+            "alt": "轻松跨越 20 mm 门槛及 35 mm 沟槽"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电池更换简便",
+          "description": "连续工作 8 小时，快速充电 2 小时\nT300 提供 8 小时续航，并支持 2 小时快速充电。配合自动回充及更换电池方案，可确保持续服务，满足全天候运作需要。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section11-1.webp",
+            "alt": "电池更换简便"
+          },
+          "eyebrow": "24/7 持续运作"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动回充",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section11-2.webp",
+            "alt": "自动回充"
+          },
+          "eyebrow": "24/7 持续运作"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "高亮度运行指示灯，清晰显示机器人位置",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section12-1.webp",
+            "alt": "高亮度运行指示灯，清晰显示机器人位置"
+          },
+          "eyebrow": "多模态互动"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "交通讯号灯设计，直观显示行驶意图",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section12-2.webp",
+            "alt": "交通讯号灯设计，直观显示行驶意图"
+          },
+          "eyebrow": "多模态互动"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "可自订按钮，令协作更有条理。",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section12-3.webp",
+            "alt": "可自订按钮，令协作更有条理。"
+          },
+          "eyebrow": "多模态互动"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "声音提示，提醒更有效。",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/section12-4.webp",
+            "alt": "声音提示，提醒更有效。"
+          },
+          "eyebrow": "多模态互动"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "闸机控制",
+          "description": "毋须进行繁复的系统开通操作，即可以模组化方式接入生产流程并高效应用。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/img_e-gates.webp",
+            "alt": "闸机控制"
+          },
+          "eyebrow": "卓越 IoT 兼容能力，超越预期"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "升降机控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/img_elevator.webp",
+            "alt": "升降机控制"
+          },
+          "eyebrow": "卓越 IoT 兼容能力，超越预期"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "传呼器召唤",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/img_pager.webp",
+            "alt": "传呼器召唤"
+          },
+          "eyebrow": "卓越 IoT 兼容能力，超越预期"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "使用 Pudu Link App 管理",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/pudut300/img_app.webp",
+            "alt": "使用 Pudu Link App 管理"
+          },
+          "eyebrow": "卓越 IoT 兼容能力，超越预期"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "PUDU T300 标准版",
+        "image": "https://cdn.pudutech.com/official-website/pudut300/parameters_robot.png",
+        "rows": [
+          [
+            "产品型号",
+            "WTID01"
+          ],
+          [
+            "机身重量",
+            "65 kg\n143.30 lbs"
+          ],
+          [
+            "最大载重",
+            "300 kg\n661.39 lbs"
+          ],
+          [
+            "最高运行速度",
+            "1.2 m/s\n3.94 ft/s"
+          ],
+          [
+            "最小通过宽度",
+            "≥60 cm\n≥23.62 in"
+          ],
+          [
+            "越障高度",
+            "20 mm\n0.79 in"
+          ],
+          [
+            "跨沟宽度",
+            "35 mm\n1.38 in"
+          ],
+          [
+            "续航时间（空载）",
+            "12 h"
+          ],
+          [
+            "续航时间（满载）",
+            "8 h"
+          ],
+          [
+            "尺寸",
+            "835 mm * 500 mm * 1350 mm\n32.87 in × 19.69 in × 53.15 in"
+          ],
+          [
+            "充电时间",
+            "2 h（由 0% 充至 90%）"
+          ],
+          [
+            "导航方式",
+            "VSLAM 与 LiDAR SLAM"
+          ]
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "PUDU T300 顶升版",
+        "image": "https://cdn.pudutech.com/official-website/pudut300/parameters_PUDUT300Lifting.png",
+        "rows": [
+          [
+            "产品型号",
+            "WTIDL1"
+          ],
+          [
+            "机身重量",
+            "81 kg\n178.57 lbs"
+          ],
+          [
+            "最大载重",
+            "300 kg\n661.39 lbs"
+          ],
+          [
+            "顶升高度",
+            "60 mm\n2.36 in"
+          ],
+          [
+            "最高运行速度",
+            "1.2 m/s\n3.94 ft/s"
+          ],
+          [
+            "最小通过宽度",
+            "视乎负载尺寸而定"
+          ],
+          [
+            "越障高度",
+            "20 mm\n0.79 in"
+          ],
+          [
+            "跨沟宽度",
+            "35 mm\n1.38 in"
+          ],
+          [
+            "续航时间（空载）",
+            "12 h"
+          ],
+          [
+            "续航时间（满载）",
+            "8 h"
+          ],
+          [
+            "尺寸",
+            "835 mm * 500 mm * 1350 mm\n32.87 in × 19.69 in × 53.15 in"
+          ],
+          [
+            "充电时间",
+            "2 h（由 0% 充至 90%）"
+          ],
+          [
+            "导航方式",
+            "VSLAM 与 LiDAR SLAM"
+          ]
+        ]
+      }
+    ]
+  },
+  "t600": {
+    "title": "PUDU T600",
+    "lead": "重载型工业运输机器人",
+    "image": "https://cdn.pudutech.com/S1_banner_PC_2adf50203c.webp",
+    "mobileImage": "https://cdn.pudutech.com/S1_banner_H5_0a59a31651.webp",
+    "video": "https://cdn.pudutech.com/pudu_t600_series_en_25f62f37d8.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU T600 Upright",
+          "description": "PUDU T600立柱版是专为工业场景大载重货物运输打造的搬运机器人，顶升高度最高可达 60 mm（2.36 in）。以坚固的移动底盘为核心，并配备触控屏幕与把手，操作直觉便利。\n特点：\n内建屏幕，可直接操作，无需中央控制系统。\n配备助力开关、快捷键与前方指示灯，使用更轻松高效。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S2_1_da87c7af68.webp",
+            "alt": "PUDU T600 Upright"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "600 KG 载重能力",
+          "description": "T600 系列具备 600 KG 载重能力，专为重载物料运输打造，大幅降低配送频次并提升单趟效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S3_1f96584c4f.webp",
+            "alt": "600 KG 载重能力"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "料架群识别",
+          "description": "依托先进的导航与感知系统，T600 系列可智能识别目标存储位置并自主完成取放作业，实现全流程无人化，确保仓储运营高效可靠。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S4_4b156ce2fb.webp",
+            "alt": "料架群识别"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "闲置电梯优先调度",
+          "description": "在多电梯繁忙场景中，系统会优先呼叫空闲电梯。智能调度演算法可即时监控电梯状态，优先使用可用电梯，避免尖峰时段壅塞与资源浪费，显著提升跨楼层配送效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_a0e3c4ed9a.webp",
+            "alt": "闲置电梯优先调度"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "狭窄通道智能通行策略",
+          "description": "根据路径宽度与机器人当前载物尺寸，系统智能判断采用单线或双线通行模式，并动态调整路径策略，以最大化空间利用并提高狭窄环境下多机协同效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_1_1_a04e76156f.webp",
+            "alt": "狭窄通道智能通行策略"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "狭窄通道智能通行策略",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_2_2_ea7cb00684.webp",
+            "alt": "狭窄通道智能通行策略"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "灵活部署",
+          "description": "T600 系列可快速适应产线布局变更，无需耗时的重新配置或设施改造。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_9ff556d7e4.webp",
+            "alt": "灵活部署"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "VDA5050 协议",
+          "description": "相容 VDA5050 标准通讯协议，可与其他符合该标准的机器人与系统协同调度。无需客制化开发或复杂接口整合，快速搭建统一、高效、可扩展的柔性物流网路。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_1_c008230c9a.webp",
+            "alt": "VDA5050 协议"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "本地部署",
+          "description": "系统支持本地部署，打造完全可控且安全的运行环境。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/en_6ab0808903.webp",
+            "alt": "本地部署"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "地面投影[1]",
+          "description": "在 T600 前方投射线性警示标记，提示行进区域，打造安全的人机协作空间。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_429d95b452.webp",
+            "alt": "地面投影[1]"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "动态避障",
+          "description": "自动侦测低矮障碍物并灵活绕行，确保运行安全。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_2_2x_c0381dab40.webp",
+            "alt": "动态避障"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "灾害避让功能",
+          "description": "PUDU T600 系列配备专用的灾害避让模组，能智能接收火警、地震等讯号并自动执行避险方案：\n自主导航至安全区域。\n智能判断并在安全位置停靠。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_3_2x_72b6b77305.webp",
+            "alt": "灾害避让功能"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "助力把手开关[2]",
+          "description": "配备人体工学助力把手开关，操作者只需轻按即可轻松控制 T600，即使在推动重物时亦然。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S10_1bea366a08.webp",
+            "alt": "助力把手开关[2]"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "24/7 不间断运行",
+          "description": "T600 系列具备 12 小时电池续航，并支持 2 小时快速充电。提供自动回充与电池更换两种模式，满足全天候运行需求。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_ce2acf1de9.webp",
+            "alt": "24/7 不间断运行"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "道闸控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_e_gates_9a1c48307e.webp",
+            "alt": "道闸控制"
+          },
+          "eyebrow": "IoT 整合"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_elevator_457653ef97.webp",
+            "alt": "电梯控制"
+          },
+          "eyebrow": "IoT 整合"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "呼叫器呼叫",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_pager_5a0f03e5de.webp",
+            "alt": "呼叫器呼叫"
+          },
+          "eyebrow": "IoT 整合"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Pudu Link App 管理",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_app_en_81b612b8a6.webp",
+            "alt": "Pudu Link App 管理"
+          },
+          "eyebrow": "IoT 整合"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览 - PUDU T600 Upright",
+        "image": "https://cdn.pudutech.com/S13_1_ce64885ae7.png",
+        "rows": [
+          [
+            "产品型号",
+            "WTIDL2"
+          ],
+          [
+            "尺寸",
+            "960 mm * 500 mm * 1350 mm\n(37.8 in * 19.7 in * 53.1 in)"
+          ],
+          [
+            "重量",
+            "112 KG\n(247 lbs)"
+          ],
+          [
+            "最大载重",
+            "600 KG\n(1322 lbs)"
+          ],
+          [
+            "电池容量",
+            "30 AH"
+          ],
+          [
+            "充电时间",
+            "2 H（0%→90%）"
+          ],
+          [
+            "续航时间",
+            "12 H（空载）"
+          ],
+          [
+            "巡航速度",
+            "0.2~1.2 m/s\n(0.67~3.94 ft/s)"
+          ],
+          [
+            "导航方式",
+            "VSLAM + LiDAR SLAM"
+          ],
+          [
+            "最小通行宽度",
+            "70 cm\n(27.6 in)"
+          ],
+          [
+            "最大可越障高度",
+            "10 mm\n(0.39 in)"
+          ],
+          [
+            "最大可跨越间隙",
+            "35 mm\n(1.38 in)"
+          ],
+          [
+            "工作环境",
+            "0°C ~ 40°C\n(32°F ~ 104°F)"
+          ],
+          [
+            "顶升高度",
+            "60 mm（2.36 in）"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "1：Underride 版本不支持地面投影功能。",
+          "2：Underride 版本不支持助力开关。"
+        ]
+      }
+    ]
+  },
+  "t600-underride": {
+    "title": "PUDU T600 Underride",
+    "lead": "灵活高效的工业配送平台",
+    "image": "https://cdn.pudutech.com/S2_2_2889668bb3.webp",
+    "mobileImage": "https://cdn.pudutech.com/S2_2_2889668bb3.webp",
+    "video": "https://cdn.pudutech.com/pudu_t600_series_en_25f62f37d8.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU T600 Underride",
+          "description": "PUDU T600 潜伏版是一款纯底盘式工业配送机器人，顶升高度可达60 mm。整体采用低矮设计，可潜入货架底部进行顶升，并支持原地旋转，无须预留宽裕的转弯空间即可完成转向。\n无论是在货架底部作业，或行经狭窄通道，T600 潜伏版皆可原地调整朝向，灵活进出，有效降低对通道宽度的要求，提升狭小空间的作业效率。\n\n产品特点： 低矮设计 · 原地旋转 · 狭窄通道灵活通行 · 货架底部穿梭运行",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S2_2_2889668bb3.webp",
+            "alt": "PUDU T600 Underride"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "600 KG 载重能力",
+          "description": "T600 系列具备 600 KG 载重能力，专为重载物料运输打造，大幅降低配送频次并提升单趟效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S3_1f96584c4f.webp",
+            "alt": "600 KG 载重能力"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "料架群识别",
+          "description": "依托先进的导航与感知系统，T600 系列可智能识别目标存储位置并自主完成取放作业，实现全流程无人化，确保仓储运营高效可靠。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S4_4b156ce2fb.webp",
+            "alt": "料架群识别"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "闲置电梯优先调度",
+          "description": "在多电梯繁忙场景中，系统会优先呼叫空闲电梯。智能调度演算法可即时监控电梯状态，优先使用可用电梯，避免尖峰时段壅塞与资源浪费，显著提升跨楼层配送效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_a0e3c4ed9a.webp",
+            "alt": "闲置电梯优先调度"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "狭窄通道智能通行策略",
+          "description": "根据路径宽度与机器人当前载物尺寸，系统智能判断采用单线或双线通行模式，并动态调整路径策略，以最大化空间利用并提高狭窄环境下多机协同效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_1_1_a04e76156f.webp",
+            "alt": "狭窄通道智能通行策略"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "狭窄通道智能通行策略",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_2_2_ea7cb00684.webp",
+            "alt": "狭窄通道智能通行策略"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "灵活部署",
+          "description": "T600 系列可快速适应产线布局变更，无需耗时的重新配置或设施改造。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_9ff556d7e4.webp",
+            "alt": "灵活部署"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "VDA5050 协议",
+          "description": "相容 VDA5050 标准通讯协议，可与其他符合该标准的机器人与系统协同调度。无需客制化开发或复杂接口整合，快速搭建统一、高效、可扩展的柔性物流网路。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_1_c008230c9a.webp",
+            "alt": "VDA5050 协议"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "本地部署",
+          "description": "系统支持本地部署，打造完全可控且安全的运行环境。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/en_6ab0808903.webp",
+            "alt": "本地部署"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "动态避障",
+          "description": "自动侦测低矮障碍物并灵活绕行，确保运行安全。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_2_2x_c0381dab40.webp",
+            "alt": "动态避障"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "灾害避让功能",
+          "description": "PUDU T600 系列配备专用的灾害避让模组，能智能接收火警、地震等讯号并自动执行避险方案：\n自主导航至安全区域。\n智能判断并在安全位置停靠。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_3_2x_72b6b77305.webp",
+            "alt": "灾害避让功能"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "24/7 不间断运行",
+          "description": "T600 系列具备 12 小时电池续航，并支持 2 小时快速充电。提供自动回充与电池更换两种模式，满足全天候运行需求。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_ce2acf1de9.webp",
+            "alt": "24/7 不间断运行"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "道闸控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_e_gates_9a1c48307e.webp",
+            "alt": "道闸控制"
+          },
+          "eyebrow": "IoT 整合"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_elevator_457653ef97.webp",
+            "alt": "电梯控制"
+          },
+          "eyebrow": "IoT 整合"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "呼叫器呼叫",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_pager_5a0f03e5de.webp",
+            "alt": "呼叫器呼叫"
+          },
+          "eyebrow": "IoT 整合"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Pudu Link App 管理",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_app_en_81b612b8a6.webp",
+            "alt": "Pudu Link App 管理"
+          },
+          "eyebrow": "IoT 整合"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览 - PUDU T600 Underride",
+        "image": "https://cdn.pudutech.com/T600_1bed7544c5.png",
+        "rows": [
+          [
+            "产品型号",
+            "WTIDU2"
+          ],
+          [
+            "尺寸",
+            "845 mm * 500 mm * 255 mm\n(33.3 in * 19.7 in * 10.0 in)"
+          ],
+          [
+            "重量",
+            "94 KG\n(208 lbs)"
+          ],
+          [
+            "最大载重",
+            "600 KG\n(1322 lbs)"
+          ],
+          [
+            "电池容量",
+            "30 AH"
+          ],
+          [
+            "充电时间",
+            "2 H（0%→90%）"
+          ],
+          [
+            "续航时间",
+            "12 H（空载）"
+          ],
+          [
+            "巡航速度",
+            "0.2~1.2 m/s\n(0.67~3.94 ft/s)"
+          ],
+          [
+            "导航方式",
+            "仅 LiDAR SLAM"
+          ],
+          [
+            "最小通行宽度",
+            "65 cm\n(25.6 in)"
+          ],
+          [
+            "最大可越障高度",
+            "10 mm\n(0.39 in)"
+          ],
+          [
+            "最大可跨越间隙",
+            "35 mm\n(1.38 in)"
+          ],
+          [
+            "工作环境",
+            "0°C ~ 40°C\n(32°F ~ 104°F)"
+          ],
+          [
+            "顶升高度",
+            "60 mm（2.36 in）"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "1：Underride 版本不支持地面投影功能。",
+          "2：Underride 版本不支持助力开关。"
+        ]
+      }
+    ]
+  },
+  "pudu-bg1-series": {
+    "title": "PUDU BG1 系列",
+    "lead": "AI原生大型洗地机器人",
+    "image": "https://cdn.pudutech.com/S1_head_pc_23e2b21e9e.webp",
+    "mobileImage": "https://cdn.pudutech.com/S1_head_h5_331eca9d15.webp",
+    "video": "https://cdn.pudutech.com/final_version_en_d5a38ba7c7.mp4",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "前扫后洗，重构清洁效率",
+            "icon": "https://cdn.pudutech.com/S2_ic_01_c866169150.svg"
+          },
+          {
+            "title": "外扩零贴边，清洁无死角",
+            "icon": "https://cdn.pudutech.com/S2_ic_02_b4de09727c.svg"
+          },
+          {
+            "title": "快速便捷维护",
+            "icon": "https://cdn.pudutech.com/S2_ic_03_8505dae14c.svg"
+          },
+          {
+            "title": "AI Magic Cleaning",
+            "icon": "https://cdn.pudutech.com/S2_ic_04_f0ce997e52.svg"
+          },
+          {
+            "title": "视觉3D感知",
+            "icon": "https://cdn.pudutech.com/S2_ic_05_4eb28a3e24.svg"
+          },
+          {
+            "title": "24H全自动清洁",
+            "icon": "https://cdn.pudutech.com/S2_ic_06_69e650b7fb.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "前扫后洗，重构清洁效率",
+          "description": "采用前扫后洗一体化结构，干湿垃圾一次清除，实现深度清洁一气呵成，无需重复作业，清洁效率翻倍。\n融合Max. 31kg双盘刷高下压力与清洁剂自动混合，顽固污渍强效剥离。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S3_cc41f45e9b.mp4",
+            "alt": "前扫后洗，重构清洁效率"
+          },
+          "stats": [
+            {
+              "value": "550 mm",
+              "label": "洗地宽度"
+            },
+            {
+              "value": "7.5 h",
+              "label": "超长续航"
+            },
+            {
+              "value": "75 L + 60 L",
+              "label": "清水箱 / 污水箱"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "外扩零贴边，清洁无死角",
+          "description": "外扩贴边结构设计，洗地盘刷最大化贴近墙边与货架边缘，减少边角残留灰尘和污渍，提高清洁覆盖，减少人工补扫频次。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S604_cbf134100f.mp4",
+            "alt": "外扩零贴边，清洁无死角"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "视觉3D感知",
+          "description": "PUDU BG1系列搭载融合3D感知系统和AI高算力平台，精准识别环境、动态避障，自主运行更高效。支持在高空、夜晚、强干扰等场景下稳定建图定位，轻松应对复杂清洁任务。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S3_3d_a579270c06.mp4",
+            "alt": "视觉3D感知"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI清洁机构自适应",
+          "description": "系统能实时识别干湿污渍分布。针对湿黏污渍，系统将即时抬升扫地组件，有效避免滚刷造成污渍扩散。针对顽固重垢，系统将自动提升盘刷下压力，以强力摩擦确保重污区域一遍即净。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S601_AI_1_2d6f11e32b.mp4",
+            "alt": "AI清洁机构自适应"
+          },
+          "eyebrow": "Magic Cleaning"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI清洁剂自动混合",
+          "description": "内置7L双清洁剂舱，支持毫升级高精度自动配比，彻底告别手动配药误差。系统可随脏污程度实时调节浓度，重污区加大配比补强效果，轻污区节能环保，在确保去污效果的同时，显著提升资源利用率。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S602_e8b0dc6769.mp4",
+            "alt": "AI清洁剂自动混合"
+          },
+          "eyebrow": "Magic Cleaning"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI巡检洗地",
+          "description": "精准出击，见“脏”就洗：依托超宽视野与AI视觉算法，在巡检中实时捕捉污渍并立即精准清除。这种“发现即清洁”的主动模式，使作业从被动转为秒级响应的主动巡检，确保高人流量区域始终洁净如新。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S603_1ce9e984fe.mp4",
+            "alt": "AI巡检洗地"
+          },
+          "eyebrow": "Magic Cleaning"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "快速便捷维护",
+          "description": "PUDU BG1系列支持盘刷自动安装，彻底省去人工对位与安装流程。结合全机核心耗材的快拆设计，仅需手工操作即可在1分钟内完成全机日常维护。极简的维护逻辑大幅压缩了非作业时间，确保设备出勤率最大化。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S7_e04552f266.mp4",
+            "alt": "快速便捷维护"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "24H全自动清洁",
+          "description": "配套全能基站实现自动加排水、自动回充，确保设备24小时随时待命。实现了从任务执行到后期维护的全自动闭环，有效防止污渍沉积与异味产生，真正释放人力。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S8_6228047285.webp",
+            "alt": "24H全自动清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Ride-on模式",
+          "description": "配备可收纳踏板，支持一键切换乘驾模式。大幅提升快速建图、长距离转场及突发状况下的响应速度，确保复杂环境下的人机接管更高效。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_1_d05081b3e4.webp",
+            "alt": "Ride-on模式"
+          },
+          "eyebrow": "人机交互"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "声光预警",
+          "description": "集成专业声光报警，通过动态灯语与音效实时表达意图。无论建图或作业，均能主动预警行人与障碍，在公共空间建立安全有序的人机协同。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S10_9dc767e1ee.mp4",
+            "alt": "声光预警"
+          },
+          "eyebrow": "人机交互"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "闸机控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_e_gates_9a1c48307e.webp",
+            "alt": "闸机控制"
+          },
+          "eyebrow": "IoT"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_elevator_457653ef97.webp",
+            "alt": "电梯控制"
+          },
+          "eyebrow": "IoT"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "呼叫器呼叫",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/0_S9_img_pager_5a0f03e5de.webp",
+            "alt": "呼叫器呼叫"
+          },
+          "eyebrow": "IoT"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_img_app_en_h5_5c8bb7f236.webp",
+            "alt": "PUDU Link"
+          },
+          "eyebrow": "IoT"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "洗地盘刷",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S1201_6ad3d0faec.webp",
+            "alt": "洗地盘刷"
+          },
+          "eyebrow": "丰富生态"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "橡胶刮条",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S1202_787a8200d7.webp",
+            "alt": "橡胶刮条"
+          },
+          "eyebrow": "丰富生态"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "百洁垫",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S1203_7f45fc4979.webp",
+            "alt": "百洁垫"
+          },
+          "eyebrow": "丰富生态"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "边刷",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S12_06_1_d85d97bb0f.webp",
+            "alt": "边刷"
+          },
+          "eyebrow": "丰富生态"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "清扫滚刷",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S12_07_1_95762dbb41.webp",
+            "alt": "清扫滚刷"
+          },
+          "eyebrow": "丰富生态"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "垃圾盒",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S12_08_1_a893656983.webp",
+            "alt": "垃圾盒"
+          },
+          "eyebrow": "丰富生态"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "PUDU BG1 Pro",
+        "image": "https://cdn.pudutech.com/S13_1_bed357081a.png",
+        "rows": [
+          [
+            "电池容量",
+            "90Ah\n（48V平台，等效24V平台180Ah）"
+          ],
+          [
+            "充电时间",
+            "高压地区（AC≥180V）：约3h\n低压地区（AC≤180V）：约4.5h\n*适配器自动识别电压"
+          ],
+          [
+            "续航时间",
+            "扫洗一体 最大7.5h"
+          ],
+          [
+            "清洁能力",
+            "前扫后洗、尘推（选配）、抛光（选配），支持外扩零贴边洗地、双清洁药剂实时自动加注"
+          ],
+          [
+            "整机重量",
+            "约344kg"
+          ],
+          [
+            "整机尺寸",
+            "1195*760*1303mm (含吸水扒)\n1120*660*1303mm（不含吸水扒）"
+          ],
+          [
+            "导航方式",
+            "3D激光 + 3D VSLAM融合定位"
+          ],
+          [
+            "运动速度",
+            "0.2~1.2m/s"
+          ],
+          [
+            "最小通过宽度",
+            "85cm"
+          ],
+          [
+            "清洁宽度",
+            "550mm/708mm(含边刷)"
+          ],
+          [
+            "清洁效率",
+            "覆盖模式：Max. 2000m²/h\n巡检模式：Max. 6000m²/h"
+          ],
+          [
+            "垃圾盒容量",
+            "5L"
+          ],
+          [
+            "水箱容量",
+            "清水箱：75L，污水箱：60L"
+          ],
+          [
+            "清洁药剂盒",
+            "双清洁药剂盒，总容量约7L"
+          ],
+          [
+            "通信网络",
+            "支持 4G、Wi-Fi、蓝牙通信、闸机梯控通信（选装）"
+          ],
+          [
+            "无人值守",
+            "支持（需选配充电桩、工作站）"
+          ]
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "PUDU BG1",
+        "image": "https://cdn.pudutech.com/S13_2_79f275001a.png",
+        "rows": [
+          [
+            "电池容量",
+            "90Ah\n（48V平台，等效24V平台180Ah）"
+          ],
+          [
+            "充电时间",
+            "高压地区（AC≥180V）：约3h\n低压地区（AC≤180V）：约4.5h\n*适配器自动识别电压"
+          ],
+          [
+            "续航时间",
+            "扫洗一体 最大7.5h"
+          ],
+          [
+            "清洁能力",
+            "前扫后洗、尘推（选配）、抛光（选配），支持外扩零贴边洗地、双清洁药剂实时自动加注"
+          ],
+          [
+            "整机重量",
+            "约344kg"
+          ],
+          [
+            "整机尺寸",
+            "1195*760*1303mm (含吸水扒)\n1120*660*1303mm（不含吸水扒）"
+          ],
+          [
+            "导航方式",
+            "激光 + 3D VSLAM融合定位"
+          ],
+          [
+            "运动速度",
+            "0.2~1.0m/s"
+          ],
+          [
+            "最小通过宽度",
+            "85cm"
+          ],
+          [
+            "清洁宽度",
+            "550mm/708mm(含边刷)"
+          ],
+          [
+            "清洁效率",
+            "覆盖模式：Max. 2000m²/h\n巡检模式：Max. 6000m²/h"
+          ],
+          [
+            "垃圾盒容量",
+            "5L"
+          ],
+          [
+            "水箱容量",
+            "清水箱：75L，污水箱：60L"
+          ],
+          [
+            "清洁药剂盒",
+            "双清洁药剂盒，总容量约7L"
+          ],
+          [
+            "通信网络",
+            "支持 4G、Wi-Fi、蓝牙通信、闸机梯控通信（选装）"
+          ],
+          [
+            "无人值守",
+            "支持（需要可选工作站）"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "网页图片所示机型为 PUDU BG1 Pro；PUDU BG1 系列各机型的参数与功能差异，请参阅规格表"
+        ]
+      }
+    ]
+  },
+  "cc1": {
+    "title": "PUDU CC1",
+    "lead": "智能商用清洁机器人",
+    "image": "https://cdn.pudutech.com/CC_1_banner_c828032e7f.webp",
+    "mobileImage": "https://cdn.pudutech.com/CC_1_banner_h5_2a6051a037.webp",
+    "video": "https://cdn.pudutech.com/puducc1_en_ec4c1c8f24.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "四合一多功能清洁",
+          "description": "集扫地、洗地、吸尘、拖地于一机，全面满足各类清洁需求。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/screen2_robot_de14101c38.mp4",
+            "alt": "四合一多功能清洁"
+          }
+        }
+      },
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "拖地",
+            "icon": "https://cdn.pudutech.com/footer_item_1_88903330e1.svg"
+          },
+          {
+            "title": "洗地",
+            "icon": "https://cdn.pudutech.com/footer_item_2_38bd8ce81a.svg"
+          },
+          {
+            "title": "扫地",
+            "icon": "https://cdn.pudutech.com/footer_item_3_9e7c725a41.svg"
+          },
+          {
+            "title": "吸尘",
+            "icon": "https://cdn.pudutech.com/footer_item_4_e1793fce84.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "17000 PA超强吸力",
+          "description": "污渍无遗",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s3_6083161632.mp4",
+            "alt": "17000 PA超强吸力"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "适用多种地面",
+          "description": "适用硬地及软地毯",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/Fit_Corners_Perfectly_d6ad84e38e.mp4",
+            "alt": "适用多种地面"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "可伸缩操控手柄，操作更便捷",
+          "description": "延长手柄方便建立清洁地图及应对突发清洁情况",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_fa31230797.webp",
+            "alt": "可伸缩操控手柄，操作更便捷"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "可伸缩操控手柄，操作更便捷",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_fe30478430.webp",
+            "alt": "可伸缩操控手柄，操作更便捷"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "断点续扫",
+          "description": "如电量不足但清洁未完成，CC1可记录进度，充电后自动恢复未完成任务。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_8c9af929f4.mp4",
+            "alt": "断点续扫"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能升降控制",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_925b44e0e7.mp4",
+            "alt": "智能升降控制"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU SLAM导航方案",
+          "description": "采用PUDU SLAM定位系统，支持视觉SLAM及激光SLAM，复杂场景下高效作业。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/slam_b1b4e58ff3.mp4",
+            "alt": "PUDU SLAM导航方案"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动加水及排水",
+          "description": "工作站+流动水站：\n无需改动水管，支持自动充电、供水、排水及加清洁剂。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Automatic_Water_Addition_and_Drainage_420ed2741b.webp",
+            "alt": "自动加水及排水"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动充电",
+          "description": "充电站：\n机器人电量低时自动返回充电站。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/charge_img_e6f642d8f8.png",
+            "alt": "自动充电"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "数字清洁",
+          "description": "即时接收清洁表现通知，包括清洁时间及面积。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/APP_2x_ec528c0622.png",
+            "alt": "数字清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "清洁效果数字化及可视化",
+          "description": "汇总各单元工作状态，自动生成清洁报告。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/cleaning_effects_67e48d6e39.png",
+            "alt": "清洁效果数字化及可视化"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "配件",
+          "description": "多元配件，赋能机器人更多可能",
+          "link": {
+            "href": "https://www.pudurobotics.com/zh-HK/accessory",
+            "label": "查看官方配件"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "写字楼",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Office_Building_a811e22bb8.webp",
+            "alt": "写字楼"
+          },
+          "eyebrow": "应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "教育",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Education_80c34ebe41.webp",
+            "alt": "教育"
+          },
+          "eyebrow": "应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "零售",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Retail_c1378b6b69.webp",
+            "alt": "零售"
+          },
+          "eyebrow": "应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "餐饮",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Food_and_Beverage_ea476eb7de.webp",
+            "alt": "餐饮"
+          },
+          "eyebrow": "应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "公共交通",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Public_Transportation_478753f2fa.webp",
+            "alt": "公共交通"
+          },
+          "eyebrow": "应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "医疗",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Health_Care_b0c0b11a78.webp",
+            "alt": "医疗"
+          },
+          "eyebrow": "应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "制造业",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Manufacturing_def26159d7.webp",
+            "alt": "制造业"
+          },
+          "eyebrow": "应用场景"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "酒店",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/Usage_Scenarios_Hospitality_9ddcdf6c0f.webp",
+            "alt": "酒店"
+          },
+          "eyebrow": "应用场景"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/parameters_robot_en_4ad12f66a7.png",
+        "rows": [
+          [
+            "清洁模式",
+            "扫地/拖地/洗地/吸尘"
+          ],
+          [
+            "水箱容量",
+            "清水箱 15L\n污水箱 15L"
+          ],
+          [
+            "充电时间",
+            "< 3小时"
+          ],
+          [
+            "电池续航",
+            "洗地：5小时\n扫地+吸尘+拖地：5小时\n地毯吸尘：4小时\n静音拖地：9小时"
+          ],
+          [
+            "运行噪音",
+            "< 70 dB(A)"
+          ],
+          [
+            "巡航速度",
+            "最高1.2 m/s\n（最高3.94 ft/s）"
+          ],
+          [
+            "吸力",
+            "最高17000 Pa"
+          ],
+          [
+            "清洁效率",
+            "700-1000 ㎡/h\n（7534.74-10763.92 ft²/h）"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "1. 清洁软地毯时，CC1需配备地毯吸尘组件，该组件需另行购买。",
+          "2. ＜2cm边对边。",
+          "3、4、5. 工作站系列需另行购买。"
+        ]
+      }
+    ]
+  },
+  "cc1-pro": {
+    "title": "PUDU CC1 Pro",
+    "lead": "人工智能自主清洁机器人",
+    "image": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-2.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-2H5.webp",
+    "video": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-4.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU CC1 Pro 产品演示",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S2-1.mov",
+            "alt": "PUDU CC1 Pro 产品演示"
+          }
+        }
+      },
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "AI 定点洗刷",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-1.svg"
+          },
+          {
+            "title": "AI 即时清洁效能侦测",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-2.svg"
+          },
+          {
+            "title": "AI 清洁强度控制",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-3.svg"
+          },
+          {
+            "title": "AI 元件自我监控",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-4.svg"
+          },
+          {
+            "title": "四合一多功能清洁",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-5.svg"
+          },
+          {
+            "title": "VSLAM+ 定位",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-6.svg"
+          },
+          {
+            "title": "AI 驱动感知",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-7.svg"
+          },
+          {
+            "title": "IEC 63327 认证",
+            "icon": "https://cdn.pudutech.com/official-website/product/CC1Pro/S3-8.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU VSLAM+",
+          "description": "空间无限制，清洁无与伦比：通过 VSLAM 和 LiDAR 的融合技术，机器人能够高精准地导航于复杂环境中—无需 QR Code。结合 AI 驱动的定点清洁技术，覆盖面积达 5,000–8,000 平方米，为大型空间提供智能升级。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S4-1-H5.webp",
+            "alt": "PUDU VSLAM+"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 定点洗刷",
+          "description": "1500–3000 平方米/小时\n清洁效率\n精准高效的目标清洁：结合 AI 视觉辨识与动态路径规划，系统在检查过程中即时侦测常见的湿污渍—如咖啡泼洒、酱料和水漥—并立即产生最佳清洁路线。清洁效率达 1,500–3,000 平方米/小时，提供更快的回应时间和更高效的覆盖范围。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S5-1.webp",
+            "alt": "AI 定点洗刷"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 清洁强度控制",
+          "description": "顽固污渍侦测\n侦测顽固污渍并根据需要提升清洁力度，确保更深入、更彻底的清洁。\n地板清洁度监测\n侦测清洁度度并自动切换模式—干净区域采用节能模式，脏污区域进行深度清洁，以优化能源和水资源使用。\n地板类型侦测\n根据地板类型自动调整清洁模式—在硬质地板上启动扫吸组合模式，在地毯上切换为仅吸尘模式，有效清除灰尘和碎屑。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S6-1.webp",
+            "alt": "AI 清洁强度控制"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 即时清洁效能侦测",
+          "description": "CC1 Pro 配备全球首创的后置 AI 摄像头，即时监控清洁效能。它能侦测残留污渍、触发局部重新清洁，并在每次任务后生成热图，清晰呈现清洁结果。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S7-1.webp",
+            "alt": "AI 即时清洁效能侦测"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 元件自我监控",
+          "description": "即时监控消除清洁效率低下问题：CC1 Pro 的后置 AI 系统即时监控清洁元件、侦测可能导致二次污染的维护相关问题，并触发自动标记、局部清洁或自我清洁—确保可靠且智能的清洁循环。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S8-1.webp",
+            "alt": "AI 元件自我监控"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全方位感知安全",
+          "description": "即时监控消除清洁效率低下问题：CC1 Pro 配备 AI 驱动的感知系统，持续侦测静态和移动障碍物，确保安全操作和全面清洁覆盖。其识别模型不断进化，扩展障碍物类型以适应各种环境。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S9-1.webp",
+            "alt": "全方位感知安全"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多功能清洁",
+          "description": "全方位清洁解决方案：扫地、擦洗、吸尘和除尘拖地",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S-10.mp4",
+            "alt": "多功能清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "将数据转化为可行的深入信息",
+          "description": "废弃物热点图\n标示废弃物累积最严重的区域，实现精确的清洁作业排程。\n清洁效能热图\n标记多次清洁循环后仍残留的顽固污渍，协助人工检查和进一步清洁。\n操作仪表板\n视觉化关键指标—任务执行与完成率、维护频率—并针对任何设备异常发出即时警报。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S11-1-en.webp",
+            "alt": "将数据转化为可行的深入信息"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S11-2-en.webp",
+              "alt": ""
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "清洁系统升级",
+          "description": "符合 IEC 63327 标准\n增强耐用性及维护性\n提升清洁能力",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S12-1.webp",
+            "alt": "清洁系统升级"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "使用 Pudu Link 应用程式管理",
+          "description": "无需执行繁琐的系统开启操作，可模组化连接到生产流程并高效应用。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S13-1.webp",
+            "alt": "使用 Pudu Link 应用程式管理"
+          },
+          "eyebrow": "卓越的物联网相容性，超越您的期望"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电子闸门控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S13-2.webp",
+            "alt": "电子闸门控制"
+          },
+          "eyebrow": "卓越的物联网相容性，超越您的期望"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯控制",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S13-3-en.webp",
+            "alt": "电梯控制"
+          },
+          "eyebrow": "卓越的物联网相容性，超越您的期望"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "工作站系列",
+          "description": "自动加水与排水\n自动处理加水和排水，提供更高效且轻松的清洁体验。\n自动充电\n自动返回充电座进行充电，确保延长运行时间。\n清扫组件自清洁\n支持滚刷及吸水扒清扫组件的自清洁功能。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/product/CC1Pro/S14.webp",
+            "alt": "工作站系列"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/official-website/product/CC1Pro/S15.webp",
+        "rows": [
+          [
+            "操作电压",
+            "DC 23V~29.2V"
+          ],
+          [
+            "电池类型",
+            "磷酸铁锂 (LiFePO₄) 电池"
+          ],
+          [
+            "电池容量",
+            "50 安时"
+          ],
+          [
+            "充电时间",
+            "约 3 小时"
+          ],
+          [
+            "运行时间",
+            "洗刷：5 小时\n扫地及吸尘：5 小时\n地毯吸尘：4 小时\n静音拖地：9 小时"
+          ],
+          [
+            "清洁能力",
+            "扫地、(地毯) 吸尘、除尘拖地、刷洗"
+          ],
+          [
+            "重量",
+            "75 公斤 (165.35 磅)"
+          ],
+          [
+            "尺寸",
+            "629 x 552 x 695 毫米 (24.76 x 21.73 x 27.36 英寸)"
+          ],
+          [
+            "显示器",
+            "10.1 吋 LCD 屏幕"
+          ],
+          [
+            "导航",
+            "LiDAR + 视觉融合定位"
+          ],
+          [
+            "巡航速度",
+            "0.2 米/秒 ~ 1.2 米/秒 (0.66 英尺/秒 ~ 3.94 英尺/秒) (可调整)"
+          ],
+          [
+            "最小通道宽度",
+            "70 厘米 (27.56 英寸)"
+          ],
+          [
+            "门槛越过高度",
+            "20 毫米 (0.79 英寸) (非清洁模式)\n8 毫米 (0.31 英寸) (清洁模式)"
+          ],
+          [
+            "最大爬坡角度",
+            "8° (非清洁模式)\n3° (清洁模式)"
+          ],
+          [
+            "沟槽跨越宽度",
+            "35 毫米 (1.38 英寸​​) (非清洁模式)\n20 毫米 (0.79 英寸​​) (清洁模式)"
+          ],
+          [
+            "清洁宽度 (含边刷)",
+            "500 毫米 (19.69 英寸​​)"
+          ],
+          [
+            "清洁效率",
+            "700-1000 平方米/小时 (837.19-1195.99 平方码/小时)\n1500-3000 平方米/小时 (1,793.99–3,587.97 平方码/小时)"
+          ],
+          [
+            "集尘箱容量",
+            "2.5 升 (0.66 加仑)\n6 升 (1.59 加仑) (集尘袋)"
+          ],
+          [
+            "水箱容量",
+            "清水箱：15 升 (3.96 加仑)，污水箱：15 升 (3.96 加仑)"
+          ],
+          [
+            "通讯",
+            "支持 4G、Wi-Fi、蓝牙、电子门禁和电梯控制 (选配)"
+          ],
+          [
+            "自动充电与加水/排水",
+            "支持 (需要选配的对接站)"
+          ],
+          [
+            "防护等级 (IP)",
+            "IPX4"
+          ]
+        ]
+      }
+    ]
+  }
+}

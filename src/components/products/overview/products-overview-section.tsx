@@ -2,6 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/motion/reveal";
 import type { Locale } from "@/i18n/routing";
+import type { ProductDetailHref } from "@/lib/product-routes";
 import { ProductCard } from "./product-card";
 
 type ProductId =
@@ -25,7 +26,7 @@ type ProductId =
   | "cc1Pro";
 
 interface ProductOverview {
-  href?: "/products/gt7" | "/products/gt5" | "/products/gt3" | "/products/et1";
+  href: ProductDetailHref;
   id: ProductId;
   image: string;
 }
@@ -49,25 +50,26 @@ const PRODUCTS: ProductOverview[] = [
   {
     id: "mp2000",
     image: "https://cdn.pudutech.com/nav_product_PUDU_MP_2000_a38b87e9ee.png",
+    href: "/products/mp2000",
   },
-  { id: "mt1", image: "https://cdn.pudutech.com/nav_product_mt_9d40c8e237.webp" },
-  { id: "mt1Max", image: "https://cdn.pudutech.com/nav_MT_1_Max_c1c3a6b01b.png" },
-  { id: "mt1Vac", image: "https://cdn.pudutech.com/nav_MT_1_Vac_ad6172aa60.png" },
-  { id: "d5", image: "https://cdn.pudutech.com/nav_00c28dafe0.png" },
-  { id: "sh1", image: "https://cdn.pudutech.com/nav_product_1_18f2507db0.png" },
+  { id: "mt1", image: "https://cdn.pudutech.com/nav_product_mt_9d40c8e237.webp", href: "/products/mt1" },
+  { id: "mt1Max", image: "https://cdn.pudutech.com/nav_MT_1_Max_c1c3a6b01b.png", href: "/products/mt1-max" },
+  { id: "mt1Vac", image: "https://cdn.pudutech.com/nav_MT_1_Vac_ad6172aa60.png", href: "/products/mt1-vac" },
+  { id: "d5", image: "https://cdn.pudutech.com/nav_00c28dafe0.png", href: "/products/d5" },
+  { id: "sh1", image: "https://cdn.pudutech.com/nav_product_1_18f2507db0.png", href: "/products/sh1" },
   {
     id: "et1",
     image: "https://cdn.pudutech.com/nav_product_ET_1_f076d0b893.png",
     href: "/products/et1",
   },
-  { id: "t150", image: "https://cdn.pudutech.com/nav_product_T150_b09ac8e95b.png" },
-  { id: "t300", image: "https://cdn.pudutech.com/nav_product_0dd9c73f5a.png" },
-  { id: "t600", image: "https://cdn.pudutech.com/nav_product_T600_536ed98413.png" },
-  { id: "t600Underride", image: "https://cdn.pudutech.com/nav_T600_09c8d0b9bb.png" },
-  { id: "bg1", image: "https://cdn.pudutech.com/nav_product_BG_1_1_940b41c677.png" },
-  { id: "bg1Pro", image: "https://cdn.pudutech.com/nav_product_BG_1_Pro_1_b196fdb002.png" },
-  { id: "cc1", image: "https://cdn.pudutech.com/C7_puducc1_1f5b17c79f.png" },
-  { id: "cc1Pro", image: "https://cdn.pudutech.com/nav_product_cc1_Pro_7de75f36ae.png" },
+  { id: "t150", image: "https://cdn.pudutech.com/nav_product_T150_b09ac8e95b.png", href: "/products/t150" },
+  { id: "t300", image: "https://cdn.pudutech.com/nav_product_0dd9c73f5a.png", href: "/products/t300" },
+  { id: "t600", image: "https://cdn.pudutech.com/nav_product_T600_536ed98413.png", href: "/products/t600" },
+  { id: "t600Underride", image: "https://cdn.pudutech.com/nav_T600_09c8d0b9bb.png", href: "/products/t600-underride" },
+  { id: "bg1", image: "https://cdn.pudutech.com/nav_product_BG_1_1_940b41c677.png", href: "/products/pudu-bg1-series" },
+  { id: "bg1Pro", image: "https://cdn.pudutech.com/nav_product_BG_1_Pro_1_b196fdb002.png", href: "/products/pudu-bg1-series" },
+  { id: "cc1", image: "https://cdn.pudutech.com/C7_puducc1_1f5b17c79f.png", href: "/products/cc1" },
+  { id: "cc1Pro", image: "https://cdn.pudutech.com/nav_product_cc1_Pro_7de75f36ae.png", href: "/products/cc1-pro" },
 ];
 
 export async function ProductsOverviewSection({ locale }: { locale: Locale }) {
@@ -99,7 +101,7 @@ export async function ProductsOverviewSection({ locale }: { locale: Locale }) {
                 href={product.href}
                 image={product.image}
                 imageAlt={t(`products.${product.id}.imageAlt`)}
-                linkLabel={product.href ? t("viewProduct") : undefined}
+                linkLabel={t("viewProduct")}
                 locale={locale}
                 name={t(`products.${product.id}.name`)}
               />

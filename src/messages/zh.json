@@ -464,6 +464,12 @@
       }
     }
   },
+  "CatalogProduct": {
+    "watchVideo": "观看视频",
+    "videoFallback": "你的浏览器不支持嵌入视频。",
+    "ctaTitle": "了解 {product} 的实际表现",
+    "ctaDescription": "预约演示，了解 {product} 如何融入你的业务流程。"
+  },
   "Gt7": {
     "hero": {
       "eyebrow": "精密剪切滚刀式机器人割草机",

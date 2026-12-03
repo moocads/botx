@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Reveal } from "@/components/motion/reveal";
 import { Section } from "@/components/layout/section";
+import { cn } from "@/lib/utils";
 import type { ProductSpecification } from "./product-types";
 
 type ProductSpecificationsSectionProps = {
@@ -9,6 +10,7 @@ type ProductSpecificationsSectionProps = {
   image: string;
   imageAlt: string;
   label: string;
+  preserveLineBreaks?: boolean;
   specifications: ProductSpecification[];
   title: string;
 };
@@ -19,6 +21,7 @@ export function ProductSpecificationsSection({
   image,
   imageAlt,
   label,
+  preserveLineBreaks,
   specifications,
   title,
 }: ProductSpecificationsSectionProps) {
@@ -52,12 +55,14 @@ export function ProductSpecificationsSection({
             <table className="w-full border-collapse text-left">
               <caption className="sr-only">{caption}</caption>
               <tbody>
-                {specifications.map(([label, value]) => (
-                  <tr key={label} className="border-b last:border-b-0">
+                {specifications.map(([label, value], index) => (
+                  <tr key={`${label}-${index}`} className="border-b last:border-b-0">
                     <th scope="row" className="w-2/5 p-4 align-top text-sm font-semibold">
                       {label}
                     </th>
-                    <td className="p-4 text-sm leading-4 text-muted-foreground">{value}</td>
+                    <td className={cn("p-4 text-sm leading-4 text-muted-foreground", preserveLineBreaks && "whitespace-pre-line")}>
+                      {value}
+                    </td>
                   </tr>
                 ))}
               </tbody>

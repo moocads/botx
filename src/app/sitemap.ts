@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
+import { catalogProductSlugs } from "@/lib/product-routes";
 import { siteConfig } from "@/lib/site-config";
 
 const STATIC_ROUTES = [
@@ -21,7 +22,8 @@ function localizedUrl(route: string, locale: string) {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return STATIC_ROUTES.map((route) => ({
+  const routes = [...STATIC_ROUTES, ...catalogProductSlugs.map((slug) => `/products/${slug}`)];
+  return routes.map((route) => ({
     url: localizedUrl(route, routing.defaultLocale),
     changeFrequency: "monthly",
     priority: route === "/" ? 1 : 0.7,

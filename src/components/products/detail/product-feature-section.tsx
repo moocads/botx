@@ -3,51 +3,73 @@ import { Check } from "lucide-react";
 import { Reveal } from "@/components/motion/reveal";
 import { Section } from "@/components/layout/section";
 import { cn } from "@/lib/utils";
-import type { ProductFeature } from "./product-types";
+import type { ProductFeature, ProductMedia } from "./product-types";
 
 type ProductFeatureSectionProps = {
   feature: ProductFeature;
   mediaPosition: "left" | "right";
+  preserveLineBreaks?: boolean;
   videoFallback: string;
 };
+
+function FeatureMedia({ media, videoFallback }: { media: ProductMedia; videoFallback: string }) {
+  return (
+    <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-muted shadow-soft">
+      {media.type === "video" ? (
+        <video
+          aria-label={media.alt || undefined}
+          autoPlay
+          loop
+          muted
+          playsInline
+          preload="metadata"
+          className="size-full object-cover"
+        >
+          <source src={media.src} type={media.src.endsWith(".mov") ? undefined : "video/mp4"} />
+          {videoFallback}
+        </video>
+      ) : (
+        <Image
+          alt={media.alt}
+          fill
+          sizes="(max-width: 1024px) 100vw, 50vw"
+          src={media.src}
+          className={cn(
+            "transition-transform duration-300 ease-out hover:scale-105",
+            media.src.endsWith(".svg") ? "object-contain p-8" : "object-cover",
+          )}
+        />
+      )}
+    </div>
+  );
+}
 
 export function ProductFeatureSection({
   feature,
   mediaPosition,
+  preserveLineBreaks,
   videoFallback,
 }: ProductFeatureSectionProps) {
   const mediaDirection = mediaPosition === "left" ? "left" : "right";
   const copyDirection = mediaPosition === "left" ? "right" : "left";
+  const { media } = feature;
 
   return (
     <Section>
-      <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16">
-        <Reveal direction={mediaDirection} className={cn(mediaPosition === "right" && "lg:order-2")}>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-muted shadow-soft">
-            {feature.media.type === "video" ? (
-              <video
-                aria-label={feature.media.alt}
-                autoPlay
-                loop
-                muted
-                playsInline
-                preload="metadata"
-                className="size-full object-cover"
-              >
-                <source src={feature.media.src} type="video/mp4" />
-                {videoFallback}
-              </video>
-            ) : (
-              <Image
-                alt={feature.media.alt}
-                fill
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                src={feature.media.src}
-                className="object-cover transition-transform duration-300 ease-out hover:scale-105"
-              />
-            )}
-          </div>
-        </Reveal>
+      <div className={cn(
+        "grid grid-cols-1 items-center gap-12 lg:gap-16",
+        media ? "lg:grid-cols-2" : "max-w-3xl",
+      )}>
+        {media ? (
+          <Reveal direction={mediaDirection} className={cn(mediaPosition === "right" && "lg:order-2")}>
+            <div className={feature.gallery ? "space-y-4" : undefined}>
+              <FeatureMedia media={media} videoFallback={videoFallback} />
+              {feature.gallery?.map((item) => (
+                <FeatureMedia key={item.src} media={item} videoFallback={videoFallback} />
+              ))}
+            </div>
+          </Reveal>
+        ) : null}
         <Reveal direction={copyDirection}>
           <div>
             {feature.eyebrow ? (
@@ -58,7 +80,11 @@ export function ProductFeatureSection({
             <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
               {feature.title}
             </h2>
-            <p className="mt-6 text-lg leading-8 text-muted-foreground">{feature.description}</p>
+            {feature.description ? (
+              <p className={cn("mt-6 text-lg leading-8 text-muted-foreground", preserveLineBreaks && "whitespace-pre-line")}>
+                {feature.description}
+              </p>
+            ) : null}
             {feature.stats ? (
               <dl className="mt-8 grid grid-cols-2 gap-6">
                 {feature.stats.map((stat) => (
@@ -78,6 +104,11 @@ export function ProductFeatureSection({
                   </li>
                 ))}
               </ul>
+            ) : null}
+            {feature.link ? (
+              <a className="mt-6 inline-block font-medium text-primary underline underline-offset-4" href={feature.link.href}>
+                {feature.link.label}
+              </a>
             ) : null}
           </div>
         </Reveal>

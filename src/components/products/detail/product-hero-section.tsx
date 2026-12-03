@@ -1,5 +1,6 @@
 import Image, { getImageProps } from "next/image";
 import { Link } from "@/i18n/navigation";
+import { routing, type Locale } from "@/i18n/routing";
 import { Container } from "@/components/layout/container";
 import { buttonVariants } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site-config";
@@ -12,9 +13,10 @@ type ProductHeroSectionProps = {
   image: string;
   imageAlt: string;
   lead: string;
+  locale?: Locale;
   mobileImage?: string;
   title: string;
-  videoUrl: string;
+  videoUrl?: string;
   watchVideoLabel: string;
 };
 
@@ -25,6 +27,7 @@ export function ProductHeroSection({
   image,
   imageAlt,
   lead,
+  locale,
   mobileImage,
   title,
   videoUrl,
@@ -81,13 +84,16 @@ export function ProductHeroSection({
           <p className="mx-auto mt-6 max-w-xl text-xl leading-8 text-white/85">{lead}</p>
         ) : null}
         <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <ProductWatchVideoButton
-            closeLabel={closeVideoLabel}
-            label={watchVideoLabel}
-            videoUrl={videoUrl}
-          />
+          {videoUrl ? (
+            <ProductWatchVideoButton
+              closeLabel={closeVideoLabel}
+              label={watchVideoLabel}
+              videoUrl={videoUrl}
+            />
+          ) : null}
           <Link
             href={siteConfig.bookDemoPath}
+            locale={locale === routing.defaultLocale ? undefined : locale}
             className={buttonVariants({ variant: "light", size: "lg" })}
           >
             {bookDemoLabel}

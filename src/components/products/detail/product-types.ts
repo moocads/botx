@@ -19,9 +19,11 @@ export type ProductFeature = {
   eyebrow?: string;
   title: string;
   description: string;
-  media: ProductMedia;
+  media?: ProductMedia;
+  gallery?: ProductMedia[];
   stats?: ProductStat[];
   bullets?: string[];
+  link?: { href: string; label: string };
 };
 
 export type ProductSpecification = [string, string];

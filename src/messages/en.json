@@ -464,6 +464,12 @@
       }
     }
   },
+  "CatalogProduct": {
+    "watchVideo": "Watch Video",
+    "videoFallback": "Your browser does not support embedded video.",
+    "ctaTitle": "See {product} in action",
+    "ctaDescription": "Book a demo to see how {product} fits into your operations."
+  },
   "Gt7": {
     "hero": {
       "eyebrow": "Precision-Cut Robotic Reel Mower",

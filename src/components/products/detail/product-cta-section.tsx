@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import { routing, type Locale } from "@/i18n/routing";
 import { Reveal } from "@/components/motion/reveal";
 import { Section } from "@/components/layout/section";
 import { buttonVariants } from "@/components/ui/button";
@@ -8,12 +9,14 @@ import { siteConfig } from "@/lib/site-config";
 type ProductCtaSectionProps = {
   bookDemoLabel: string;
   description: string;
+  locale?: Locale;
   title: string;
 };
 
 export function ProductCtaSection({
   bookDemoLabel,
   description,
+  locale,
   title,
 }: ProductCtaSectionProps) {
   return (
@@ -28,6 +31,7 @@ export function ProductCtaSection({
           </div>
           <Link
             href={siteConfig.bookDemoPath}
+            locale={locale === routing.defaultLocale ? undefined : locale}
             className={buttonVariants({ variant: "light", size: "lg", className: "self-start lg:self-auto" })}
           >
             {bookDemoLabel}
