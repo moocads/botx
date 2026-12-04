@@ -45,13 +45,13 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
                 <MapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-brand-300" />
                 {t("location")}
               </span>
-              <a
+              {/* <a
                 href={siteConfig.contact.phoneHref}
                 className="flex items-center gap-3 transition-colors hover:text-white"
               >
                 <Phone aria-hidden="true" className="size-4 text-brand-300" />
                 {siteConfig.contact.phoneDisplay}
-              </a>
+              </a> */}
               <a
                 href={`mailto:${siteConfig.contact.email}`}
                 className="flex items-center gap-3 transition-colors hover:text-white"
