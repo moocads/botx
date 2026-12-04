@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { getImageProps } from "next/image";
 import { useCallback, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, CirclePause, Play } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -17,6 +17,7 @@ export type HeroSlide = {
   primaryHref: "/products/et1" | "/#featured-robots";
   secondaryLabel: string;
   image: string;
+  mobileImage: string;
   imageAlt: string;
 };
 
@@ -80,6 +81,20 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
       {slides.map((slide, index) => {
         const isActive = index === activeIndex;
         const Heading = index === 0 ? "h1" : "h2";
+        const desktopImage = getImageProps({
+          alt: slide.imageAlt,
+          height: 1800,
+          sizes: "100vw",
+          src: slide.image,
+          width: 4000,
+        }).props.srcSet;
+        const mobileImage = getImageProps({
+          alt: slide.imageAlt,
+          height: 2000,
+          sizes: "100vw",
+          src: slide.mobileImage,
+          width: 1200,
+        }).props;
 
         return (
           <article
@@ -92,24 +107,25 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
               isActive ? "z-10 opacity-100" : "pointer-events-none opacity-0",
             )}
           >
-            <Image
-              alt={slide.imageAlt}
-              fill
-              preload={index === 0}
-              sizes="100vw"
-              src={slide.image}
-              className="object-cover object-[100%_center] md:object-center"
-            />
+            <picture className="absolute inset-0">
+              <source media="(min-width: 640px)" srcSet={desktopImage} />
+              <img
+                {...mobileImage}
+                alt={slide.imageAlt}
+                fetchPriority={index === 0 ? "high" : undefined}
+                className="size-full object-cover object-center"
+              />
+            </picture>
      
-            <Container className="relative z-10 pb-16 pt-12">
-              <div className="max-w-2xl">
+            <Container className="absolute inset-x-0 top-1/3 z-10 -translate-y-1/2 sm:relative sm:inset-x-auto sm:top-auto sm:translate-y-0 sm:pb-16 sm:pt-12">
+              <div className="mx-auto max-w-2xl text-center sm:mx-0 sm:text-left">
                 <Heading className="text-4xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
                   {slide.title}
                 </Heading>
-                <p className="mt-6 max-w-xl text-lg leading-8 text-white/80 sm:text-xl">
+                <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-white/80 sm:mx-0 sm:text-xl">
                   {slide.description}
                 </p>
-                <div className="mt-8 flex flex-wrap gap-3">
+                <div className="mt-8 flex flex-wrap justify-center gap-3 sm:justify-start">
                   <Link href={slide.primaryHref} className={buttonVariants({ size: "lg" })}>
                     {slide.primaryLabel}
                   </Link>

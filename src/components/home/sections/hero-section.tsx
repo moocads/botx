@@ -8,16 +8,19 @@ const SLIDE_CONFIG = {
     id: "et1-series",
     primaryHref: "/products/et1",
     image: "/images/home-slider/pudu-et-series.jpg",
+    mobileImage: "/images/home-slider/pudu-et-series-mobile.jpg",
   },
   mp2000: {
     id: "mp2000",
     primaryHref: "/#featured-robots",
     image: "/images/home-slider/pudu-mp2000.jpg",
+    mobileImage: "/images/home-slider/pudu-mp2000-mobile.jpg",
   },
   gt: {
     id: "gt-series",
     primaryHref: "/#featured-robots",
     image: "/images/home-slider/pudu-gt-series.jpg",
+    mobileImage: "/images/home-slider/pudu-gt-series-mobile.jpg",
   },
 } as const;
 

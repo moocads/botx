@@ -29,10 +29,10 @@ type ClientsSliderProps = {
 
 const AUTOPLAY_INTERVAL_MS = 4500;
 const SWIPE_THRESHOLD_PX = 50;
-/** Desktop: 6 columns × 2 rows */
+/** Desktop: 5 columns × 3 rows; tablet/mobile: 3 columns × 2 rows */
 const DESKTOP_ITEMS_PER_PAGE = 15;
 const TABLET_ITEMS_PER_PAGE = 6;
-const MOBILE_ITEMS_PER_PAGE = 4;
+const MOBILE_ITEMS_PER_PAGE = 6;
 
 export function ClientsSlider({ clients, labels }: ClientsSliderProps) {
   const [itemsPerPage, setItemsPerPage] = useState(DESKTOP_ITEMS_PER_PAGE);
@@ -42,8 +42,7 @@ export function ClientsSlider({ clients, labels }: ClientsSliderProps) {
   const reduceMotion = useReducedMotion();
   const pageCount = Math.max(1, Math.ceil(clients.length / itemsPerPage));
   const activePage = Math.min(currentPage, pageCount - 1);
-  // Always 2 rows: 12→6 cols, 6→3 cols, 4→2 cols
-  const columnsPerRow = itemsPerPage / 3;
+  const columnsPerRow = itemsPerPage === DESKTOP_ITEMS_PER_PAGE ? 5 : 3;
 
   const goTo = useCallback(
     (page: number) => {
@@ -132,7 +131,7 @@ export function ClientsSlider({ clients, labels }: ClientsSliderProps) {
                       alt={client.name}
                       width={375}
                       height={141}
-                      sizes="(min-width: 1024px) 12vw, (min-width: 640px) 28vw, 44vw"
+                      sizes="(min-width: 1024px) 12vw, 28vw"
                       className="h-16 w-full object-contain sm:h-20"
                     />
                   </div>
