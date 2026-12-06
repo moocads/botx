@@ -367,6 +367,7 @@
       "description": "Explore proven robotic platforms for commercial cleaning, industrial delivery, and groundskeeping."
     },
     "viewProduct": "View Product",
+    "contactForPrice": "Please contact",
     "products": {
       "gt7": {
         "name": "PUDU GT7",

@@ -39,5 +39,5 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const { locale, slug } = await getProductParams(params);
   setRequestLocale(locale);
   const product = await getCatalogProduct(locale, slug);
-  return <CatalogProductPage locale={locale} product={product} />;
+  return <CatalogProductPage locale={locale} product={product} slug={slug} />;
 }

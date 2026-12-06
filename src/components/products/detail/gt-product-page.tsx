@@ -1,4 +1,8 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import {
+  formatProductPrice,
+  type ProductId,
+} from "@/lib/product-pricing";
 import { ProductCtaSection } from "./product-cta-section";
 import { ProductFeatureSection } from "./product-feature-section";
 import { ProductHeroSection } from "./product-hero-section";
@@ -11,6 +15,12 @@ import type {
 } from "./product-types";
 
 type GtProductNamespace = "Gt7" | "Gt5" | "Gt3";
+
+const productIdByNamespace: Record<GtProductNamespace, ProductId> = {
+  Gt7: "gt7",
+  Gt5: "gt5",
+  Gt3: "gt3",
+};
 
 type GtProductPageProps = {
   heroImage: string;
@@ -28,8 +38,11 @@ export async function GtProductPage({
   specificationsImage,
 }: GtProductPageProps) {
   setRequestLocale(locale);
-  const t = await getTranslations({ locale, namespace });
-  const common = await getTranslations({ locale, namespace: "Common" });
+  const [t, common, products] = await Promise.all([
+    getTranslations({ locale, namespace }),
+    getTranslations({ locale, namespace: "Common" }),
+    getTranslations({ locale, namespace: "Products" }),
+  ]);
   const features = t.raw("features") as ProductFeature[];
   const highlights = t.raw("highlights") as ProductHighlight[];
   const specifications = t.raw("specifications.rows") as ProductSpecification[];
@@ -44,6 +57,12 @@ export async function GtProductPage({
         imageAlt={t("hero.imageAlt")}
         lead={t("hero.lead")}
         mobileImage={mobileHeroImage}
+        priceLines={[
+          formatProductPrice(
+            productIdByNamespace[namespace],
+            products("contactForPrice"),
+          ),
+        ]}
         title={t("hero.title")}
         videoUrl={t("hero.video")}
         watchVideoLabel={t("hero.watchVideo")}

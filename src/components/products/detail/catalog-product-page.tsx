@@ -1,6 +1,11 @@
 import { getTranslations } from "next-intl/server";
 import { Section } from "@/components/layout/section";
 import type { Locale } from "@/i18n/routing";
+import {
+  catalogProductPriceIds,
+  formatProductPrice,
+} from "@/lib/product-pricing";
+import type { CatalogProductSlug } from "@/lib/product-routes";
 import type { CatalogProductContent } from "./catalog-product-content";
 import { ProductCtaSection } from "./product-cta-section";
 import { ProductFeatureSection } from "./product-feature-section";
@@ -11,14 +16,24 @@ import { ProductSpecificationsSection } from "./product-specifications-section";
 export async function CatalogProductPage({
   locale,
   product,
+  slug,
 }: {
   locale: Locale;
   product: CatalogProductContent;
+  slug: CatalogProductSlug;
 }) {
-  const [common, labels] = await Promise.all([
+  const [common, labels, products] = await Promise.all([
     getTranslations({ locale, namespace: "Common" }),
     getTranslations({ locale, namespace: "CatalogProduct" }),
+    getTranslations({ locale, namespace: "Products" }),
   ]);
+  const priceIds = catalogProductPriceIds[slug];
+  const priceLines = priceIds.map((productId) => {
+    const price = formatProductPrice(productId, products("contactForPrice"));
+    return priceIds.length > 1
+      ? `${products(`products.${productId}.name`)} — ${price}`
+      : price;
+  });
   const mediaPositions = new Map(
     product.blocks
       .filter((block) => block.kind === "feature" && block.feature.media)
@@ -37,6 +52,7 @@ export async function CatalogProductPage({
         locale={locale}
         mobileImage={product.mobileImage}
         notice={product.notice}
+        priceLines={priceLines}
         title={product.title}
         videoUrl={product.video}
         watchVideoLabel={labels("watchVideo")}

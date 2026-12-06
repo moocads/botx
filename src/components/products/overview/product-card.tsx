@@ -13,6 +13,7 @@ interface ProductCardProps {
   linkLabel: string;
   locale: Locale;
   name: string;
+  price: string;
 }
 
 export function ProductCard({
@@ -24,6 +25,7 @@ export function ProductCard({
   linkLabel,
   locale,
   name,
+  price,
 }: ProductCardProps) {
   const content = (
     <>
@@ -39,7 +41,9 @@ export function ProductCard({
       <div className="p-8">
         <p className="text-sm font-semibold tracking-wider text-primary uppercase">{category}</p>
         <h2 className="mt-2 text-2xl font-semibold tracking-tight">{name}</h2>
-        <p className="mt-2 min-h-14 text-base leading-6 text-muted-foreground">{description}</p>
+        <p className="mt-2 text-sm font-light tracking-tight">
+          {price}</p>
+        <p className="mt-3 min-h-14 text-base leading-6 text-muted-foreground">{description}</p>
         <span className="mt-3 inline-flex items-center gap-2 font-medium text-primary">
           {linkLabel}
           <ArrowRight

@@ -2,28 +2,12 @@ import { getTranslations } from "next-intl/server";
 import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/motion/reveal";
 import type { Locale } from "@/i18n/routing";
+import {
+  formatProductPrice,
+  type ProductId,
+} from "@/lib/product-pricing";
 import type { ProductDetailHref } from "@/lib/product-routes";
 import { ProductCard } from "./product-card";
-
-type ProductId =
-  | "gt7"
-  | "gt5"
-  | "gt3"
-  | "mp2000"
-  | "mt1"
-  | "mt1Max"
-  | "mt1Vac"
-  | "d5"
-  | "sh1"
-  | "et1"
-  | "t150"
-  | "t300"
-  | "t600"
-  | "t600Underride"
-  | "bg1"
-  | "bg1Pro"
-  | "cc1"
-  | "cc1Pro";
 
 interface ProductOverview {
   href: ProductDetailHref;
@@ -104,6 +88,7 @@ export async function ProductsOverviewSection({ locale }: { locale: Locale }) {
                 linkLabel={t("viewProduct")}
                 locale={locale}
                 name={t(`products.${product.id}.name`)}
+                price={formatProductPrice(product.id, t("contactForPrice"))}
               />
             </Reveal>
           ))}

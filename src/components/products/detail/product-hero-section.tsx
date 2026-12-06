@@ -16,6 +16,7 @@ type ProductHeroSectionProps = {
   locale?: Locale;
   mobileImage?: string;
   notice?: string;
+  priceLines: readonly string[];
   title: string;
   videoUrl?: string;
   watchVideoLabel: string;
@@ -31,6 +32,7 @@ export function ProductHeroSection({
   locale,
   mobileImage,
   notice,
+  priceLines,
   title,
   videoUrl,
   watchVideoLabel,
@@ -82,6 +84,13 @@ export function ProductHeroSection({
         <h1 className="text-6xl font-bold tracking-tighter text-balance sm:text-5xl lg:text-5xl">
           {title}
         </h1>
+        <div className="mt-4 flex flex-col items-center justify-center gap-2 sm:flex-row sm:gap-6">
+          {priceLines.map((priceLine) => (
+            <p className="text-xl font-light tracking-tight" key={priceLine}>
+              {priceLine}
+            </p>
+          ))}
+        </div>
         {notice ? (
           <p className="mt-4 inline-flex rounded-full border border-white/35 bg-white/10 px-4 py-2 text-sm font-medium text-white backdrop-blur-sm">
             {notice}

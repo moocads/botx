@@ -367,6 +367,7 @@
       "description": "Découvrez des plateformes robotiques éprouvées pour le nettoyage commercial, la livraison industrielle et l’entretien des espaces extérieurs."
     },
     "viewProduct": "Voir le produit",
+    "contactForPrice": "Veuillez nous contacter",
     "products": {
       "gt7": {
         "name": "PUDU GT7",

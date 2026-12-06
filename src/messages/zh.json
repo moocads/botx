@@ -367,6 +367,7 @@
       "description": "探索适用于商用清洁、工业配送与场地养护的成熟机器人平台。"
     },
     "viewProduct": "查看产品",
+    "contactForPrice": "请联系我们",
     "products": {
       "gt7": {
         "name": "PUDU GT7",

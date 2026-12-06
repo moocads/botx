@@ -10,6 +10,7 @@ import type {
   ProductHighlight,
   ProductSpecification,
 } from "@/components/products/detail/product-types";
+import { formatProductPrice } from "@/lib/product-pricing";
 
 const HERO_IMAGE = "https://cdn.pudutech.com/s1_head_pc_68fc3db77e.webp";
 const SPECIFICATIONS_IMAGE = "https://cdn.pudutech.com/s17_parameters_robot_5f3e64d7b5.png";
@@ -27,8 +28,11 @@ export default async function Et1ProductPage({
 }: PageProps<"/[locale]/products/et1">) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const t = await getTranslations({ locale, namespace: "Et1" });
-  const common = await getTranslations({ locale, namespace: "Common" });
+  const [t, common, products] = await Promise.all([
+    getTranslations({ locale, namespace: "Et1" }),
+    getTranslations({ locale, namespace: "Common" }),
+    getTranslations({ locale, namespace: "Products" }),
+  ]);
   const features = t.raw("features") as ProductFeature[];
   const highlights = t.raw("highlights") as ProductHighlight[];
   const specifications = t.raw("specifications.rows") as ProductSpecification[];
@@ -42,6 +46,9 @@ export default async function Et1ProductPage({
         image={HERO_IMAGE}
         imageAlt={t("hero.imageAlt")}
         lead={t("hero.lead")}
+        priceLines={[
+          formatProductPrice("et1", products("contactForPrice")),
+        ]}
         title={t("hero.title")}
         videoUrl={t("hero.video")}
         watchVideoLabel={t("hero.watchVideo")}
