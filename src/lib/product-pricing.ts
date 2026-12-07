@@ -1,9 +1,9 @@
 import type { CatalogProductSlug } from "@/lib/product-routes";
 
 export const productPrices = {
-  gt7: 111900,
-  gt5: 71900,
-  gt3: 55900,
+  gt7: 84900,
+  gt5: 55900,
+  gt3: 41900,
   mp2000: 49900,
   mt1: 22400,
   mt1Max: 27900,
