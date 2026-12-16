@@ -12,6 +12,7 @@ type ProductHeroSectionProps = {
   eyebrow: string;
   image: string;
   imageAlt: string;
+  imageFit?: "contain";
   lead: string;
   locale?: Locale;
   mobileImage?: string;
@@ -28,6 +29,7 @@ export function ProductHeroSection({
   eyebrow,
   image,
   imageAlt,
+  imageFit,
   lead,
   locale,
   mobileImage,
@@ -37,6 +39,9 @@ export function ProductHeroSection({
   videoUrl,
   watchVideoLabel,
 }: ProductHeroSectionProps) {
+  const imageClassName = imageFit === "contain"
+    ? "object-contain object-center p-8"
+    : "object-cover object-center";
   const responsiveHero = mobileImage
     ? {
         desktop: getImageProps({
@@ -65,7 +70,7 @@ export function ProductHeroSection({
             {...responsiveHero.mobile}
             alt={imageAlt}
             fetchPriority="high"
-            className="size-full object-cover object-center"
+            className={`size-full ${imageClassName}`}
           />
         </picture>
       ) : (
@@ -75,7 +80,7 @@ export function ProductHeroSection({
           preload
           sizes="100vw"
           src={image}
-          className="object-cover object-center"
+          className={imageClassName}
         />
       )}
       <div className="absolute inset-0 bg-neutral-950/55" />

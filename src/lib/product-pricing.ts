@@ -19,9 +19,21 @@ export const productPrices = {
   bg1Pro: 41999,
   cc1: 27890,
   cc1Pro: 33599,
+  d9: null,
+  bellaBotPro: 17900,
+  puduBot2: 9899,
+  flashBotMax: null,
+  cc1ProDisc: null,
+  d5W: null,
+  flashBotArm: null,
+  d7: null,
+  kettyBotPro: null,
+  bellaBot: null,
+  tomoSSeries: null,
 } as const;
 
 export type ProductId = keyof typeof productPrices;
+export const productIds = Object.keys(productPrices) as ProductId[];
 
 export const catalogProductPriceIds: Record<
   CatalogProductSlug,
@@ -40,6 +52,17 @@ export const catalogProductPriceIds: Record<
   "pudu-bg1-series": ["bg1", "bg1Pro"],
   cc1: ["cc1"],
   "cc1-pro": ["cc1Pro"],
+  d9: ["d9"],
+  "bellabot-pro": ["bellaBotPro"],
+  pudubot2: ["puduBot2"],
+  "flashbot-max": ["flashBotMax"],
+  "cc1-pro-disc": ["cc1ProDisc"],
+  "d5-w": ["d5W"],
+  "flashbot-arm": ["flashBotArm"],
+  d7: ["d7"],
+  "kettybot-pro": ["kettyBotPro"],
+  bellabot: ["bellaBot"],
+  "tomo-s-series": ["tomoSSeries"],
 };
 
 const cadNumberFormatter = new Intl.NumberFormat("en-CA", {

@@ -476,7 +476,73 @@
         "category": "Commercial Cleaning Robot",
         "description": "AI-powered autonomous cleaning robot for consistent daily floor care.",
         "imageAlt": "PUDU CC1 Pro autonomous commercial cleaning robot"
-      }
+      },
+        "d9": {
+          "name": "PUDU D9",
+          "category": "Embodied AI",
+          "description": "Full-Size Bipedal Humanoid Robot",
+          "imageAlt": "PUDU D9 product view"
+        },
+        "bellaBotPro": {
+          "name": "BellaBot Pro",
+          "category": "Service Delivery",
+          "description": "Premium Delivery & Advertising Robot",
+          "imageAlt": "BellaBot Pro product view"
+        },
+        "puduBot2": {
+          "name": "PuduBot 2",
+          "category": "Service Delivery",
+          "description": "Universal Delivery Robot",
+          "imageAlt": "PuduBot 2 product view"
+        },
+        "flashBotMax": {
+          "name": "FlashBot Max",
+          "category": "Service Delivery",
+          "description": "Building Delivery Expert",
+          "imageAlt": "FlashBot Max product view"
+        },
+        "cc1ProDisc": {
+          "name": "PUDU CC1 Pro Disc",
+          "category": "Floor Cleaning",
+          "description": "AI-Native Mid-Size Disc Scrubber-Dryer Robot",
+          "imageAlt": "PUDU CC1 Pro Disc product view"
+        },
+        "d5W": {
+          "name": "PUDU D5-W",
+          "category": "Quadruped Robot",
+          "description": "Wheel-Legged Autonomous Quadruped Robot",
+          "imageAlt": "PUDU D5-W product view"
+        },
+        "flashBotArm": {
+          "name": "FlashBot Arm",
+          "category": "Embodied AI",
+          "description": "Semi-Humanoid Embodied AI Service Robot",
+          "imageAlt": "FlashBot Arm product view"
+        },
+        "d7": {
+          "name": "PUDU D7",
+          "category": "Embodied AI",
+          "description": "Semi-Humanoid Intelligent Robot",
+          "imageAlt": "PUDU D7 product view"
+        },
+        "kettyBotPro": {
+          "name": "KettyBot Pro",
+          "category": "Service Delivery",
+          "description": "Delivery & Reception Robot with an Ad Display",
+          "imageAlt": "KettyBot Pro product view"
+        },
+        "bellaBot": {
+          "name": "BellaBot",
+          "category": "Service Delivery",
+          "description": "Premium Delivery Robot",
+          "imageAlt": "BellaBot product view"
+        },
+        "tomoSSeries": {
+          "name": "PUDU TOMO S Series",
+          "category": "Lawn Care",
+          "description": "Self-Sharpening Robotic Lawn Mower",
+          "imageAlt": "PUDU TOMO S Series product view"
+        }
     }
   },
   "CatalogProduct": {

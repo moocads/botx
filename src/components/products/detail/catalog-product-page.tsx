@@ -48,6 +48,7 @@ export async function CatalogProductPage({
         eyebrow={product.lead}
         image={product.image}
         imageAlt={product.title}
+        imageFit={product.heroFit}
         lead=""
         locale={locale}
         mobileImage={product.mobileImage}

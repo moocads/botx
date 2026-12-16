@@ -24,6 +24,7 @@ export type CatalogProductContent = {
   lead: string;
   notice?: string;
   image: string;
+  heroFit?: "contain";
   mobileImage?: string;
   video?: string;
   blocks: CatalogProductBlock[];

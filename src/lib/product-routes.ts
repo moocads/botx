@@ -12,6 +12,17 @@ export const catalogProductSlugs = [
   "pudu-bg1-series",
   "cc1",
   "cc1-pro",
+  "d9",
+  "bellabot-pro",
+  "pudubot2",
+  "flashbot-max",
+  "cc1-pro-disc",
+  "d5-w",
+  "flashbot-arm",
+  "d7",
+  "kettybot-pro",
+  "bellabot",
+  "tomo-s-series",
 ] as const;
 
 export type CatalogProductSlug = (typeof catalogProductSlugs)[number];

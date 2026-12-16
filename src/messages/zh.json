@@ -476,7 +476,73 @@
         "category": "商用清洁机器人",
         "description": "面向稳定日常地面养护的 AI 驱动自主清洁机器人。",
         "imageAlt": "PUDU CC1 Pro 自主商用清洁机器人"
-      }
+      },
+        "d9": {
+          "name": "PUDU D9",
+          "category": "具身智能",
+          "description": "全尺寸双足人形机器人",
+          "imageAlt": "PUDU D9 产品图"
+        },
+        "bellaBotPro": {
+          "name": "BellaBot Pro",
+          "category": "服务配送",
+          "description": "顶级送餐与广告机器人",
+          "imageAlt": "BellaBot Pro 产品图"
+        },
+        "puduBot2": {
+          "name": "PuduBot 2",
+          "category": "服务配送",
+          "description": "通用配送机器人",
+          "imageAlt": "PuduBot 2 产品图"
+        },
+        "flashBotMax": {
+          "name": "FlashBot Max",
+          "category": "服务配送",
+          "description": "建筑配送专家",
+          "imageAlt": "FlashBot Max 产品图"
+        },
+        "cc1ProDisc": {
+          "name": "PUDU CC1 Pro Disc",
+          "category": "地面清洁",
+          "description": "AI 原生中小型圆盘式洗地机器人",
+          "imageAlt": "PUDU CC1 Pro Disc 产品图"
+        },
+        "d5W": {
+          "name": "PUDU D5-W",
+          "category": "四足机器人",
+          "description": "轮足式自主四足机器人",
+          "imageAlt": "PUDU D5-W 产品图"
+        },
+        "flashBotArm": {
+          "name": "FlashBot Arm",
+          "category": "具身智能",
+          "description": "半人形 AI 服务机器人",
+          "imageAlt": "FlashBot Arm 产品图"
+        },
+        "d7": {
+          "name": "PUDU D7",
+          "category": "具身智能",
+          "description": "半人形智慧机器人",
+          "imageAlt": "PUDU D7 产品图"
+        },
+        "kettyBotPro": {
+          "name": "KettyBot Pro",
+          "category": "服务配送",
+          "description": "广告显示的递送与接待机器人",
+          "imageAlt": "KettyBot Pro 产品图"
+        },
+        "bellaBot": {
+          "name": "BellaBot",
+          "category": "服务配送",
+          "description": "高端配送服务机器人",
+          "imageAlt": "BellaBot 产品图"
+        },
+        "tomoSSeries": {
+          "name": "PUDU TOMO S Series",
+          "category": "草坪养护",
+          "description": "自动磨刀割草机器人",
+          "imageAlt": "PUDU TOMO S Series 产品图"
+        }
     }
   },
   "CatalogProduct": {

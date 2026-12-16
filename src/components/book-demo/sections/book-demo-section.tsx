@@ -4,27 +4,7 @@ import { BookDemoForm } from "@/components/book-demo/book-demo-form";
 import { Section } from "@/components/layout/section";
 import { Reveal } from "@/components/motion/reveal";
 import type { Locale } from "@/i18n/routing";
-
-const PRODUCT_IDS = [
-  "gt7",
-  "gt5",
-  "gt3",
-  "mp2000",
-  "mt1",
-  "mt1Max",
-  "mt1Vac",
-  "d5",
-  "sh1",
-  "et1",
-  "t150",
-  "t300",
-  "t600",
-  "t600Underride",
-  "bg1",
-  "bg1Pro",
-  "cc1",
-  "cc1Pro",
-] as const;
+import { productIds } from "@/lib/product-pricing";
 
 const BENEFITS = [
   { key: "product", icon: CheckCircle2 },
@@ -35,7 +15,7 @@ const BENEFITS = [
 export async function BookDemoSection({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "BookDemo" });
   const productTranslations = await getTranslations({ locale, namespace: "Products.products" });
-  const products = PRODUCT_IDS.map((id) => ({
+  const products = productIds.map((id) => ({
     value: id,
     label: productTranslations(`${id}.name`),
   }));

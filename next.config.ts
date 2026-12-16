@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
       },
       {
         protocol: "https",
+        hostname: "www.puduhome.com",
+        pathname: "/cdn/shop/files/**",
+      },
+      {
+        protocol: "https",
         hostname: "*.s3.ca-central-1.amazonaws.com",
         pathname: "/**",
       },

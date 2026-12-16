@@ -476,7 +476,73 @@
         "category": "Robot de nettoyage commercial",
         "description": "Robot de nettoyage autonome alimenté par l'IA pour un entretien quotidien régulier des sols.",
         "imageAlt": "Robot autonome de nettoyage commercial PUDU CC1 Pro"
-      }
+      },
+        "d9": {
+          "name": "PUDU D9",
+          "category": "IA incarnée",
+          "description": "Robot humanoïde bipède grandeur nature",
+          "imageAlt": "Vue du produit PUDU D9"
+        },
+        "bellaBotPro": {
+          "name": "BellaBot Pro",
+          "category": "Livraison de service",
+          "description": "Robot publicitaire et de livraison haut de gamme",
+          "imageAlt": "Vue du produit BellaBot Pro"
+        },
+        "puduBot2": {
+          "name": "PuduBot 2",
+          "category": "Livraison de service",
+          "description": "Robot de livraison universel",
+          "imageAlt": "Vue du produit PuduBot 2"
+        },
+        "flashBotMax": {
+          "name": "FlashBot Max",
+          "category": "Livraison de service",
+          "description": "Expert en livraison dans les bâtiments",
+          "imageAlt": "Vue du produit FlashBot Max"
+        },
+        "cc1ProDisc": {
+          "name": "PUDU CC1 Pro Disc",
+          "category": "Nettoyage des sols",
+          "description": "Robot autolaveuse de taille moyenne à disques, IA native",
+          "imageAlt": "Vue du produit PUDU CC1 Pro Disc"
+        },
+        "d5W": {
+          "name": "PUDU D5-W",
+          "category": "Robot quadrupède",
+          "description": "Robot quadrupède autonome à pattes et à roues",
+          "imageAlt": "Vue du produit PUDU D5-W"
+        },
+        "flashBotArm": {
+          "name": "FlashBot Arm",
+          "category": "IA incarnée",
+          "description": "Robot de service semi-humanoïde à IA incarnée",
+          "imageAlt": "Vue du produit FlashBot Arm"
+        },
+        "d7": {
+          "name": "PUDU D7",
+          "category": "IA incarnée",
+          "description": "Robot intelligent semi-humanoïde",
+          "imageAlt": "Vue du produit PUDU D7"
+        },
+        "kettyBotPro": {
+          "name": "KettyBot Pro",
+          "category": "Livraison de service",
+          "description": "Robot de livraison & réception avec écran publicitaire",
+          "imageAlt": "Vue du produit KettyBot Pro"
+        },
+        "bellaBot": {
+          "name": "BellaBot",
+          "category": "Livraison de service",
+          "description": "Robot de livraison haut de gamme",
+          "imageAlt": "Vue du produit BellaBot"
+        },
+        "tomoSSeries": {
+          "name": "PUDU TOMO S Series",
+          "category": "Entretien de la pelouse",
+          "description": "Tondeuse robotisée à affûtage automatique",
+          "imageAlt": "Vue du produit PUDU TOMO S Series"
+        }
     }
   },
   "CatalogProduct": {

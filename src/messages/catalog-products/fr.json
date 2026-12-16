@@ -4862,5 +4862,2829 @@
         ]
       }
     ]
+  },
+  "d9": {
+    "title": "PUDU D9",
+    "lead": "Robot humanoïde bipède grandeur nature",
+    "image": "https://cdn.pudutech.com/official-website/d9/section1_bg.webp",
+    "video": "https://cdn.pudutech.com/official-website/d9/section2_bg.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Conception humanoïde grandeur nature",
+          "description": "Le D9 reprend les proportions d’un adulte et combine une perception précise avec la locomotion bipède.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/d9/section3_front_en.webp",
+            "alt": "Conception humanoïde grandeur nature"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/d9/section3_back_en.webp",
+              "alt": "Conception humanoïde grandeur nature"
+            }
+          ],
+          "stats": [
+            {
+              "value": "Height",
+              "label": "Hauteur"
+            },
+            {
+              "value": "Weight",
+              "label": "Poids"
+            },
+            {
+              "value": "Independent Degree of Freedom",
+              "label": "Degrés de liberté indépendants"
+            },
+            {
+              "value": "Maximum Joint Torque",
+              "label": "Couple articulaire maximal"
+            },
+            {
+              "value": "Maximum Payload（Test Environment）",
+              "label": "Charge utile maximale en essai"
+            },
+            {
+              "value": "Maximum Walking Speed",
+              "label": "Vitesse de marche maximale"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Effecteur terminal de haute précision",
+          "description": "Les mains dextres PUDU DH11 disposent de 11 degrés de liberté pour les tâches de manipulation fine.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/d9/section4_back_hand.webp",
+            "alt": "Effecteur terminal de haute précision"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/d9/section4_front_hand.webp",
+              "alt": "Effecteur terminal de haute précision"
+            }
+          ],
+          "stats": [
+            {
+              "value": "Weight",
+              "label": "Poids"
+            },
+            {
+              "value": "Tactile Sensing Areas",
+              "label": "Zones de détection tactile"
+            },
+            {
+              "value": "Tactile Sensor Pixel",
+              "label": "Pixels du capteur tactile"
+            },
+            {
+              "value": "Degrees of Freedom",
+              "label": "Degrés de liberté"
+            },
+            {
+              "value": "Maximum Palm Finger Grip",
+              "label": "Force de préhension maximale"
+            },
+            {
+              "value": "Maximum Lifting Load",
+              "label": "Charge de levage maximale"
+            },
+            {
+              "value": "Palm Finger Bend Speed",
+              "label": "Vitesse de flexion des doigts"
+            },
+            {
+              "value": "Thumb Bend Speed",
+              "label": "Vitesse de flexion du pouce"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Intelligence incarnée en développement",
+          "description": "PUDU poursuit le développement du D9 en vue d’applications commerciales.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/d9/section6_1.webp",
+            "alt": "Intelligence incarnée en développement"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/d9/section6_2.webp",
+              "alt": "Intelligence incarnée en développement"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/d9/section6_3.webp",
+              "alt": "Intelligence incarnée en développement"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/official-website/d9/d9.webp",
+        "rows": [
+          [
+            "Hauteur",
+            "170 cm (66.93 po)"
+          ],
+          [
+            "Poids",
+            "65 kg (143.30 lb)"
+          ],
+          [
+            "Longueur des jambes",
+            "Cuisse 325 mm (12.80 po)\nMollet 383 mm (15.08 po)"
+          ],
+          [
+            "Longueur des bras",
+            "Bras 580 mm (22.83 po)\nMain 220 mm (8.66 po)"
+          ],
+          [
+            "Degrés de liberté",
+            "DDL au total 42\nDDL par jambe 6\nDDL par bras 7"
+          ],
+          [
+            "Main dextre PUDU DH11",
+            "12 zones tactiles\nDDL actifs 6\nDDL passifs 5"
+          ],
+          [
+            "Couple articulaire maximal",
+            "352 N·m"
+          ],
+          [
+            "Charge utile maximale",
+            "20 kg (44.09 lb)\nUn bras 10 kg (22.05 lb)\n(environnement d’essai)"
+          ],
+          [
+            "Capteurs",
+            "RGB\nRGBD\nTactile sensors\nIMU"
+          ],
+          [
+            "Puissance de calcul",
+            "275 TOPS"
+          ],
+          [
+            "Batterie",
+            "15 Ah (0.72 kWh)"
+          ],
+          [
+            "Haut-parleur",
+            "Stéréo"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "Certaines fonctions illustrées sont en développement. Leur disponibilité et les caractéristiques applicables sont précisées dans le contrat de vente.",
+          "PUDU continue de faire évoluer le produit. La version livrée peut différer de celle montrée dans les documents promotionnels."
+        ]
+      }
+    ]
+  },
+  "bellabot-pro": {
+    "title": "BellaBot Pro",
+    "lead": "Robot publicitaire et de livraison haut de gamme",
+    "image": "https://cdn.pudutech.com/official-website/bellabotpro/S1_1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/bellabotpro/S1_1_h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/bellabotpro/intro_en.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Robot ambassadeur marketing mobile",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_1.webp",
+            "alt": "Robot ambassadeur marketing mobile"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_2.webp",
+              "alt": "Robot ambassadeur marketing mobile"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_3.webp",
+              "alt": "Robot ambassadeur marketing mobile"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_4.png",
+              "alt": "Robot ambassadeur marketing mobile"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_5.webp",
+              "alt": "Robot ambassadeur marketing mobile"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_6.webp",
+              "alt": "Robot ambassadeur marketing mobile"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_7.webp",
+              "alt": "Robot ambassadeur marketing mobile"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Performant dans plusieurs modes de livraison",
+          "description": "Mode Livraison\nMode Recyclage\nMode Croisière\nMode Guidage\nMode Anniversaire",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_1.svg",
+            "alt": "Performant dans plusieurs modes de livraison"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_2.svg",
+              "alt": "Performant dans plusieurs modes de livraison"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_3.svg",
+              "alt": "Performant dans plusieurs modes de livraison"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_4.svg",
+              "alt": "Performant dans plusieurs modes de livraison"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_5.svg",
+              "alt": "Performant dans plusieurs modes de livraison"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Un niveau inégalé de récupération des repas",
+          "description": "Reconnaissance des plats et diffusion de messages\nL’intégration de la technologie de reconnaissance des plats permet à BellaBot Pro non seulement d’annoncer les noms des plats, mais aussi de fournir des informations précieuses telles que les méthodes de cuisson et les façons de manger, enrichissant l’expérience des convives en leur communiquant des informations enrichies. (Fonctionnalité en cours de développement, bientôt disponible)\nGuidage clair, récupération précise\nL’intégration des lumières de plateau et de l’éclairage ambiant offre des indications claires pour le retrait des repas, assurant la récupération précise de votre plateau spécifique.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S5_1.mp4",
+            "alt": "Un niveau inégalé de récupération des repas"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S5_2.webp",
+              "alt": "Un niveau inégalé de récupération des repas"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S5_3.webp",
+              "alt": "Un niveau inégalé de récupération des repas"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "VSLAM+ pour un déploiement rapide sur de vastes sites",
+          "description": "VSLAM+ pour un déploiement rapide\nsur de vastes sites",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S6_1.webp",
+            "alt": "VSLAM+ pour un déploiement rapide sur de vastes sites"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Sécurité à perception omnidirectionnelle : obstacles détectés, parcours optimisé",
+          "description": "Une solution de perception de l’environnement révolutionnaire, avec 2 caméras frontales, 3 capteurs RGBD et 1 radar, assure une couverture complète de la détection du châssis à l’avant.\nIl s’arrête automatiquement lorsqu’il rencontre des obstacles et les évite avec aisance tout en poursuivant sa trajectoire.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S7_1.webp",
+            "alt": "Sécurité à perception omnidirectionnelle : obstacles détectés, parcours optimisé"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Expérience améliorée : Une nouvelle approche de la livraison",
+          "description": "Agilité sur 65 cm : manœuvre sans difficulté dans les espaces les plus restreints\nOffrant la capacité de mobilité la plus fluide pour la même taille que les gros robots de livraison, il navigue sans difficulté dans les environnements de restauration complexes.\nLivraison stable : améliorée pour la stabilité, prête pour tous les environnements\nLe nouveau châssis de qualité automobile et les algorithmes de contrôle des mouvements améliorent la stabilité de la livraison, ce qui permet de livrer divers articles dans des scénarios variés.\nPrudence aux passages piétons : projection de sécurité à chaque virage\nBellaBot Pro possède une conscience autonome de la sécurité, projetant des motifs au sol près des intersections pour alerter les piétons, garantissant la sécurité dans les angles morts.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S8_1.mp4",
+            "alt": "Expérience améliorée : Une nouvelle approche de la livraison"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S8_2.webp",
+              "alt": "Expérience améliorée : Une nouvelle approche de la livraison"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S8_3.webp",
+              "alt": "Expérience améliorée : Une nouvelle approche de la livraison"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Interaction multimodale améliorée pour des rencontres agréables",
+          "description": "Interaction d’accueil\nInteraction lumineuse\nInteraction tactile des oreilles\nInteraction vocale\nInteraction tactile dorsale",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_1.webp",
+            "alt": "Interaction multimodale améliorée pour des rencontres agréables"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_2.webp",
+              "alt": "Interaction multimodale améliorée pour des rencontres agréables"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_3.webp",
+              "alt": "Interaction multimodale améliorée pour des rencontres agréables"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_4.webp",
+              "alt": "Interaction multimodale améliorée pour des rencontres agréables"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_5.webp",
+              "alt": "Interaction multimodale améliorée pour des rencontres agréables"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Conception esthétique",
+          "description": "Bellabot Pro, un robot de service inspiré des chats, intègre un langage unique reposant sur ses oreilles de chat qui rehausse le plaisir et la convivialité. En combinant la caméra frontale avec la conception d’oreilles de chat, il perpétue l’excellence fonctionnelle et la beauté esthétique des produits de conception biomimétique, offrant aux utilisateurs une expérience d’interaction homme-machine naturelle et conviviale. En intégrant l’écran publicitaire dans le corps grâce à une conception à facettes, la perte de réflexion lumineuse sur l’écran est efficacement réduite, ce qui améliore considérablement la lisibilité de l’écran et la présentation de diverses informations commerciales.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S10_1.webp",
+            "alt": "Conception esthétique"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S10_2.webp",
+              "alt": "Conception esthétique"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S10_3.webp",
+              "alt": "Conception esthétique"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Libérez la puissance de l’IoT",
+          "description": "Passage autonome des portiques\nAppel via pager Pudu\nAppel via montre Pudu 4G\nGestion via Pudu Link",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S11_1.webp",
+            "alt": "Libérez la puissance de l’IoT"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S11_2.webp",
+              "alt": "Libérez la puissance de l’IoT"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S11_3.webp",
+              "alt": "Libérez la puissance de l’IoT"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S11_4_en.webp",
+              "alt": "Libérez la puissance de l’IoT"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/official-website/bellabotpro/S13_1.png",
+        "rows": [
+          [
+            "Dimensions du robot",
+            "57 × 55 × 129 cm\n(22,44 x 21,65 x 50,79 pouces)"
+          ],
+          [
+            "Poids du robot",
+            "55 kg\n(121,25 livres)"
+          ],
+          [
+            "Charges maximales",
+            "40 kg (10 kg/plateau)\n88,18 livres (22,05 livres/niveau)"
+          ],
+          [
+            "Dimensions des plateaux",
+            "410 × 500 mm\n(16,14 x 19,69 pouces)"
+          ],
+          [
+            "Durée de rechargement",
+            "4,5 h"
+          ],
+          [
+            "Autonomie",
+            "11 h (sans charge)"
+          ],
+          [
+            "Vitesse de croisière",
+            "0,2 à 1,2 m/s\n0,66 à 3,94 pi/s (réglable)"
+          ],
+          [
+            "Écran",
+            "Écrans LCD de 10,1 pouces et de 18,5 pouces"
+          ],
+          [
+            "Méthodes de navigation",
+            "VSLAM + Repère + SLAM LiDAR"
+          ],
+          [
+            "Largeur min. de chemin",
+            "65 cm\n(25,59 pouces)"
+          ]
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "Comparaison entre BellaBot Pro et BellaBot",
+        "image": "https://cdn.pudutech.com/official-website/bellabotpro/S13_1.png",
+        "rows": [
+          [
+            "Couleur",
+            "Blanc ou noir / blanc"
+          ],
+          [
+            "Dimensions",
+            "570 × 550 × 1,290 mm / 565 × 537 × 1,290 mm"
+          ],
+          [
+            "Poids",
+            "55 kg / 55 kg"
+          ],
+          [
+            "Capacité de la batterie",
+            "25,6 Ah / 25,6 Ah"
+          ],
+          [
+            "Temps de recharge",
+            "4,5 h / 4,5 h"
+          ],
+          [
+            "Autonomie (sans charge)",
+            "11 h / 13 h"
+          ],
+          [
+            "Charge utile",
+            "40 kg chacun, 10 kg par plateau"
+          ],
+          [
+            "Largeur de passage",
+            "65 cm / 70 cm"
+          ],
+          [
+            "Vitesse de déplacement",
+            "0,2 à 1,2 m/s pour les deux"
+          ]
+        ],
+        "description": "Les valeurs sont présentées dans l’ordre suivant : BellaBot Pro, puis BellaBot."
+      }
+    ]
+  },
+  "pudubot2": {
+    "title": "PuduBot 2",
+    "lead": "Robot de livraison universel",
+    "image": "https://cdn.pudutech.com/s1_c915d3b0c9.webp",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PuduBot, robot de service commercial le plus vendu",
+          "description": "PuduBot 2, le robot de livraison récemment amélioré de Pudu Robotics, hérite des excellentes caractéristiques de PuduBot. PuduBot 2 vise à réaliser des livraisons intelligentes dans tous les scénarios, à promouvoir l’application des robots de service et à accélérer le développement global des robots avec des performances supérieures, une meilleure extensibilité, adaptabilité et fiabilité.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s2_a682a76ef3.webp",
+            "alt": "PuduBot, robot de service commercial le plus vendu"
+          },
+          "bullets": [
+            "100+: Nombre de récompenses",
+            "11 M+: Heures de fonctionnement totales",
+            "8000+: Nombre de partenaires",
+            "80%: Part de marché mondiale"
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU VSLAM+, nouvelle génération de technologie PUDU VSLAM",
+          "description": "Technologie sans marqueurs réduisant le temps de déploiement de 75%.\nFonctionne dans des environnements à plafond élevé jusqu’à 30m.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s4_7f7b8dc4ed.mp4",
+            "alt": "PUDU VSLAM+, nouvelle génération de technologie PUDU VSLAM"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Double Lidar, perception précise. Plus fiable, plus sécurisé",
+          "description": "Détection 360°, visibilité complète des caractéristiques environnementales.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s3_02d9a8c7a0.webp",
+            "alt": "Double Lidar, perception précise. Plus fiable, plus sécurisé"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Châssis leader du secteur, meilleure stabilité et performance",
+          "description": "S’adapte à divers revêtements, stabilité de déplacement améliorée de 30%.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s5_62f5a7ef8a.webp",
+            "alt": "Châssis leader du secteur, meilleure stabilité et performance"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Adaptabilité supérieure dans différents scénarios",
+          "description": "Prise en charge de la cartographie sur des scènes extra-larges jusqu’à 40 000 ㎡. Meilleure mobilité en environnement semi-extérieur.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s6_3933e5da5c.webp",
+            "alt": "Adaptabilité supérieure dans différents scénarios"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Modes de livraison variés",
+          "description": ""
+        }
+      },
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "Mode livraison",
+            "icon": "https://cdn.pudutech.com/_35cfc426fd.png"
+          },
+          {
+            "title": "Mode anniversaire",
+            "icon": "https://cdn.pudutech.com/_476e3fc05a.png"
+          },
+          {
+            "title": "Mode croisière",
+            "icon": "https://cdn.pudutech.com/_6763620ed6.png"
+          },
+          {
+            "title": "Mode retour de plat",
+            "icon": "https://cdn.pudutech.com/_6fde659101.png"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Recharge automatique, toujours prêt",
+          "description": "Prise en charge de la recharge automatique sans intervention manuelle.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s8_1_662b54f03f.webp",
+            "alt": "Recharge automatique, toujours prêt"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Appel et notification autonomes et flexibles",
+          "description": "Compatible avec Pudu Watch, Pudu Pager et Pudu Link, permettant l’attribution et la gestion des tâches en un clic.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s8_2_51e4b93b6d.webp",
+            "alt": "Appel et notification autonomes et flexibles"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Batterie Li-ion haute performance",
+          "description": "Fonctionne jusqu’à 24h avec une charge de 4h.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s8_3_d0fd0c4e17.webp",
+            "alt": "Batterie Li-ion haute performance"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Conception entièrement fermée",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s9_573533bac8.mp4",
+            "alt": "Conception entièrement fermée"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU OS, plateforme tout-en-un, capacités illimitées",
+          "description": "Prise en charge du développement, de la personnalisation et de l’expansion tierce.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s10_06908dd48e.png",
+            "alt": "PUDU OS, plateforme tout-en-un, capacités illimitées"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Compatibilité IoT exceptionnelle, dépassez vos attentes",
+          "description": "Prise en charge Type-C/4G/LoRa/Wi-Fi.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s12_47255f346d.webp",
+            "alt": "Compatibilité IoT exceptionnelle, dépassez vos attentes"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Formes variées, accessoires polyvalents",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_normal_84e2eecaf2.jpg",
+            "alt": "Formes variées, accessoires polyvalents"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/img_fb02a71315.jpg",
+              "alt": "Formes variées, accessoires polyvalents"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/img_qrcode_b710706f24.jpg",
+              "alt": "Formes variées, accessoires polyvalents"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Lien multi-industries, couverture tous scénarios",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Fabrication",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_manufacture_1a259c0da5.webp",
+            "alt": "Fabrication"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Hôpital & clinique",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_Hospital_and_Clinic_3efd6e5288.webp",
+            "alt": "Hôpital & clinique"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Divertissement & loisirs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_entertainment_827f906627.webp",
+            "alt": "Divertissement & loisirs"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Commerce de détail",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_retail_55c0a33ea2.webp",
+            "alt": "Commerce de détail"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Immeuble de bureaux",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_Office_Building_ba078afa51.webp",
+            "alt": "Immeuble de bureaux"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Accessoire",
+          "description": "Offrez aux robots des accessoires diversifiés pour plus de possibilités."
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/product_info_0fe4a2cc8a.png",
+        "rows": [
+          [
+            "Dimensions de la machine",
+            "58*53.5*129 cm\n(22.83*21.06*50.79 pouces)"
+          ],
+          [
+            "Dimensions du plateau",
+            "52*43.2 cm\n(20.47*17.01 pouces)"
+          ],
+          [
+            "Nombre de plateaux",
+            "Par défaut 3\nMaximum 7"
+          ],
+          [
+            "Poids de la machine",
+            "39 kg\n(85.98 livres)"
+          ],
+          [
+            "Charge maximale",
+            "40 kg\n(88.18 livres)"
+          ],
+          [
+            "Autonomie de la batterie",
+            "12h (sans charge), 15h (charge complète)"
+          ],
+          [
+            "Temps de charge",
+            "4h"
+          ],
+          [
+            "Largeur du chemin",
+            "80 cm\n(31.50 pouces)"
+          ],
+          [
+            "Vitesse de croisière",
+            "0.5 m/s~1.2 m/s\n(1.64 ft/s~3.94 ft/s)"
+          ],
+          [
+            "Méthode de recharge",
+            "Câble & recharge automatique"
+          ]
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/s1_h5_3945c0a9f7.webp",
+    "video": "https://cdn.pudutech.com/video_aaa9e8d6a2.mp4"
+  },
+  "flashbot-max": {
+    "title": "FlashBot Max",
+    "lead": "Expert en livraison dans les bâtiments",
+    "image": "https://cdn.pudutech.com/official-website/flashbot_new/s1-pc-1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/flashbot_new/s1-h5-1.webp",
+    "video": "https://cdn.pudutech.com/official-website/flashbot_new/s2.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Livraison VSLAM+ en semi-extérieur",
+          "description": "Le système de navigation PUDU VSLAM+ est spécialement conçu pour les environnements hôteliers semi-extérieurs. Contrairement aux robots de livraison traditionnels, le FlashBot excelle non seulement dans la gestion du service en chambre, mais navigue également sans difficulté dans des zones semi-ouvertes complexes telles que les allées de jardin, les zones de fitness et les abords de piscine, offrant une interaction homme-robot exceptionnelle.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s3-h5.mp4",
+            "alt": "Livraison VSLAM+ en semi-extérieur"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Intégration IoT complète",
+          "description": "Exploitant la connectivité IoT, le FlashBot communique parfaitement avec divers appareils terminaux dans le bâtiment, ce qui lui permet de gérer les appels automatiques, l’accès aux tourniquets et l’utilisation des ascenseurs sans nécessiter d’intervention manuelle. Profitez d’une commodité mains libres et d’une efficacité de livraison améliorée."
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Solutions matérielles et cloud pour le contrôle des ascenseurs",
+          "description": "La solution cloud pour le contrôle des ascenseurs ne nécessite aucune modification des ascenseurs. Elle se déploie facilement et est entièrement compatible avec les grandes marques telles que KONE et OTIS. La solution matérielle de contrôle des ascenseurs développée par Pudu s’adapte de manière flexible à divers environnements de bâtiments, vous offrant une expérience de gestion des ascenseurs efficace et fluide qui améliore l’efficacité opérationnelle.\nVérifications d’accès aux multiples compartiments\nPrend en charge la vérification des mots de passe, la vérification des numéros de téléphone et la détection NFC pour l’accès aux compartiments, garantissant ainsi une gestion sécurisée et sans souci des articles, du stockage à la récupération.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s5.webp",
+            "alt": "Solutions matérielles et cloud pour le contrôle des ascenseurs"
+          },
+          "gallery": [
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s6-en.mp4",
+              "alt": "Solutions matérielles et cloud pour le contrôle des ascenseurs"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Déploiement rapide sur plusieurs étages",
+          "description": "Prend en charge la reproduction rapide de cartes de plusieurs étages, permettant une cartographie rapide et améliorant l’efficacité du déploiement ainsi que la facilité d’utilisation.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s7-h5.mp4",
+            "alt": "Déploiement rapide sur plusieurs étages"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Compartiments modulaires ajustables",
+          "description": "Le compartiment multifonction maximise l’utilisation de l’espace et offre la possibilité à FlashBot d’exécuter plusieurs tâches d’une simple pression."
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Largeur de passage nécessaire de 60 cm",
+          "description": "Atteint l’équilibre parfait entre haute capacité, compartiments multiples et fonctionnement fluide, navigue aisément dans les couloirs étroits de divers bâtiments et s’adapte facilement à divers environnements d’ascenseur.\nSystème de ventilation des compartiments\nLa ventilation continue par ventilateur des compartiments élimine les odeurs et les bactéries.\nFlexibilité et efficacité de l’évitement 3D des obstacles\nLa fusion de plusieurs capteurs dote FlashBot d’une perception 3D d’une grande précision qui lui permet d’éviter les obstacles bas ainsi que les obstacles suspendus.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s9.webp",
+            "alt": "Largeur de passage nécessaire de 60 cm"
+          },
+          "gallery": [
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s10.mp4",
+              "alt": "Largeur de passage nécessaire de 60 cm"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s11.webp",
+              "alt": "Largeur de passage nécessaire de 60 cm"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Plateforme de gestion PUDU",
+          "description": "Les utilisateurs peuvent utiliser l’application Pudu Link et la plateforme de gestion des opérations à distance pour suivre la localisation et le statut du robot en temps réel. Le déploiement et l’entretien à distance sont pratiques et simples, offrant une bonne visibilité et un contrôle sur les données opérationnelles.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s13-h5-en.webp",
+            "alt": "Plateforme de gestion PUDU"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Système de planification pour plusieurs robots",
+          "description": "L’attribution optimisée des tâches assure une collaboration efficace entre plusieurs robots et un évitement intelligent dans les environnements encombrés, réduisant les temps d’attente pour les clients finaux.\nChargement automatique\nRecharge fluide dans de multiples scénarios pour plus de sécurité et de commodité.\nSe dirige vers la station de charge lorsque la batterie est faible pour rester prêt à l’action.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s13.mp4",
+            "alt": "Système de planification pour plusieurs robots"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s14-1.webp",
+              "alt": "Système de planification pour plusieurs robots"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Conception esthétique",
+          "description": "Le FlashBot présente des lignes fluides et des courbes douces pour un aspect élégant et moderne. Sa conception intégrée est cohérente, et la finition métallique mate révèle des détails subtils sous différents éclairages. La disposition à quatre compartiments équilibre efficacement le stockage et la livraison. Le grand écran, les angles confortables et les compartiments bien placés le rendent facile à utiliser, alliant parfaitement technologie et approche conviviale.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s15-1.webp",
+            "alt": "Conception esthétique"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s15-2.webp",
+              "alt": "Conception esthétique"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s15-3.webp",
+              "alt": "Conception esthétique"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/official-website/flashbot_new/s16-tuya.webp",
+        "rows": [
+          [
+            "Dimensions du robot (L x l x H)",
+            "21,18 x 21,02 x 41,42 po\n(538 mm x 534 mm x 1 052 mm)"
+          ],
+          [
+            "Poids du robot",
+            "132,28 livres\n(60 kg)"
+          ],
+          [
+            "Charge utile",
+            "22,05 livres/niveau\n(10 kg/niveau)"
+          ],
+          [
+            "Espace du compartiment",
+            "2 à 4 compartiments (réglable)\nSimple :\n7,36 x 16,14 x 11,02 po\n(187 mm x 410 mm x 280 mm)\nDouble :\n14,96 x 16,14 x 11,02 po\n(380 mm x 410 mm x 280 mm)"
+          ],
+          [
+            "Autonomie",
+            "9 h"
+          ],
+          [
+            "Durée de rechargement",
+            "4 h"
+          ],
+          [
+            "Méthode de navigation",
+            "VSLAM + SLAM LiDAR"
+          ],
+          [
+            "Vitesse de croisière",
+            "1,64 à 3,94 pi/s\n0,5 à 1,2 m/s (réglable)"
+          ]
+        ]
+      }
+    ]
+  },
+  "cc1-pro-disc": {
+    "title": "PUDU CC1 Pro Disc",
+    "lead": "Robot autolaveuse de taille moyenne à disques, IA native",
+    "image": "https://cdn.pudutech.com/s1_head_pc_6ae96b46a7.webp",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "Nettoyage à double brosse disque",
+            "icon": "https://cdn.pudutech.com/s2_ic_01_07094cb6df.svg"
+          },
+          {
+            "title": "Pression de brossage de 25 kg",
+            "icon": "https://cdn.pudutech.com/s2_ic_02_f0af48985c.svg"
+          },
+          {
+            "title": "Plusieurs brosses et pads à disque",
+            "icon": "https://cdn.pudutech.com/s2_ic_03_51aa93f902.svg"
+          },
+          {
+            "title": "Mobilité supérieure",
+            "icon": "https://cdn.pudutech.com/s2_ic_04_65e968ad9e.svg"
+          },
+          {
+            "title": "AI Magic Cleaning",
+            "icon": "https://cdn.pudutech.com/s2_ic_05_5ae784f516.svg"
+          },
+          {
+            "title": "Brosse disque à démontage rapide",
+            "icon": "https://cdn.pudutech.com/s2_ic_06_e79057d285.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Doubles brosses à disque avec une pression de nettoyage de 25 kg",
+          "description": "Les doubles brosses à disque haute vitesse, associées à une pression constante de 25 kg, offrent un nettoyage en profondeur puissant et éliminent efficacement les taches tenaces ainsi que les débris.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/20260728_175010_59cb92f3ce.webp",
+            "alt": "Doubles brosses à disque avec une pression de nettoyage de 25 kg"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Conception de la brosse à disque à démontage rapide",
+          "description": "Le système de fixation magnétique permet un alignement, une installation et un retrait rapides.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_4daac644b1.webp",
+            "alt": "Conception de la brosse à disque à démontage rapide"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU VSLAM+\nAucune limite d'espace. Une propreté inégalée.",
+          "description": "Grâce à la fusion des technologies VSLAM et LiDAR, le robot navigue avec une très grande précision dans les environnements complexes, sans nécessiter de QR codes. Associé au nettoyage ciblé par intelligence artificielle, il couvre de 5 000 à 8 000 m², offrant une solution de nettoyage intelligente pour tous types d'espaces.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s5_28e2f15f6f.webp",
+            "alt": "PUDU VSLAM+\nAucune limite d'espace. Une propreté inégalée."
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Nettoyage ciblé par IA",
+          "description": "Nettoyage ciblé pour plus de précision et d'efficacitéEn associant la reconnaissance visuelle par IA à une planification dynamique des trajets, le système détecte en temps réel les taches liquides courantes, telles que les éclaboussures de café, les sauces ou les flaques d'eau, puis génère instantanément l'itinéraire de nettoyage optimal. Avec une capacité de nettoyage de 1 500 à 3 000 m²/h, il assure une intervention plus rapide et une couverture plus efficace.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s6_b8e941be00.webp",
+            "alt": "Nettoyage ciblé par IA"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Contrôle de l’intensité de nettoyage par IA",
+          "description": "Détection des taches tenaces\nIdentifie avec précision les taches difficiles et augmente automatiquement la puissance de nettoyage lorsque cela est nécessaire, pour un nettoyage plus profond et plus efficace.\nSurveillance de la propreté du sol\nSurveille en temps réel le niveau de propreté du sol et adapte automatiquement le mode de nettoyage. Les zones propres passent en mode Éco afin de prolonger l'autonomie, tandis que les zones fortement encrassées activent un nettoyage intensif, optimisant simultanément la consommation d'eau et d'énergie.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s7_a3abbe7c92.webp",
+            "alt": "Contrôle de l’intensité de nettoyage par IA"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Système de vision arrière par IA pour un contrôle en temps réel des performances de nettoyage",
+          "description": "Détection en temps réel des performances de nettoyage par IA\nLe CC1 Pro Disc est équipé de la première caméra arrière à intelligence artificielle au monde dédiée au contrôle en temps réel des performances de nettoyage. Elle détecte automatiquement les taches résiduelles, déclenche un nettoyage ciblé et génère une carte thermique après chaque mission afin d'offrir une visualisation complète de la qualité du nettoyage.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s8_6d6e4a9e79.webp",
+            "alt": "Système de vision arrière par IA pour un contrôle en temps réel des performances de nettoyage"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Système de surveillance par IA pour éliminer les inefficacités du nettoyage",
+          "description": "Le système d'IA arrière du CC1 Pro Disc surveille en temps réel l'état des composants de nettoyage, détecte les problèmes liés à un entretien insuffisant susceptibles de provoquer une contamination secondaire, puis déclenche automatiquement le marquage des zones concernées, le nettoyage ciblé et l'auto-nettoyage des composants, assurant ainsi un cycle de nettoyage intelligent hautement fiable.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s9_8244a01f97.webp",
+            "alt": "Système de surveillance par IA pour éliminer les inefficacités du nettoyage"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Une sécurité complète pour tous les environnements",
+          "description": "Le CC1 Pro Disc intègre un système de perception fusionné par IA capable d'identifier avec précision les obstacles fixes et mobiles. Il contourne intelligemment les garde-corps, panneaux d'avertissement, chariots de courses et barrières à sangle rétractable, fréquemment présents dans les espaces commerciaux. Il détecte également les zones recouvertes de moquette afin d'éviter tout lavage humide accidentel, garantissant ainsi un fonctionnement sûr et une couverture de nettoyage optimale.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s10_d7a93bb42a.webp",
+            "alt": "Une sécurité complète pour tous les environnements"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Passage minimal de 68 cm",
+          "description": "Grâce à son format compact, le robot offre une excellente maniabilité et contourne facilement les chariots, cartons et autres obstacles temporaires fréquemment rencontrés dans les espaces commerciaux.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/68_7186c7688c.webp",
+            "alt": "Passage minimal de 68 cm"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Série de stations de travail",
+          "description": "Remplissage et vidange automatiques de l'eau: Assure automatiquement le remplissage et la vidange de l'eau pour un nettoyage plus simple et plus efficace.\nRecharge automatique: Retourne automatiquement à la station d'accueil pour se recharger lorsque la tâche est terminée ou que le niveau de batterie est faible, garantissant ainsi une autonomie prolongée.\nAutonettoyage des composants de nettoyage: Prend en charge l'autonettoyage de la raclette d'aspiration et du module de lavage.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_94c2c609b5.webp",
+            "alt": "Série de stations de travail"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Transformer les données en informations exploitables",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Carte thermique des zones d'accumulation des déchets & Carte thermique des performances de nettoyage",
+          "description": "Carte thermique des zones d'accumulation des déchets:\nMet en évidence les zones où les déchets s'accumulent le plus afin d'optimiser la planification des opérations de nettoyage.\nCarte thermique des performances de nettoyage:\nIdentifie les taches persistantes après plusieurs cycles de nettoyage, facilitant les inspections manuelles et les opérations de nettoyage complémentaires.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S12_1_cn_2196eefa65.webp",
+            "alt": "Carte thermique des zones d'accumulation des déchets & Carte thermique des performances de nettoyage"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Tableau de bord opérationnel",
+          "description": "Présente les principaux indicateurs, notamment le taux d'exécution des tâches, le taux d'achèvement et la fréquence de maintenance, tout en envoyant des alertes en temps réel en cas d'anomalie de l'équipement.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s12_2_cn_f35f5c42f3.webp",
+            "alt": "Tableau de bord opérationnel"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Connectivité IoT intelligente",
+          "description": "Une intégration simplifiée pour une efficacité accrue\nGrâce à une architecture modulaire, aucune intégration complexe n'est nécessaire. Le robot peut être rapidement connecté aux systèmes de contrôle d'accès, aux ascenseurs et aux lignes de production afin d'améliorer l'efficacité opérationnelle."
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Gestion via l'application Pudu Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s13_app_zn_e50932423e.webp",
+            "alt": "Gestion via l'application Pudu Link"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Passage automatique des portiques",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s13_img_e_gates_h5_5d164a95fa.webp",
+            "alt": "Passage automatique des portiques"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Utilisation autonome des ascenseurs",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s13_img_elevator_h5_2b968988d7.webp",
+            "alt": "Utilisation autonome des ascenseurs"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Aperçu du produit",
+        "image": "https://cdn.pudutech.com/s15_parameters_robot_185850909e.webp",
+        "rows": [
+          [
+            "Capacité de la batterie",
+            "69 Ah"
+          ],
+          [
+            "Temps de charge",
+            "Environ 4,5 h"
+          ],
+          [
+            "Autonomie",
+            "Lavage des sols : 5,3 h max. (mode standard : plus de 3,8 h)"
+          ],
+          [
+            "Fonction de nettoyage",
+            "Lavage des sols, polissage"
+          ],
+          [
+            "Poids",
+            "80 kg"
+          ],
+          [
+            "Dimensions",
+            "629 x 552 x 695 mm"
+          ],
+          [
+            "Écran",
+            "Écran LCD de 10,1\""
+          ],
+          [
+            "Navigation",
+            "Localisation par fusion LiDAR + VSLAM 3D"
+          ],
+          [
+            "Vitesse de déplacement",
+            "0.2 à 1.2 m/s (réglable)"
+          ],
+          [
+            "Largeur minimale de passage",
+            "68 cm"
+          ],
+          [
+            "Largeur de nettoyage",
+            "380 mm"
+          ],
+          [
+            "Performance de nettoyage",
+            "700–1000 ㎡/h (Nettoyage complet)\n1500–3000 ㎡/h (Nettoyage ciblé)"
+          ],
+          [
+            "Capacité des réservoirs",
+            "Réservoir d'eau propre : 15 L\nRéservoir d'eau sale : 15 L"
+          ],
+          [
+            "Communication",
+            "4G, Wi-Fi, Bluetooth, LoRa (en option)"
+          ],
+          [
+            "Recharge automatique et remplissage/vidange automatiques",
+            "Pris en charge (station de travail en option requise)"
+          ]
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/s1_head_H5_b36a6b1bfe.webp",
+    "video": "https://cdn.pudutech.com/CC_1_final_en_43_08663878691756_3ab3f93c0a.mp4"
+  },
+  "d5-w": {
+    "title": "PUDU D5-W",
+    "lead": "Robot quadrupède autonome à pattes et à roues",
+    "image": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
+    "heroFit": "contain",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Mobilité sur terrains mixtes",
+          "description": "Le D5-W combine des roues motorisées et des pattes articulées. Cette configuration facilite les déplacements sur les surfaces mixtes tout en conservant la souplesse d’un quadrupède.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
+            "alt": "Mobilité sur terrains mixtes"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Navigation autonome avec perception 360°",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_179a69f8e9.mp4",
+            "alt": "Navigation autonome avec perception 360°"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Informatique haute performance",
+          "description": "Basé sur l’architecture double processeur NVIDIA Orin + RK3588, offrant jusqu’à 275 TOPS de puissance de calcul. Système à chambre à vapeur et double ventilation pour un fonctionnement stable même sous forte charge continue.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_18fb48a189.webp",
+            "alt": "Informatique haute performance"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Perception de précision 360°",
+          "description": "Deux LiDARs sphériques 96 lignes* combinés à quatre caméras fisheye créent un système de perception à couverture complète, permettant un positionnement centimétrique et une évitement dynamique précis des obstacles.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_edfe2b854a.webp",
+            "alt": "Perception de précision 360°"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Interaction naturelle et suivi omnidirectionnel",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Interaction multimodale",
+          "description": "D5 combine commande vocale et gestuelle avec plus de 10 gestes naturels, via détection profonde et matrice de 6 micros. Réduction de bruit AI et localisation sonore pour des réponses précises même en environnement bruyant.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_e3f0d01c66.webp",
+            "alt": "Interaction multimodale"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Suivi intelligent",
+          "description": "Avec évitement dynamique et prédiction de trajectoire, D5 suit précisément l’utilisateur en zone dense, adaptant sa trajectoire en temps réel pour un déplacement fluide et sûr.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_0bc23ef7b4.mp4",
+            "alt": "Suivi intelligent"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Vision & contrôle à distance, toujours sous contrôle",
+          "description": "Système de contrôle RCOS : surveillez l’état en temps réel et envoyez des commandes instantanément.\nFlux vidéo : vues panoramiques en direct des caméras pour une visibilité complète sur site.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_zh_eb419f7239.webp",
+            "alt": "Vision & contrôle à distance, toujours sous contrôle"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Extension modulaire pour possibilités infinies",
+          "description": "Architecture ouverte compatible avec modules tels que caisses de livraison et nacelles d’inspection—idéal pour sécurité, inspection, logistique, recherche, etc."
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Caisse de livraison métallique",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_440162cb7c.webp",
+            "alt": "Caisse de livraison métallique"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Kit d’inspection",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/2_a135f8a335.webp",
+            "alt": "Kit d’inspection"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Station de charge",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/3_9c7814aeae.webp",
+            "alt": "Station de charge"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Deux formes, maîtrise totale du terrain",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_532b3cabc7.mp4",
+            "alt": "Deux formes, maîtrise totale du terrain"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Caractéristiques techniques",
+        "image": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
+        "rows": [
+          [
+            "Dimensions en position debout",
+            "900 mm × 543 mm × 572 mm (35,4* 21,4*22,5 in)"
+          ],
+          [
+            "Poids (batterie incluse)",
+            "56kg (123.4lbs)"
+          ],
+          [
+            "Plateforme informatique",
+            "NVIDIA Jetson Orin AGX 64GB + RK3588"
+          ],
+          [
+            "Capteurs de perception",
+            "Double LiDAR 3D + quatre caméras fisheye"
+          ],
+          [
+            "Couple maximal des articulations",
+            "165 Nm (121,7 lb·ft)"
+          ],
+          [
+            "Capacité de la batterie",
+            "1000 Wh"
+          ],
+          [
+            "Autonomie",
+            "2 ~ 3 h"
+          ],
+          [
+            "Charge utile en marche continue",
+            "20–30 kg (44–66 lbs)"
+          ],
+          [
+            "Hauteur maximale de marche",
+            "25 cm (9,84 in)"
+          ],
+          [
+            "Capacité en pente",
+            "Montée 45°, descente 45°"
+          ],
+          [
+            "Capacité de démarrage à froid",
+            "Sous –10°C (sous 14°F)"
+          ],
+          [
+            "Indice de protection",
+            "IP67"
+          ],
+          [
+            "Navigation autonome",
+            "Pris en charge"
+          ],
+          [
+            "Suivi autonome",
+            "Pris en charge"
+          ],
+          [
+            "Interaction vocale",
+            "Pris en charge"
+          ]
+        ]
+      }
+    ]
+  },
+  "flashbot-arm": {
+    "title": "FlashBot Arm",
+    "lead": "Robot de service semi-humanoïde à IA incarnée",
+    "image": "https://cdn.pudutech.com/official-website/flashbot_arm/S1-1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/flashbot_arm/S1-1_h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/flashbot_arm/S2-1.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "IA incarnée de nouvelle génération pour les services",
+          "description": "Le FlashBot Arm, développé par Pudu X-Lab, présente une conception innovante combinant des capacités de livraison spécialisées avec une manipulation humanoïde. Intégrant des technologies de pointe d’intelligence incarnée, il dispose de capacités d’exécution de tâches autonomes révolutionnaires et offre des expériences de service intelligent sans précédent.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S2-1.mp4",
+            "alt": "IA incarnée de nouvelle génération pour les services"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "S’adapte à l’environnement, pour des applications polyvalentes",
+          "description": "Navigation fluide\nAppuie sur les boutons d’ascenseur, valide les cartes d’accès et ouvre les portes avec ses deux mains, le tout sans effort et sans aucune modification coûteuse.\nFonctionnement indépendant\nAvec ses mains habiles capables de réaliser des tâches précises, il peut potentiellement gérer un large éventail de responsabilités.\nInteraction conviviale\nL’interaction multimodale reposant sur l’IA permet une communication homme-robot sans effort, pour un engagement et un marketing plus naturels.\nSécurité\nLa détection complète via des capteurs visuels et tactiles, combinée à des algorithmes de régulation de la force adaptatifs, assure une interaction sécurisée entre les humains et les robots.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-1.webp",
+            "alt": "S’adapte à l’environnement, pour des applications polyvalentes"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-2.webp",
+              "alt": "S’adapte à l’environnement, pour des applications polyvalentes"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-3.webp",
+              "alt": "S’adapte à l’environnement, pour des applications polyvalentes"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-4.webp",
+              "alt": "S’adapte à l’environnement, pour des applications polyvalentes"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-5.webp",
+              "alt": "S’adapte à l’environnement, pour des applications polyvalentes"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Fonctionnement autonome",
+          "description": "Prise de décision intelligente\nCapable de reconnaître de façon autonome les environnements, de comprendre les tâches et de les exécuter avec précision.\nBras à 7 degrés de liberté\nDiamètre opérationnel maximal de 2 mètres avec deux bras robotiques qui peuvent être soulevés, capable de gérer une plus large gamme de tâches.\nMains habiles\nÉquipé de mains habiles PUDU DH11, permettant des opérations précises.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S4-1-en.mp4",
+            "alt": "Fonctionnement autonome"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S4-2.webp",
+              "alt": "Fonctionnement autonome"
+            },
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S4-3.mp4",
+              "alt": "Fonctionnement autonome"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Livraison fluide",
+          "description": "VSLAM + Perception omnidirectionnelle\nCartographie 3D pour une navigation précise et l’évitement d’obstacles.\nChâssis suspendu indépendant\nMouvement efficace et fluide pour une efficacité de livraison améliorée.\nCompartiment fermé\nConception spacieuse à double porte répondant aux exigences de sécurité pour la livraison.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S5-1.mp4",
+            "alt": "Livraison fluide"
+          },
+          "gallery": [
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S5-2.mp4",
+              "alt": "Livraison fluide"
+            },
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S5-3.mp4",
+              "alt": "Livraison fluide"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Sûr et fiable",
+          "description": "Le FlashBot Arm est équipé de capteurs haute précision incluant caméras RGBD, LiDAR, caméras panoramiques et une peau sensible à la pression pour une perception dynamique de l’environnement. Grâce à des algorithmes avancés, il assure un contrôle précis de la force et un arrêt immédiat à la rencontre d’obstacles, garantissant une sécurité complète dans les interactions homme-robot.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S6-1.webp",
+            "alt": "Sûr et fiable"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Interaction naturelle",
+          "description": "Voix reposant sur l’IA\nExpressions\nGestes",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S7-1.mp4",
+            "alt": "Interaction naturelle"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S7-3.webp",
+              "alt": "Interaction naturelle"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S7-2.webp",
+              "alt": "Interaction naturelle"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Collaboration de plusieurs robots",
+          "description": "Attribution optimisée des tâches et évitement intelligent dans les environnements encombrés.\nRechargement automatique\nRetourne automatiquement à la station de charge lorsque la batterie est faible, assurant sécurité et commodité.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S8-1.mp4",
+            "alt": "Collaboration de plusieurs robots"
+          },
+          "gallery": [
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S8-2.mp4",
+              "alt": "Collaboration de plusieurs robots"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Conception esthétique",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S9-1.webp",
+            "alt": "Conception esthétique"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S9-2.webp",
+              "alt": "Conception esthétique"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S9-3.webp",
+              "alt": "Conception esthétique"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/official-website/flashbot_arm/S10-1.png",
+        "rows": [
+          [
+            "Dimensions du robot",
+            "539 x 515 x 1 440 mm\n(21,22 x 20,28 x 56,7 po)"
+          ],
+          [
+            "Capacité",
+            "15 kg\n(33,07 livres)"
+          ],
+          [
+            "Durée de rechargement",
+            "4 h"
+          ],
+          [
+            "Durée de fonctionnement",
+            "8 h (sans charge)"
+          ],
+          [
+            "Méthode de cartographie",
+            "VSLAM + SLAM LiDAR"
+          ],
+          [
+            "Largeur minimale de passage",
+            "65 cm\n(25,59 pouces)"
+          ],
+          [
+            "Écran d’affichage",
+            "Écran tactile de 10,1 pouces"
+          ],
+          [
+            "Degrés de liberté du bras et de la main",
+            "Bras : 7\nMain : 6 actifs + 5 passifs"
+          ],
+          [
+            "Portée maximale des deux bras",
+            "1 600 x 2 000 x 1 600 mm\n(63 x 78,7 x 63 pouces)"
+          ]
+        ]
+      }
+    ]
+  },
+  "d7": {
+    "title": "PUDU D7",
+    "lead": "Robot intelligent semi-humanoïde",
+    "image": "https://cdn.pudutech.com/s1_head_pc_0a8d078f49.webp",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "Puissance de calcul à double puce",
+            "icon": "https://cdn.pudutech.com/S2_1_f3410d79dd.svg"
+          },
+          {
+            "title": "Conception biomimétique haute performance",
+            "icon": "https://cdn.pudutech.com/S2_2_56b7665934.svg"
+          },
+          {
+            "title": "Fonctionnement d'une précision millimétrique",
+            "icon": "https://cdn.pudutech.com/S2_3_9db314e450.svg"
+          },
+          {
+            "title": "Châssis omnidirectionnel à double LiDAR",
+            "icon": "https://cdn.pudutech.com/S2_4_4f8444e648.svg"
+          },
+          {
+            "title": "Multiples mesures de sécurité",
+            "icon": "https://cdn.pudutech.com/S2_5_563fa7676b.svg"
+          },
+          {
+            "title": "Fonctionnement continu 24 h/24 et 7 j/7",
+            "icon": "https://cdn.pudutech.com/S2_6_8346eb93b5.svg"
+          },
+          {
+            "title": "Chaîne d'outils de développement de bout en bout",
+            "icon": "https://cdn.pudutech.com/S2_7_0b6db5c520.svg"
+          },
+          {
+            "title": "Évolution continue des modèles",
+            "icon": "https://cdn.pudutech.com/S2_8_64eb87a306.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Conçu pour le monde réel, évoluant avec les modèles",
+          "description": "Propulsé par le modèle fondamental incarné PuduFM, enrichi par les connaissances de 16 secteurs à travers le monde. Conçu sur une plateforme à double puce, le PUDU D7 apprend et évolue en continu grâce à des tâches concrètes.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S3_2ab36a93de.webp",
+            "alt": "Conçu pour le monde réel, évoluant avec les modèles"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Puissance de calcul à double puce, performances fiables",
+          "description": "La plateforme à double puce NVIDIA Jetson Orin + RK 3588* offre une puissance de calcul élevée pour un fonctionnement stable et continu.\n*Prend en charge des mises à niveau personnalisées vers des puces aux spécifications supérieures.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_1_29263b59d1.webp",
+            "alt": "Puissance de calcul à double puce, performances fiables"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Interaction naturelle, réponse rapide",
+          "description": "Prend en charge les conversations vocales par IA, comprend avec précision l'intention de l'utilisateur et exécute rigoureusement les tâches.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_2_EN_b6742b09b9.webp",
+            "alt": "Interaction naturelle, réponse rapide"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Corps biomimétique, productivité fiable",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Corps biomimétique, fonctionnement sur toute l'amplitude",
+          "description": "Bras humanoïdes à 7 DDL avec une portée de 80 cm par bras, une portée verticale de 0 à 2 m et jusqu'à 20 kg de charge utile totale. Une taille rotative à 180° permet un fonctionnement multidirectionnel.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_1_cf5a450284.webp",
+            "alt": "Corps biomimétique, fonctionnement sur toute l'amplitude"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Détection tactile, contrôle précis",
+          "description": "Des capteurs tactiles de haute précision détectent la position de contact et la force en temps réel. Une répétabilité millimétrique permet une manipulation précise.\n*Les effecteurs terminaux optionnels incluent des préhenseurs et des mains dextres. La configuration réelle des capteurs peut varier.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_2_4baf906948.webp",
+            "alt": "Détection tactile, contrôle précis"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Recharge flexible, autonomie prolongée",
+          "description": "La conception à double batterie offre jusqu'à 4 heures d'autonomie, avec remplacement à chaud, recharge en cours de fonctionnement et échange automatique de batterie pour un fonctionnement 24 h/24 et 7 j/7.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_3_f948f1242a.webp",
+            "alt": "Recharge flexible, autonomie prolongée"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Arrêt d'urgence multicanal, coupure instantanée",
+          "description": "Des arrêts d'urgence indépendants via des boutons matériels, des commandes logicielles et des signaux externes permettent une coupure immédiate du couple.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_4_d2da918c28.webp",
+            "alt": "Arrêt d'urgence multicanal, coupure instantanée"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Perception globale, collaboration sécurisée",
+          "description": "Les LiDAR avant et arrière, combinés à des capteurs visuels, tactiles et auditifs, permettent une navigation précise et un évitement d'obstacles en temps réel dans des environnements complexes. La commande d'articulation souple à l'échelle de la milliseconde renforce la sécurité lors de la collaboration homme-robot.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_d61d030cc6.webp",
+            "alt": "Perception globale, collaboration sécurisée"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Châssis omnidirectionnel 360°, mobilité agile",
+          "description": "Châssis omnidirectionnel 360°, franchit des passages de 70 cm de large et des pentes de 8° à pleine charge, avec une vitesse de pointe allant jusqu'à 2 m/s.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_1_2ad95dadbc.webp",
+            "alt": "Châssis omnidirectionnel 360°, mobilité agile"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/S7_2_c458f8b9e5.webp",
+              "alt": "Châssis omnidirectionnel 360°, mobilité agile"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Écosystème ouvert, fonctionnalités extensibles",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S8_ca9963f011.mp4",
+            "alt": "Écosystème ouvert, fonctionnalités extensibles"
+          },
+          "bullets": [
+            "Plateforme de développement polyvalente: Fournit des kits de développement logiciel (SDK) et des API, prend en charge l'extension de périphériques et de matériel, et couvre le contrôle des mouvements, la perception de l'environnement, la manipulation ainsi que l'interaction homme-robot. Permet un développement matériel-logiciel intégré et la création rapide d'applications personnalisées."
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Chaîne d'outils de développement de bout en bout",
+          "description": "Une chaîne d'outils tout-en-un couvrant la collecte de données, le contrôle qualité et le nettoyage, l'entraînement et l'évaluation de modèles, la quantification, la compilation et le déploiement, permettant un flux de travail en boucle fermée « données → modèle → robot » avec les données propres aux clients.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_EN_0ce9fcd57b.webp",
+            "alt": "Chaîne d'outils de développement de bout en bout"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Design raffiné, intégration fluide",
+          "description": "Une forme pratique et stable s'allie à des contours arrondis d'inspiration technologique pour créer un partenaire robotique professionnel et convivial, qui s'intègre naturellement dans divers environnements."
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Commerce de détail",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_1_0a8828a3c5.webp",
+            "alt": "Commerce de détail"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Industrie / Logistique",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_2_b7c6680a7a.webp",
+            "alt": "Industrie / Logistique"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Services commerciaux",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_3_9da00d5093.webp",
+            "alt": "Services commerciaux"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/S12_906d45ef10.png",
+        "rows": [
+          [
+            "Hauteur",
+            "68,9 po (175 cm)"
+          ],
+          [
+            "Poids",
+            "308,6 lb (140 kg)"
+          ],
+          [
+            "Portée d'un seul bras",
+            "31,5 po (80 cm)"
+          ],
+          [
+            "Charge utile maximale",
+            "44,1 lb（20 kg）"
+          ],
+          [
+            "Autonomie de fonctionnement",
+            "≥ 4 h (Prend en charge la recharge en cours de fonctionnement)"
+          ],
+          [
+            "Mode de déplacement",
+            "Châssis omnidirectionnel 360°"
+          ],
+          [
+            "Vitesse maximale",
+            "6,56 ft/s（2 m/s）"
+          ],
+          [
+            "DDL (degrés de liberté) *hors effecteurs terminaux",
+            "23"
+          ],
+          [
+            "Puissance de calcul",
+            "275 TOPS"
+          ],
+          [
+            "Effecteurs terminaux",
+            "En option : pince / main robotique dextre"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "1. Certaines fonctionnalités ne sont pas encore disponibles pour les clients ; veuillez vous référer à la documentation produit la plus récente",
+          "2. Le produit fait l'objet d'améliorations continues. La version livrée peut différer légèrement des supports promotionnels. Veuillez confirmer les détails auprès de votre représentant commercial",
+          "3. Toutes les données de performance sont basées sur des tests en laboratoire. Les résultats réels peuvent varier selon l'environnement.",
+          "4. Les mains peuvent être équipées en option de pinces, de mains robotiques dextres ou d’autres effecteurs terminaux. La configuration réelle des capteurs peut varier."
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/S1_banner_D7_h5_e4401e6302.webp"
+  },
+  "kettybot-pro": {
+    "title": "KettyBot Pro",
+    "lead": "Robot de livraison & réception avec écran publicitaire",
+    "image": "https://cdn.pudutech.com/head_pc_206bd3a0ba.webp",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "Mobilité supérieure",
+            "icon": "https://cdn.pudutech.com/1_23a4f8af41.svg"
+          },
+          {
+            "title": "Publicité personnalisée",
+            "icon": "https://cdn.pudutech.com/2_a9c1105602.svg"
+          },
+          {
+            "title": "Attraction client",
+            "icon": "https://cdn.pudutech.com/3_e09238dd62.svg"
+          },
+          {
+            "title": "Accueil & Accompagnement",
+            "icon": "https://cdn.pudutech.com/4_b1f822c0ce.svg"
+          },
+          {
+            "title": "Stabilité renforcée",
+            "icon": "https://cdn.pudutech.com/5_0253a9c28c.svg"
+          },
+          {
+            "title": "Modes de livraison multiples",
+            "icon": "https://cdn.pudutech.com/6_0d80c8a958.svg"
+          },
+          {
+            "title": "Recharge automatique",
+            "icon": "https://cdn.pudutech.com/7_7187cd8515.svg"
+          },
+          {
+            "title": "Détection intelligente des plateaux",
+            "icon": "https://cdn.pudutech.com/8_f6c0057466.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Détection intelligente des plateaux",
+          "description": "KettyBot Pro, avec objectifs fisheye 360° et détection intelligente des plateaux, détecte automatiquement la charge pour améliorer l'efficacité de livraison et la satisfaction client.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/F1_2_102bb56129.webp",
+            "alt": "Détection intelligente des plateaux"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Design compact pour une agilité accrue",
+          "description": "KettyBot Pro poursuit le design minimaliste de Pudu Technology. Sa taille compacte et son corps en forme de C incliné permettent au robot de passer dans un espace de seulement 51cm, idéal pour les environnements complexes et encombrés.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/52cm_pc_e4f129008d.webp",
+            "alt": "Design compact pour une agilité accrue"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Expert marketing sur roues",
+          "description": "L'écran publicitaire centré s'adapte parfaitement à l'angle de vue du client. Il affiche des supports promotionnels personnalisés pour un impact marketing optimal.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_697dc787a1.png",
+            "alt": "Expert marketing sur roues"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/2_8b3c4770e7.png",
+              "alt": "Expert marketing sur roues"
+            },
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/_cbb5274c57.mp4",
+              "alt": "Expert marketing sur roues"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/3_9054177929.png",
+              "alt": "Expert marketing sur roues"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Une nouvelle façon d’attirer les clients",
+          "description": "KettyBot Pro accueille et interagit intelligemment avec les clients via son écran. Ce KettyBot Pro mignon et intelligent attire plus l’attention que les méthodes traditionnelles !",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/attract_en_ae71822926.mp4",
+            "alt": "Une nouvelle façon d’attirer les clients"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Personnalisation pour les clients",
+          "description": "La plateforme ouverte PUDU permet de personnaliser les expressions, la voix et le contenu de KettyBot Pro, pour une utilisation facile et un service différencié.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_custom_exp_dda697d2be.mp4",
+            "alt": "Personnalisation pour les clients"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Votre hôte dédié",
+          "description": "Le capot arrière amovible [1] de KettyBot Pro présente un design minimaliste, épuré et compact. Grâce à la planification autonome du trajet, KettyBot Pro guide les clients à leur table par le meilleur chemin, améliorant l’expérience client et réduisant la charge des serveurs.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/side_yellow_6cd0b0d715.png",
+            "alt": "Votre hôte dédié"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Deux formes pour plus de polyvalence",
+          "description": "Changement instantané entre plateaux amovibles et capot arrière [1].",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/rear_yellow_7388a82e8c.png",
+            "alt": "Deux formes pour plus de polyvalence"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/tray_yellow_ba5572b07a.png",
+              "alt": "Deux formes pour plus de polyvalence"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Livraison multi-tables",
+          "description": "Plusieurs tables servies en un trajet grâce au positionnement précis et à l’optimisation du parcours. Faites plus avec moins !",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_in1_5e6bd85f02.mp4",
+            "alt": "Livraison multi-tables"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Mode croisière",
+          "description": "KettyBot Pro peut circuler dans des zones spécifiques pour offrir snacks et boissons gratuits, tout en diffusant services et promotions.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_6b8c9d04f2.mp4",
+            "alt": "Mode croisière"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Planification de navigation automatique",
+          "description": "La navigation double laser & visuelle détecte mieux les obstacles, rendant le robot plus sûr.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/autonp_pc_35f2802dd2.webp",
+            "alt": "Planification de navigation automatique"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Coopération multi-robots pour plus d’efficacité",
+          "description": "Grâce au PUDU Scheduler, KettyBot Pro communique directement avec tout robot du même réseau.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_pc_cooperation_en_90da167e58.mp4",
+            "alt": "Coopération multi-robots pour plus d’efficacité"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Fonction de recharge automatique impressionnante pour un service continu",
+          "description": "KettyBot Pro émet une alerte vocale et une notification UI quand la batterie est faible et retourne à la station d’accueil [2].",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_reenergy1_2fabda038d.mp4",
+            "alt": "Fonction de recharge automatique impressionnante pour un service continu"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Diverses couleurs disponibles",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/white_d25da99db1.webp",
+            "alt": "Diverses couleurs disponibles"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/black_9c8e19971a.webp",
+              "alt": "Diverses couleurs disponibles"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/yellow_e35e0d9b71.webp",
+              "alt": "Diverses couleurs disponibles"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Accessoire",
+          "description": "Offrez plus de possibilités aux robots avec des accessoires variés"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Aperçu du produit",
+        "image": "https://cdn.pudutech.com/parameters_robot_29cc804e62.png",
+        "rows": [
+          [
+            "Dimensions de la machine",
+            "43,5*45*112 cm\n(17,13*17,72*44,09 pouces)"
+          ],
+          [
+            "Poids de la machine",
+            "38 kg\n(83,78 livres)"
+          ],
+          [
+            "Capacité de charge",
+            "10 kg/layer\n(22,05 livres/niveau)"
+          ],
+          [
+            "Autonomie",
+            "9 h\n(fonctionnement à vide)"
+          ],
+          [
+            "Vitesse de croisière",
+            "Max 1,2 m/s\n(Max 3,94 ft/s)"
+          ],
+          [
+            "Temps de charge",
+            "3.5 h"
+          ],
+          [
+            "Dégagement",
+            "≥52 cm\n(≥20,47 pouces)\n(dans certaines situations)"
+          ],
+          [
+            "Taille de l’écran publicitaire",
+            "18,5″"
+          ],
+          [
+            "Taille du plateau",
+            "35,20*34,01 cm\n(13,86*13,39 pouces)"
+          ],
+          [
+            "Hauteur du plateau",
+            "24,79 cm / 25,30 cm / 22,30 cm\n(9,76 pouces / 9,96 pouces / 8,78 pouces)"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "Remarque :",
+          "* Dans certaines situations, le robot peut passer dans des allées de seulement 52cm.",
+          "1. Le capot arrière doit être acheté séparément.",
+          "2. La station d’accueil doit être achetée séparément."
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/head_h5_3220d6f982.webp",
+    "video": "https://cdn.pudutech.com/_ab613de8dc.mp4"
+  },
+  "bellabot": {
+    "title": "BellaBot",
+    "lead": "Robot de livraison haut de gamme",
+    "image": "https://cdn.pudutech.com/head_pc_693fc26cca.webp",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "BellaBot, un robot de livraison biomimétique",
+          "description": "BellaBot reprend les capacités de livraison de la génération précédente et y ajoute une silhouette féline et des interactions multimodales.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_en_d89a8df7b2.mp4",
+            "alt": "BellaBot, un robot de livraison biomimétique"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Deux modes de localisation SLAM",
+          "description": "Les modes SLAM visuel et LiDAR assurent la localisation et la navigation dans différents types d’espaces."
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "SLAM visuel",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/slam_81edd07844.mp4",
+            "alt": "SLAM visuel"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "SLAM LiDAR",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/slam_22da3e581a.mp4",
+            "alt": "SLAM LiDAR"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Évitement omnidirectionnel des obstacles en 3D",
+          "description": "Trois caméras RGBD, un LiDAR et un châssis modulaire permettent au robot de détecter les obstacles bas ou en surplomb, de s’arrêter et de poursuivre sa trajectoire.",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/3_D_2db4d70722.mp4",
+            "alt": "Évitement omnidirectionnel des obstacles en 3D"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Interaction multimodale",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Signaux lumineux",
+          "description": "Les signaux lumineux changent selon l’état du robot.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_f245218cdb.webp",
+            "alt": "Signaux lumineux"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Retour tactile",
+          "description": "Le système tactile diversifie les réponses de BellaBot aux interactions.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_699f719ac5.webp",
+            "alt": "Retour tactile"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Expressions intelligentes",
+          "description": "Des dizaines d’expressions originales animent le visage félin affiché à l’écran.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_1f7ef83e10.webp",
+            "alt": "Expressions intelligentes"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Détection infrarouge des plateaux",
+          "description": "Les modules à démontage rapide et les capteurs infrarouges permettent de détecter la présence d’articles sur les plateaux.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_d939cf225e.png",
+            "alt": "Détection infrarouge des plateaux"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Batterie interchangeable",
+          "description": "Le remplacement rapide de la batterie permet une utilisation continue.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_85c30d5acd.png",
+            "alt": "Batterie interchangeable"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Perception RGBD",
+          "description": "Trois caméras RGBD détectent les obstacles en 3D et permettent au robot de s’arrêter en aussi peu que 0,5 seconde.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/rgb_aaec744ea4.png",
+            "alt": "Perception RGBD"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Suspension indépendante de type automobile",
+          "description": "La suspension à amortissement variable s’adapte au revêtement et aux conditions de déplacement pour stabiliser la livraison.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_abcb3c65b2.png",
+            "alt": "Suspension indépendante de type automobile"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Appel à distance et gestion flexible",
+          "description": "Le robot peut être appelé depuis Pudu Link, un bouton d’appel ou une montre 4G."
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Application Pudu Link",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/pdlink_en_6ca59d8ff3.webp",
+            "alt": "Application Pudu Link"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Bouton d’appel",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_e9234875d2.webp",
+            "alt": "Bouton d’appel"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Montre 4G",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/4gwatch_en_750dae7933.webp",
+            "alt": "Montre 4G"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Gestion des robots avec Pudu Link",
+          "description": "L’application permet d’appeler, de surveiller et de configurer les robots, ainsi que de consulter les données d’exploitation.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_pudulink_cb0ddb05b2.webp",
+            "alt": "Gestion des robots avec Pudu Link"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Conception biomimétique",
+          "description": "La hauteur, les courbes de la carrosserie et l’inclinaison de l’écran contribuent à la silhouette féline.",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_b2dded868b.webp",
+            "alt": "Conception biomimétique"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/2_8990c758ef.webp",
+              "alt": "Conception biomimétique"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/3_abe4706be2.webp",
+              "alt": "Conception biomimétique"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Accessoires",
+          "description": "Les accessoires permettent d’adapter le robot aux besoins du site."
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Présentation du produit",
+        "image": "https://cdn.pudutech.com/parameters_robot_6f725d9adf.png",
+        "rows": [
+          [
+            "Dimensions du robot",
+            "56.5*53.7*129 cm\n(22.24*21.14*50.79 po)"
+          ],
+          [
+            "Matériaux",
+            "ABS et alliage d’aluminium de qualité aéronautique"
+          ],
+          [
+            "Autonomie",
+            "13 h (sans charge)"
+          ],
+          [
+            "Charge utile",
+            "40 kg max., 10 kg par plateau\n(88,18 lb max., 22,05 lb par plateau)"
+          ],
+          [
+            "Dimensions du plateau",
+            "41.00*50.01 cm\n(16.14*19.69 po)"
+          ],
+          [
+            "Poids du robot",
+            "55 kg\n(121.25 lb)"
+          ],
+          [
+            "Temps de recharge",
+            "4.5 H"
+          ],
+          [
+            "Paramètres de sécurité",
+            "Vitesse réglable de 0,5 à 1,2 m/s (1,64 à 3,94 pi/s)\nPente maximale de 5°"
+          ],
+          [
+            "Modes de localisation",
+            "Localisation par marqueurs : hauteur maximale de 8 m avec code en hauteur en option\nLocalisation laser : sans marqueur ni limite de hauteur"
+          ],
+          [
+            "Hauteur des plateaux",
+            "23.01 cm/19.99 cm/19.99 cm/18.01 cm\n(9.06 po/7.87 po/7.87 po/7.09 po)"
+          ]
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/head_h5_94500f41b5.webp"
+  },
+  "tomo-s-series": {
+    "title": "PUDU TOMO S Series",
+    "lead": "Tondeuse robotisée à affûtage automatique",
+    "image": "https://www.puduhome.com/cdn/shop/files/pudu_tomo_s_series_robot_mower_v16.jpg",
+    "mobileImage": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-robot-lawn-mower-zm.jpg",
+    "video": "https://www.puduhome.com/cdn/shop/videos/c/vp/fbcf09e52509422b83d816387656166a/fbcf09e52509422b83d816387656166a.HD-1080p-7.2Mbps-99859090.mp4",
+    "notice": "Disponibilité prévue au début de 2027",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Affûtage automatique des lames SharpLoop™",
+          "description": "TOMO affûte ses lames rotatives au besoin à la station de recharge pour maintenir la qualité de coupe au fil du temps.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-rotary-blades-after-3-years-v2.png",
+            "alt": "Affûtage automatique des lames SharpLoop™"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Système de soulèvement, de coupe et d’éjection",
+          "description": "Deux moteurs de 636 W entraînent les lames à haut pouvoir de soulèvement jusqu’à 6 000 tr/min. Le plateau soulève l’herbe couchée et le canal d’éjection réduit les risques d’obstruction dans l’herbe dense ou humide.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-handles-dense-overgrown-grass-01-v2.png",
+            "alt": "Système de soulèvement, de coupe et d’éjection"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Coupe au ras des bordures",
+          "description": "Le pare-chocs latéral, la détection latérale et le plateau de coupe déporté aident la tondeuse à couper au plus près des bordures.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-zero-edge-cutting-01-v2.png",
+            "alt": "Coupe au ras des bordures"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Demi-tour sur place à 180° avec les roues arrière",
+          "description": "La direction arrière permet de faire demi-tour en une seule manœuvre dans les espaces étroits, ce qui limite les déplacements répétés et les dommages au gazon.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-180-degree-rear-wheel-zero-turn-v2.png",
+            "alt": "Demi-tour sur place à 180° avec les roues arrière"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Retour à la station par le périmètre",
+          "description": "Au retour, la tondeuse suit le périmètre pour éviter de laisser des traces de roues au milieu de la pelouse.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-border-return-path-v2.png",
+            "alt": "Retour à la station par le périmètre"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Transmission intégrale tout-terrain",
+          "description": "Quatre moteurs indépendants à couple élevé assurent la traction sur des pentes jusqu’à 45°. Le plateau flottant suit le relief, tandis que la suspension indépendante franchit des obstacles jusqu’à 6 cm.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-climbs-slopes-up-to-45-degrees-v2.png",
+            "alt": "Transmission intégrale tout-terrain"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Cartographie automatique en une touche",
+          "description": "Lors du premier passage, la tondeuse repère les zones de tonte et les limites, puis planifie son parcours sans câble périphérique.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-triple-sense-navigation-v2.png",
+            "alt": "Cartographie automatique en une touche"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Navigation de précision à triple détection",
+          "description": "Le double LiDAR mesure les distances près des arbres et en faible lumière. La vision par IA reconnaît les obstacles et les limites du gazon. Le RTK réseau offre un positionnement centimétrique sans station de référence locale.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-dual-lidar-v2.png",
+            "alt": "Navigation de précision à triple détection"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Recharge rapide et protection de la batterie",
+          "description": "PUDU indique une capacité maximale de 15 Ah et une puissance de recharge maximale de 315 W. La recharge s’adapte à la température et intègre une protection de la batterie.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-charging-fast.png",
+            "alt": "Recharge rapide et protection de la batterie"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Gestion de la tonte dans l’application",
+          "description": "L’application planifie la tonte selon la météo, reprend les zones manquées et permet de régler les zones, la hauteur de coupe, les modes et les angles de tonte.",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-ai-mowing-planner-v2.png",
+            "alt": "Gestion de la tonte dans l’application"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "Caractéristiques techniques",
+        "image": "https://www.puduhome.com/cdn/shop/files/pudu_tomo_s_series_social_share.jpg?v=1793606156",
+        "rows": [
+          [
+            "Surface selon le modèle",
+            "1 500 à 5 000 m²"
+          ],
+          [
+            "Puissance des moteurs de lame",
+            "2 × 636 W"
+          ],
+          [
+            "Vitesse de rotation des lames",
+            "Jusqu’à 6 000 tr/min"
+          ],
+          [
+            "Pente maximale",
+            "45°"
+          ],
+          [
+            "Franchissement d’obstacles",
+            "Jusqu’à 6 cm"
+          ],
+          [
+            "Capacité de la batterie",
+            "Jusqu’à 15 Ah"
+          ],
+          [
+            "Puissance de recharge",
+            "Jusqu’à 315 W"
+          ]
+        ]
+      }
+    ]
   }
 }

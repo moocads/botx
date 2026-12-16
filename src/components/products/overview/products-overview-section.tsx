@@ -54,6 +54,17 @@ const PRODUCTS: ProductOverview[] = [
   { id: "bg1Pro", image: "https://cdn.pudutech.com/nav_product_BG_1_Pro_1_b196fdb002.png", href: "/products/pudu-bg1-series" },
   { id: "cc1", image: "https://cdn.pudutech.com/C7_puducc1_1f5b17c79f.png", href: "/products/cc1" },
   { id: "cc1Pro", image: "https://cdn.pudutech.com/nav_product_cc1_Pro_7de75f36ae.png", href: "/products/cc1-pro" },
+  { id: "d9", image: "https://cdn.pudutech.com/pudu_d9_product_portrait_2026_11_31013b3c2e.png", href: "/products/d9" },
+  { id: "bellaBotPro", image: "https://cdn.pudutech.com/nav_product_bella_pro_816bfa936e.png", href: "/products/bellabot-pro" },
+  { id: "puduBot2", image: "https://cdn.pudutech.com/nav_product_pudubot2_478d35cdae.png", href: "/products/pudubot2" },
+  { id: "flashBotMax", image: "https://cdn.pudutech.com/nav_flashbot_new_e3c621b5fd.png", href: "/products/flashbot-max" },
+  { id: "cc1ProDisc", image: "https://cdn.pudutech.com/nav_product_CC_1_Pro_Disc_cv_e30ac678dd.png", href: "/products/cc1-pro-disc" },
+  { id: "d5W", image: "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png", href: "/products/d5-w" },
+  { id: "flashBotArm", image: "https://cdn.pudutech.com/nav_product_flashbot_arm_58961abf05.png", href: "/products/flashbot-arm" },
+  { id: "d7", image: "https://cdn.pudutech.com/PUDU_D7_712b72b688.webp", href: "/products/d7" },
+  { id: "kettyBotPro", image: "https://cdn.pudutech.com/nav_product_kettybotpro_64d5202d1a.png", href: "/products/kettybot-pro" },
+  { id: "bellaBot", image: "https://cdn.pudutech.com/nav_product_bellabot_f807eb57b5.png", href: "/products/bellabot" },
+  { id: "tomoSSeries", image: "https://www.puduhome.com/cdn/shop/files/pudu_tomo_s_series_social_share.jpg?v=1793606156", href: "/products/tomo-s-series" },
 ];
 
 export async function ProductsOverviewSection({ locale }: { locale: Locale }) {

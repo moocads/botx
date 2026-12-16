@@ -4886,5 +4886,2828 @@
         ]
       }
     ]
+  },
+  "d9": {
+    "title": "PUDU D9",
+    "lead": "全尺寸双足人形机器人",
+    "image": "https://cdn.pudutech.com/official-website/d9/section1_bg.webp",
+    "video": "https://cdn.pudutech.com/official-website/d9/section2_bg.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全尺寸人形设计",
+          "description": "D9 采用接近成年人的身体比例，并将精确感知与双足移动能力相结合。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/d9/section3_front_en.webp",
+            "alt": "全尺寸人形设计"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/d9/section3_back_en.webp",
+              "alt": "全尺寸人形设计"
+            }
+          ],
+          "stats": [
+            {
+              "value": "Height",
+              "label": "身高"
+            },
+            {
+              "value": "Weight",
+              "label": "重量"
+            },
+            {
+              "value": "Independent Degree of Freedom",
+              "label": "独立自由度"
+            },
+            {
+              "value": "Maximum Joint Torque",
+              "label": "最大关节扭矩"
+            },
+            {
+              "value": "Maximum Payload（Test Environment）",
+              "label": "最大载重（测试环境）"
+            },
+            {
+              "value": "Maximum Walking Speed",
+              "label": "最高步行速度"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "高精度末端执行器",
+          "description": "PUDU DH11 灵巧手具有 11 个自由度，支持精细操作。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/d9/section4_back_hand.webp",
+            "alt": "高精度末端执行器"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/d9/section4_front_hand.webp",
+              "alt": "高精度末端执行器"
+            }
+          ],
+          "stats": [
+            {
+              "value": "Weight",
+              "label": "重量"
+            },
+            {
+              "value": "Tactile Sensing Areas",
+              "label": "触觉感应区域"
+            },
+            {
+              "value": "Tactile Sensor Pixel",
+              "label": "触觉传感像素"
+            },
+            {
+              "value": "Degrees of Freedom",
+              "label": "自由度"
+            },
+            {
+              "value": "Maximum Palm Finger Grip",
+              "label": "最大掌侧抓握力"
+            },
+            {
+              "value": "Maximum Lifting Load",
+              "label": "最大提举重量"
+            },
+            {
+              "value": "Palm Finger Bend Speed",
+              "label": "手指弯曲速度"
+            },
+            {
+              "value": "Thumb Bend Speed",
+              "label": "拇指弯曲速度"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "持续演进的具身智能",
+          "description": "PUDU 正持续开发 D9，以支持商业应用。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/d9/section6_1.webp",
+            "alt": "持续演进的具身智能"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/d9/section6_2.webp",
+              "alt": "持续演进的具身智能"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/d9/section6_3.webp",
+              "alt": "持续演进的具身智能"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/official-website/d9/d9.webp",
+        "rows": [
+          [
+            "身高",
+            "170 cm (66.93 英寸)"
+          ],
+          [
+            "重量",
+            "65 kg (143.30 磅)"
+          ],
+          [
+            "腿长",
+            "大腿 325 mm (12.80 英寸)\n小腿 383 mm (15.08 英寸)"
+          ],
+          [
+            "臂长",
+            "手臂 580 mm (22.83 英寸)\n手掌 220 mm (8.66 英寸)"
+          ],
+          [
+            "自由度",
+            "总自由度 42\n单腿自由度 6\n单臂自由度 7"
+          ],
+          [
+            "PUDU DH11 灵巧手",
+            "12 个触觉感应区\n主动自由度 6\n被动自由度 5"
+          ],
+          [
+            "最大关节扭矩",
+            "352 N·m"
+          ],
+          [
+            "最大载重",
+            "20 kg (44.09 磅)\n单臂 10 kg (22.05 磅)\n(测试环境)"
+          ],
+          [
+            "传感器",
+            "RGB\nRGBD\nTactile sensors\nIMU"
+          ],
+          [
+            "算力",
+            "275 TOPS"
+          ],
+          [
+            "电池",
+            "15 Ah (0.72 kWh)"
+          ],
+          [
+            "扬声器",
+            "立体声"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "演示中展示的部分功能仍在开发中。实际提供的功能和规格以销售协议为准。",
+          "PUDU 持续更新产品，实际交付版本可能与宣传资料有所不同。"
+        ]
+      }
+    ]
+  },
+  "bellabot-pro": {
+    "title": "BellaBot Pro",
+    "lead": "顶级送餐与广告机器人",
+    "image": "https://cdn.pudutech.com/official-website/bellabotpro/S1_1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/bellabotpro/S1_1_h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/bellabotpro/intro_cn.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "移动营销大使",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_1.webp",
+            "alt": "移动营销大使"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_2.webp",
+              "alt": "移动营销大使"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_3.webp",
+              "alt": "移动营销大使"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_4.png",
+              "alt": "移动营销大使"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_5.webp",
+              "alt": "移动营销大使"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_6.webp",
+              "alt": "移动营销大使"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S3_7.webp",
+              "alt": "移动营销大使"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "精通各种配送模式",
+          "description": "送餐模式\n回收模式\n巡航模式\n引导模式\n生日模式",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_1.svg",
+            "alt": "精通各种配送模式"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_2.svg",
+              "alt": "精通各种配送模式"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_3.svg",
+              "alt": "精通各种配送模式"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_4.svg",
+              "alt": "精通各种配送模式"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S4_5.svg",
+              "alt": "精通各种配送模式"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全新层次的餐点取餐体验",
+          "description": "餐点辨识与播报\n整合餐点辨识技术使 BellaBot Pro 不仅能够宣布餐点名称，还能提供烹饪方法和食用方式等有价值的信息，以丰富的信息增强用餐者的体验。(功能开发中，即将推出)\n清晰引导，精准取餐\n托盘灯和环境照明的整合为取餐提供清晰的提示，确保您能精准取回专属的托盘。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S5_1.mp4",
+            "alt": "全新层次的餐点取餐体验"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S5_2.webp",
+              "alt": "全新层次的餐点取餐体验"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S5_3.webp",
+              "alt": "全新层次的餐点取餐体验"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "VSLAM+ 技术实现大型场所的 快速部署",
+          "description": "VSLAM+ 技术实现大型场所的\n快速部署",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S6_1.webp",
+            "alt": "VSLAM+ 技术实现大型场所的 快速部署"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全方位感知安全 - 障碍物侦测，行程完美",
+          "description": "革命性的环境感知解决方案，配备 2 个前向摄影机、3 个 RGBD 感应器和 1 个雷达，实现前端底盘全方位侦测覆盖。\n遇到障碍物时会自动停止，并在前进时轻松导航。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S7_1.webp",
+            "alt": "全方位感知安全 - 障碍物侦测，行程完美"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "体验升级：全新的送餐体验",
+          "description": "65 厘米灵活性 - 在最狭窄的空间中轻松操控\n在与大型送餐机器人相同尺寸下，提供最顺畅的移动能力，轻松穿梭于复杂的餐厅环境。\n稳定配送 - 稳定性升级，适应各种场景\n全新升级的车辆级底盘和运动控制演算法增强了配送稳定性，使其适合在多种场景中配送各类物品。\n行人穿越警示 - 每个转弯处皆有投射安全\nBellaBot Pro 具备自主安全意识，在交叉路口附近投射地面图案以提醒行人，确保盲点安全。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S8_1.mp4",
+            "alt": "体验升级：全新的送餐体验"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S8_2.webp",
+              "alt": "体验升级：全新的送餐体验"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S8_3.webp",
+              "alt": "体验升级：全新的送餐体验"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多模态互动体验，带来愉悦相遇",
+          "description": "问候互动\n灯光互动\n耳部触控互动\n语音互动\n背部触控互动",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_1.webp",
+            "alt": "多模态互动体验，带来愉悦相遇"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_2.webp",
+              "alt": "多模态互动体验，带来愉悦相遇"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_3.webp",
+              "alt": "多模态互动体验，带来愉悦相遇"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_4.webp",
+              "alt": "多模态互动体验，带来愉悦相遇"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S9_5.webp",
+              "alt": "多模态互动体验，带来愉悦相遇"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "美学设计",
+          "description": "Bellabot Pro 是一款灵感源自猫咪的服务型机器人，具有独特的猫耳设计语言，增添了趣味性和友善感。透过前置摄影机与猫耳设计的结合，延续了仿生设计产品的功能意义与美学美感，为用户呈现自然友善的人机互动体验。透过多面设计将广告荧幕整合至机身，有效减少荧幕保护盖的光线反射损失，大幅提升荧幕可读性，并展示各类商业信息。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S10_1.webp",
+            "alt": "美学设计"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S10_2.webp",
+              "alt": "美学设计"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S10_3.webp",
+              "alt": "美学设计"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "释放物联网力量",
+          "description": "自主通行闸门\n普渡呼叫器通讯\n4G 普渡手表通讯\nPudu Link 管理",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/bellabotpro/S11_1.webp",
+            "alt": "释放物联网力量"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S11_2.webp",
+              "alt": "释放物联网力量"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S11_3.webp",
+              "alt": "释放物联网力量"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/bellabotpro/S11_4_en.webp",
+              "alt": "释放物联网力量"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/official-website/bellabotpro/S13_1.png",
+        "rows": [
+          [
+            "机器尺寸",
+            "57 × 55 × 129 厘米\n(22.44 x 21.65 x 50.79 英寸)"
+          ],
+          [
+            "机器重量",
+            "55 公斤\n(121.25 磅)"
+          ],
+          [
+            "最大载重",
+            "40 公斤 (10 公斤/托盘)\n88.18 磅 (22.05 磅/层)"
+          ],
+          [
+            "托盘尺寸",
+            "410 × 500 毫米\n(16.14 x 19.69 英寸)"
+          ],
+          [
+            "充电时间",
+            "4.5 小时"
+          ],
+          [
+            "运行时间",
+            "11 小时 (无负载)"
+          ],
+          [
+            "巡航速度",
+            "0.2-1.2 米/秒\n0.66-3.94 英呎/秒 (可调整)"
+          ],
+          [
+            "荧幕",
+            "10.1 吋 LCD 荧幕和 18.5 吋 LCD 荧幕"
+          ],
+          [
+            "导航方式",
+            "VSLAM+标记点+雷达 SLAM"
+          ],
+          [
+            "通道宽度",
+            "65 厘米\n(25.59 英寸)"
+          ]
+        ]
+      },
+      {
+        "kind": "specifications",
+        "title": "BellaBot Pro 与 BellaBot 对比",
+        "image": "https://cdn.pudutech.com/official-website/bellabotpro/S13_1.png",
+        "rows": [
+          [
+            "颜色",
+            "白色或黑色 / 白色"
+          ],
+          [
+            "尺寸",
+            "570 × 550 × 1,290 mm / 565 × 537 × 1,290 mm"
+          ],
+          [
+            "重量",
+            "55 kg / 55 kg"
+          ],
+          [
+            "电池容量",
+            "25.6 Ah / 25.6 Ah"
+          ],
+          [
+            "充电时间",
+            "4.5 小时 / 4.5 小时"
+          ],
+          [
+            "续航（空载）",
+            "11 小时 / 13 小时"
+          ],
+          [
+            "载重",
+            "均为 40 kg，每层 10 kg"
+          ],
+          [
+            "通行宽度",
+            "65 cm / 70 cm"
+          ],
+          [
+            "巡航速度",
+            "均为 0.2–1.2 m/s"
+          ]
+        ],
+        "description": "参数顺序为 BellaBot Pro、BellaBot。"
+      }
+    ]
+  },
+  "pudubot2": {
+    "title": "PuduBot 2",
+    "lead": "通用配送机器人",
+    "image": "https://cdn.pudutech.com/s1_c915d3b0c9.webp",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PuduBot，畅销商用服务机器人",
+          "description": "PuduBot 2 是普渡机器人全新升级的配送机器人，继承了 PuduBot 的优良特性。PuduBot 2 致力于实现全场景智能配送，推动服务机器人应用，并以更高性能、更佳扩展性、适应性与可靠性，加速机器人产业整体发展。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s2_a682a76ef3.webp",
+            "alt": "PuduBot，畅销商用服务机器人"
+          },
+          "bullets": [
+            "100+: 获奖数量",
+            "11 M+: 总工作时数",
+            "8000+: 合作伙伴数量",
+            "80%: 全球市占率"
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU VSLAM+，新一代 PUDU VSLAM 技术",
+          "description": "无标记技术，部署时间减少 75%。\n可在最高 30m 高空环境运行。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s4_7f7b8dc4ed.mp4",
+            "alt": "PUDU VSLAM+，新一代 PUDU VSLAM 技术"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双雷射雷达，精准感知。更可靠，更安全",
+          "description": "360° 感知，环境特征一览无遗。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s3_02d9a8c7a0.webp",
+            "alt": "双雷射雷达，精准感知。更可靠，更安全"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "业界领先底盘系统，稳定性与性能更佳",
+          "description": "适应多种路面，移动稳定性提升 30%。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s5_62f5a7ef8a.webp",
+            "alt": "业界领先底盘系统，稳定性与性能更佳"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多场景更强适应力",
+          "description": "支持超大场景地图绘制，最大 40,000 ㎡。半户外环境下机动性更佳。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s6_3933e5da5c.webp",
+            "alt": "多场景更强适应力"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多种配送模式",
+          "description": ""
+        }
+      },
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "配送模式",
+            "icon": "https://cdn.pudutech.com/_35cfc426fd.png"
+          },
+          {
+            "title": "生日模式",
+            "icon": "https://cdn.pudutech.com/_476e3fc05a.png"
+          },
+          {
+            "title": "巡航模式",
+            "icon": "https://cdn.pudutech.com/_6763620ed6.png"
+          },
+          {
+            "title": "回收模式",
+            "icon": "https://cdn.pudutech.com/_6fde659101.png"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动充电，随时待命",
+          "description": "支持自动回充，无需人工干预。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s8_1_662b54f03f.webp",
+            "alt": "自动充电，随时待命"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "呼叫与通知，自主灵活",
+          "description": "支持 Pudu Watch、Pudu Pager、Pudu Link，一键派单与管理。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s8_2_51e4b93b6d.webp",
+            "alt": "呼叫与通知，自主灵活"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "高性能锂电池",
+          "description": "4 小时充电，续航长达 24 小时。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s8_3_d0fd0c4e17.webp",
+            "alt": "高性能锂电池"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全封闭机身设计",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/s9_573533bac8.mp4",
+            "alt": "全封闭机身设计"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU OS，整合平台，无限扩展",
+          "description": "支持第三方开发、定制与扩展。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s10_06908dd48e.png",
+            "alt": "PUDU OS，整合平台，无限扩展"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "卓越 IoT 兼容性，超越期待",
+          "description": "支持 Type-C/4G/LoRa/Wi-Fi 连接。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s12_47255f346d.webp",
+            "alt": "卓越 IoT 兼容性，超越期待"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多样形态，丰富配件",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_normal_84e2eecaf2.jpg",
+            "alt": "多样形态，丰富配件"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/img_fb02a71315.jpg",
+              "alt": "多样形态，丰富配件"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/img_qrcode_b710706f24.jpg",
+              "alt": "多样形态，丰富配件"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多行业联动，全场景覆盖",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "制造业",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_manufacture_1a259c0da5.webp",
+            "alt": "制造业"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "医院与诊所",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_Hospital_and_Clinic_3efd6e5288.webp",
+            "alt": "医院与诊所"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "娱乐休闲",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_entertainment_827f906627.webp",
+            "alt": "娱乐休闲"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "零售",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_retail_55c0a33ea2.webp",
+            "alt": "零售"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "办公大楼",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_Office_Building_ba078afa51.webp",
+            "alt": "办公大楼"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "配件",
+          "description": "多元配件赋能机器人，拓展更多可能。"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/product_info_0fe4a2cc8a.png",
+        "rows": [
+          [
+            "机器尺寸",
+            "58*53.5*129 cm\n（22.83*21.06*50.79 英寸）"
+          ],
+          [
+            "托盘尺寸",
+            "52*43.2 cm\n（20.47*17.01 英寸）"
+          ],
+          [
+            "托盘数量",
+            "预设 3\n最多 7"
+          ],
+          [
+            "机器重量",
+            "39 kg\n（85.98 磅）"
+          ],
+          [
+            "最大载重",
+            "40 kg\n（88.18 磅）"
+          ],
+          [
+            "电池续航",
+            "12 小时（无载重）、15 小时（满载）"
+          ],
+          [
+            "充电时间",
+            "4h"
+          ],
+          [
+            "路径宽度",
+            "80 cm\n（31.50 英寸）"
+          ],
+          [
+            "巡航速度",
+            "0.5 m/s~1.2 m/s\n（1.64 ft/s~3.94 ft/s）"
+          ],
+          [
+            "充电方式",
+            "有线 & 自动充电"
+          ]
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/s1_h5_3945c0a9f7.webp",
+    "video": "https://cdn.pudutech.com/video_aaa9e8d6a2.mp4"
+  },
+  "flashbot-max": {
+    "title": "FlashBot Max",
+    "lead": "建筑配送专家",
+    "image": "https://cdn.pudutech.com/official-website/flashbot_new/s1-pc-1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/flashbot_new/s1-h5-1.webp",
+    "video": "https://cdn.pudutech.com/official-website/flashbot_new/s2.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "VSLAM+ 半户外配送",
+          "description": "PUDU VSLAM+ 导航系统专为半户外酒店环境而设计。与传统配送机器人不同，FlashBot 不仅擅长处理室内客房服务，还能无缝导航复杂的半开放区域，如花园走廊、健身区和泳池区，提供卓越的人机互动体验。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s3-h5.mp4",
+            "alt": "VSLAM+ 半户外配送"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全方位物联网整合",
+          "description": "利用物联网连线能力，FlashBot 与建筑内各种终端装置无缝通讯，实现自动呼叫、闸机存取和电梯使用，无需人工干预。体验免提便利性和提升的配送效率。"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "电梯控制的云端和硬件解决方案",
+          "description": "云端电梯控制解决方案无需对电梯进行修改即可轻松部署，并与 KONE 和 OTIS 等领先品牌完全相容。普渡自主研发的硬件电梯控制解决方案灵活适应各种建筑环境，为您提供高效且无缝的电梯管理体验，从而提升营运效率。\n多重隔间存取验证\n支援密码验证、电话号码验证和 NFC 感应来存取隔间，确保物品从存放到取出的安全无忧管理。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s5.webp",
+            "alt": "电梯控制的云端和硬件解决方案"
+          },
+          "gallery": [
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s6-en.mp4",
+              "alt": "电梯控制的云端和硬件解决方案"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "快速多楼层部署",
+          "description": "支援快速多楼层地图复制，实现快速绘图、提升部署效率和操作便利性。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s7-h5.mp4",
+            "alt": "快速多楼层部署"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "模组化可调整隔间",
+          "description": "多功能隔间最大化空间利用率，让 FlashBot 只需轻触一下即可执行多项任务。"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "60 厘米通道净空",
+          "description": "在大容量、多隔间与流畅运作之间达到完美平衡，轻松穿梭于各种建筑物的狭窄走廊，并轻易适应不同的电梯环境。\n隔间通风系统\n持续的隔间风扇通风消除异味和细菌。\n灵活高效的 3D 障碍物回避\n多传感器融合技术赋予 FlashBot 精确的 3D 感知能力，可避开低矮和悬挂的障碍物。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s9.webp",
+            "alt": "60 厘米通道净空"
+          },
+          "gallery": [
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s10.mp4",
+              "alt": "60 厘米通道净空"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s11.webp",
+              "alt": "60 厘米通道净空"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "普渡管理平台",
+          "description": "用户可以使用 Pudu Link 和远端操作平台即时监控机器人的位置和状态。远端部署和维护方便直观，提供清晰的可视性和对操作数据的控制。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s13-h5-en.webp",
+            "alt": "普渡管理平台"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多机器人排程系统",
+          "description": "优化的任务分配确保多机器人高效协作并在拥挤环境中智能回避，减少终端客户的等待时间。\n自动充电\n在多种场景下实现无缝充电，确保安全与便利。\n电池电量低时自动前往充电站，随时保持待命状态。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s13.mp4",
+            "alt": "多机器人排程系统"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s14-1.webp",
+              "alt": "多机器人排程系统"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "美学设计",
+          "description": "FlashBot 采用流畅线条和柔和曲线，呈现出时尚现代的外观。其一体化设计感觉和谐统一，哑光金属饰面在不同光线下展现细微的细节。四隔间的布局有效平衡了储存与配送功能。大型荧幕、舒适的角度和妥善放置的隔间使其易于使用，完美地将科技与友善的使用体验相融合。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_new/s15-1.webp",
+            "alt": "美学设计"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s15-2.webp",
+              "alt": "美学设计"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_new/s15-3.webp",
+              "alt": "美学设计"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/official-website/flashbot_new/s16-tuya.webp",
+        "rows": [
+          [
+            "机器尺寸 (长 × 宽 × 高)",
+            "21.18*21.02*41.42 英寸\n(538 毫米*534 毫米*1052 毫米)"
+          ],
+          [
+            "机器重量",
+            "132.28 磅\n(60 公斤)"
+          ],
+          [
+            "载重量",
+            "22.05 磅/层\n(10 公斤/层)"
+          ],
+          [
+            "隔间空间",
+            "2-4 个隔间 (可调整)\n单格：\n7.36*16.14*11.02 英寸\n(187 毫米*410 毫米*280 毫米)\n双格：\n14.96*16.14*11.02 英寸\n(380 毫米*410 毫米*280 毫米)"
+          ],
+          [
+            "运行时间",
+            "9 小时"
+          ],
+          [
+            "充电时间",
+            "4 小时"
+          ],
+          [
+            "导航方式",
+            "VSLAM+雷达 SLAM"
+          ],
+          [
+            "巡航速度",
+            "1.64 英呎/秒–3.94 英呎/秒\n0.5 米/秒 ~ 1.2 米/秒 (可调整)"
+          ]
+        ]
+      }
+    ]
+  },
+  "cc1-pro-disc": {
+    "title": "PUDU CC1 Pro Disc",
+    "lead": "AI 原生中小型圆盘式洗地机器人",
+    "image": "https://cdn.pudutech.com/s1_head_pc_6ae96b46a7.webp",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "双圆盘刷洗地",
+            "icon": "https://cdn.pudutech.com/s2_ic_01_07094cb6df.svg"
+          },
+          {
+            "title": "25 kg 刷洗下压力",
+            "icon": "https://cdn.pudutech.com/s2_ic_02_f0af48985c.svg"
+          },
+          {
+            "title": "多种圆盘刷与清洁垫",
+            "icon": "https://cdn.pudutech.com/s2_ic_03_51aa93f902.svg"
+          },
+          {
+            "title": "卓越机动性",
+            "icon": "https://cdn.pudutech.com/s2_ic_04_65e968ad9e.svg"
+          },
+          {
+            "title": "AI Magic Cleaning",
+            "icon": "https://cdn.pudutech.com/s2_ic_05_5ae784f516.svg"
+          },
+          {
+            "title": "快拆式圆盘刷",
+            "icon": "https://cdn.pudutech.com/s2_ic_06_e79057d285.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双圆盘刷搭配 25 kg 刷洗下压力",
+          "description": "高速双圆盘刷结合持续 25 kg 的下压力，提供强劲的深层清洁效果，有效去除顽固污渍与各类碎屑。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/20260728_175010_59cb92f3ce.webp",
+            "alt": "双圆盘刷搭配 25 kg 刷洗下压力"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "快拆式圆盘刷设计",
+          "description": "磁吸式安装设计可快速完成定位、安装与拆卸，大幅提升维护效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_4daac644b1.webp",
+            "alt": "快拆式圆盘刷设计"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "PUDU VSLAM+\n突破空间限制，洁净无可比拟",
+          "description": "结合 VSLAM 与 LiDAR 融合导航技术，机器人可在复杂环境中实现高精度自主导航，无需 QR Code。搭配 AI 智慧污渍点清洁功能，可覆盖 5,000–8,000 平方米，为大型商业空间带来更智慧、更高效的清洁升级。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s5_28e2f15f6f.webp",
+            "alt": "PUDU VSLAM+\n突破空间限制，洁净无可比拟"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 智慧污渍点清洁",
+          "description": "精准清洁，高效作业：结合 AI 视觉辨识与动态路径规划，系统可于巡检过程中即时识别咖啡泼洒、酱汁、水渍等常见液体污渍，并立即生成最佳清洁路径。清洁效率可达 1,500–3,000 ㎡/h，提供更快速的响应速度与更高效的清洁覆盖率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s6_b8e941be00.webp",
+            "alt": "AI 智慧污渍点清洁"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 自适应清洁，智慧匹配最佳清洁策略",
+          "description": "顽固污渍辨识：\n精准辨识顽固污渍，并依需求自动提升清洁功率，强化去污效果，实现更深层、更彻底的清洁。\n地面洁净度监测：\n即时监测地面洁净程度，智慧切换清洁模式。洁净区域采用节能模式以延长续航时间；脏污区域则自动切换至深度清洁模式，在提升清洁效率的同时，优化水资源与电力消耗。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s7_a3abbe7c92.webp",
+            "alt": "AI 自适应清洁，智慧匹配最佳清洁策略"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "后视 AI 感知系统，即时掌握清洁效果",
+          "description": "AI 即时侦测清洁效果\nCC1 Pro Disc 配备全球首创的后视 AI 相机，可即时监测清洁成效，自动标记残留污渍并触发精准补洗；任务完成后生成热力图，全面呈现清洁品质。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s8_6d6e4a9e79.webp",
+            "alt": "后视 AI 感知系统，即时掌握清洁效果"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "AI 监控系统，杜绝清洁负效",
+          "description": "CC1 Pro Disc 透过后视 AI 系统即时监测清洁组件运作状态，主动辨识因维护不足所造成的二次污染风险，并自动执行污渍标记、精准补洗及组件自清洁，打造高可靠性的智慧清洁闭环。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s9_8244a01f97.webp",
+            "alt": "AI 监控系统，杜绝清洁负效"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "构建全场景安全保障",
+          "description": "CC1 Pro Disc 搭载 AI 融合感知系统，可精准辨识动态与静态障碍物，灵活避让护栏、警示牌、购物车及伸缩隔离带等零售场景常见障碍。同时可主动辨识并避开地毯区域，避免湿洗误入，兼顾运行安全与清洁覆盖率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s10_d7a93bb42a.webp",
+            "alt": "构建全场景安全保障"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "68 cm 窄道畅行",
+          "description": "紧凑机身设计提供更灵活的转向与避障能力，可从容穿梭于购物车、纸箱及其他临时障碍物之间，轻松应对零售场景中的复杂通行环境。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/68_7186c7688c.webp",
+            "alt": "68 cm 窄道畅行"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "工作站系列",
+          "description": "自动加水／排水: 自动完成加水与排水流程，带来更便捷、更高效的清洁体验。\n自动回充: 任务完成或电量不足时，自动返回工作站充电，延长连续作业时间。\n清洁组件自清洁: 支援吸水扒等清洁组件自动清洁。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_94c2c609b5.webp",
+            "alt": "工作站系列"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智慧清洁，数据可视化",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "垃圾热点热力图 & 清洁效果热力图",
+          "description": "垃圾热点热力图:\n清楚呈现垃圾聚集区域，协助用户精准规划与部署清洁任务。\n清洁效果热力图:\n标示多次清洁后仍残留的顽固污渍，方便人工巡检与后续补洗。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S12_1_cn_2196eefa65.webp",
+            "alt": "垃圾热点热力图 & 清洁效果热力图"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "运行数据仪表板",
+          "description": "从任务执行率、任务完成率及设备维护频率等多项指标，全方位呈现设备运行情况，并即时预警设备异常。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s12_2_cn_f35f5c42f3.webp",
+            "alt": "运行数据仪表板"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "IoT 万物互联",
+          "description": "轻松串联智慧设备，全面提升作业效率\n无需繁琐的系统整合，即可透过模组化方式快速接入门禁、电梯、产线等多种应用场景，实现高效率部署与智慧化协同作业。"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Pudu Link App 管理",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s13_app_zn_e50932423e.webp",
+            "alt": "Pudu Link App 管理"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自主闸机通行",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s13_img_e_gates_h5_5d164a95fa.webp",
+            "alt": "自主闸机通行"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自主搭乘电梯",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s13_img_elevator_h5_2b968988d7.webp",
+            "alt": "自主搭乘电梯"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品预览",
+        "image": "https://cdn.pudutech.com/s15_parameters_robot_185850909e.webp",
+        "rows": [
+          [
+            "电池容量",
+            "69 Ah"
+          ],
+          [
+            "充电时间",
+            "约 4.5 h"
+          ],
+          [
+            "续航时间",
+            "洗地：最大 5.3 h（标准档位 3.8 h+）"
+          ],
+          [
+            "清洁功能",
+            "洗地，抛光"
+          ],
+          [
+            "整机重量",
+            "80 kg"
+          ],
+          [
+            "整机尺寸",
+            "629 x 552 x 695 mm"
+          ],
+          [
+            "显示荧幕",
+            "10.1 吋 LCD 荧幕"
+          ],
+          [
+            "导航方式",
+            "激光＋3D VSLAM 融合定位"
+          ],
+          [
+            "巡航速度",
+            "0.2 m/s ~ 1.2 m/s（可调）"
+          ],
+          [
+            "最小通行宽度",
+            "68 cm"
+          ],
+          [
+            "清洁宽度",
+            "380 mm"
+          ],
+          [
+            "清洁效率",
+            "700–1000 ㎡/h（全覆盖洗地）\n1500–3000 ㎡/h（巡检式洗地）"
+          ],
+          [
+            "水箱容量（洗地）",
+            "清水箱：15 L\n污水箱：15 L"
+          ],
+          [
+            "通讯方式",
+            "支援 4G、Wi-Fi、Bluetooth，可选配 LoRa"
+          ],
+          [
+            "自动充电与自动加／排水",
+            "支援（需搭配选配工作站）"
+          ]
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/s1_head_H5_b36a6b1bfe.webp",
+    "video": "https://cdn.pudutech.com/CC_1_final_en_43_08663878691756_3ab3f93c0a.mp4"
+  },
+  "d5-w": {
+    "title": "PUDU D5-W",
+    "lead": "轮足式自主四足机器人",
+    "image": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
+    "heroFit": "contain",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "面向混合地形的轮足行走",
+          "description": "D5-W 将驱动轮与关节式机械腿结合，可在混合路面上高效移动，同时保留四足平台的灵活性。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
+            "alt": "面向混合地形的轮足行走"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "360°感知自主导航",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_179a69f8e9.mp4",
+            "alt": "360°感知自主导航"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "高效能运算",
+          "description": "采用NVIDIA Orin + RK3588双处理器架构，运算效能高达275 TOPS。均热板与双风扇散热系统，确保长时间高负载下稳定运行。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_18fb48a189.webp",
+            "alt": "高效能运算"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "360°精准感知",
+          "description": "采用双96线*球面雷达与四目鱼眼摄影机组合，构建360°全景感知系统，实现厘米级精准定位与动态避障。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_edfe2b854a.webp",
+            "alt": "360°精准感知"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "直觉互动与智慧跟随",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多模态互动",
+          "description": "D5结合语音与手势控制，支援10+自然手势，搭载深度视觉感知与6麦克风阵列。AI降噪与声源定位，嘈杂环境下亦能精准回应。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_e3f0d01c66.webp",
+            "alt": "多模态互动"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智慧跟随",
+          "description": "具备动态避障与路径预测，D5可在人群中精准跟随用户，实时调整路径，移动平顺安全。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_0bc23ef7b4.mp4",
+            "alt": "智慧跟随"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "远端视觉与控制，随时掌控",
+          "description": "RCOS远端控制系统：即时监控运行状态，快速下达指令。\n影像回传：摄影机即时全景画面，现场环境一览无遗。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/PC_zh_eb419f7239.webp",
+            "alt": "远端视觉与控制，随时掌控"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "模组化扩充，无限可能",
+          "description": "开放架构支援配送箱、巡检云台等扩充，适用于安防、巡检、物流、科研等多元场景。"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "金属配送箱",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_440162cb7c.webp",
+            "alt": "金属配送箱"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "巡检套件",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/2_a135f8a335.webp",
+            "alt": "巡检套件"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "充电座",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/3_9c7814aeae.webp",
+            "alt": "充电座"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双型态，全地形掌控",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_532b3cabc7.mp4",
+            "alt": "双型态，全地形掌控"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品规格",
+        "image": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
+        "rows": [
+          [
+            "站立尺寸",
+            "900 mm × 543 mm × 572 mm (35.4* 21.4*22.5 in)"
+          ],
+          [
+            "重量（含电池）",
+            "56kg (123.4lbs)"
+          ],
+          [
+            "运算平台",
+            "NVIDIA Jetson Orin AGX 64GB + RK3588"
+          ],
+          [
+            "感知传感器",
+            "双3D LiDAR + 四颗鱼眼相机"
+          ],
+          [
+            "最大关节扭力",
+            "165 Nm (121.7 lb·ft)"
+          ],
+          [
+            "电池容量",
+            "1000 Wh"
+          ],
+          [
+            "续航时间",
+            "2 ~ 3 小时"
+          ],
+          [
+            "连续行走载重",
+            "20–30 kg (44–66 lbs)"
+          ],
+          [
+            "最大跨越高度",
+            "25 cm (9.84 in)"
+          ],
+          [
+            "坡度能力",
+            "45°上坡，45°下坡"
+          ],
+          [
+            "冷启动能力",
+            "低于–10°C (低于14°F)"
+          ],
+          [
+            "防护等级",
+            "IP67"
+          ],
+          [
+            "自主导航",
+            "支援"
+          ],
+          [
+            "自主跟随",
+            "支援"
+          ],
+          [
+            "语音互动",
+            "支援"
+          ]
+        ]
+      }
+    ]
+  },
+  "flashbot-arm": {
+    "title": "FlashBot Arm",
+    "lead": "半人形 AI 服务机器人",
+    "image": "https://cdn.pudutech.com/official-website/flashbot_arm/S1-1.webp",
+    "mobileImage": "https://cdn.pudutech.com/official-website/flashbot_arm/S1-1_h5.webp",
+    "video": "https://cdn.pudutech.com/official-website/flashbot_arm/S2-1.mp4",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "下一代具身 AI 服务",
+          "description": "由普渡 X 实验室开发的 FlashBot Arm，具有创新设计，结合了专业配送功能与类人操作能力。透过整合尖端具身智能技术，它实现了突破性的自主任务执行能力，提供前所未有的智能服务体验。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S2-1.mp4",
+            "alt": "下一代具身 AI 服务"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "适应环境，开启多功能应用",
+          "description": "无缝导航\n轻松按电梯按钮、刷门禁卡并用双手开门 — 无需费用昂贵的修改。\n独立操作\n凭藉灵巧的双手执行精确任务，它可以承担各种各样的职责。\n友善的用户互动\n多模态 AI 互动实现轻松的人机沟通，使互动和营销更自然。\n安全\n通过视觉和触觉感应器的全面感知，结合柔顺力控制演算法，确保人与机器人之间的安全互动。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-1.webp",
+            "alt": "适应环境，开启多功能应用"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-2.webp",
+              "alt": "适应环境，开启多功能应用"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-3.webp",
+              "alt": "适应环境，开启多功能应用"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-4.webp",
+              "alt": "适应环境，开启多功能应用"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S3-5.webp",
+              "alt": "适应环境，开启多功能应用"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自主操作",
+          "description": "智能决策\n能够自主识别环境、理解任务并精确执行。\n7 自由度机械臂\n最大操作直径为 2 米，配备两个可升降的机械臂，能够处理各种各样的任务。\n灵巧双手\n配备 PUDU DH11 灵巧手，支援精确操作。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S4-1-en.mp4",
+            "alt": "自主操作"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S4-2.webp",
+              "alt": "自主操作"
+            },
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S4-3.mp4",
+              "alt": "自主操作"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "无缝配送",
+          "description": "VSLAM + 全方位感知\n3D 地图绘制，实现精确导航和障碍物避开。\n独立悬挂底盘\n高效平稳的移动提升配送效率。\n封闭式隔间\n宽敞的双门设计，符合安全配送要求。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S5-1.mp4",
+            "alt": "无缝配送"
+          },
+          "gallery": [
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S5-2.mp4",
+              "alt": "无缝配送"
+            },
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S5-3.mp4",
+              "alt": "无缝配送"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "安全可靠",
+          "description": "FlashBot Arm 配备高精度传感器，包括 RGBD 摄影机、雷达、全景摄影机和压力感应皮肤，用于动态环境感知。透过先进演算法，它实现精确力量控制，并在遇到障碍物时立即停止，确保人机互动的全面安全。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S6-1.webp",
+            "alt": "安全可靠"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自然互动",
+          "description": "AI 语音\n表情\n手势",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S7-1.mp4",
+            "alt": "自然互动"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S7-3.webp",
+              "alt": "自然互动"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S7-2.webp",
+              "alt": "自然互动"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多机器人协作",
+          "description": "在拥挤环境中优化任务分配和智能避障。\n自动充电\n电量不足时自动返回充电站，确保安全与便利。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S8-1.mp4",
+            "alt": "多机器人协作"
+          },
+          "gallery": [
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S8-2.mp4",
+              "alt": "多机器人协作"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "美学设计",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S9-1.webp",
+            "alt": "美学设计"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S9-2.webp",
+              "alt": "美学设计"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/official-website/flashbot_arm/S9-3.webp",
+              "alt": "美学设计"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/official-website/flashbot_arm/S10-1.png",
+        "rows": [
+          [
+            "机器尺寸",
+            "539*515*1440 毫米\n(21.22*20.28*56.7 英寸)"
+          ],
+          [
+            "可容纳人数",
+            "15 公斤\n(33.07 磅)"
+          ],
+          [
+            "充电时间",
+            "4 小时"
+          ],
+          [
+            "工作时长",
+            "8 小时 (无负载)"
+          ],
+          [
+            "建立地图方法",
+            "VSLAM + 雷达 SLAM"
+          ],
+          [
+            "路径最小宽度",
+            "65 厘米\n(25.59 英寸)"
+          ],
+          [
+            "显示荧幕",
+            "10.1 吋触控荧幕"
+          ],
+          [
+            "单臂和手部自由度",
+            "手臂：7\n手部：6 主动 + 5 被动"
+          ],
+          [
+            "双臂最大伸展范围",
+            "1600*2000*1600 毫米\n(63*78.7*63 英寸)"
+          ]
+        ]
+      }
+    ]
+  },
+  "d7": {
+    "title": "PUDU D7",
+    "lead": "半人形智慧机器人",
+    "image": "https://cdn.pudutech.com/s1_head_pc_0a8d078f49.webp",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "双晶片运算效能",
+            "icon": "https://cdn.pudutech.com/S2_1_f3410d79dd.svg"
+          },
+          {
+            "title": "高效能仿生设计",
+            "icon": "https://cdn.pudutech.com/S2_2_56b7665934.svg"
+          },
+          {
+            "title": "毫米级精准作业",
+            "icon": "https://cdn.pudutech.com/S2_3_9db314e450.svg"
+          },
+          {
+            "title": "双激光雷达全向机箱",
+            "icon": "https://cdn.pudutech.com/S2_4_4f8444e648.svg"
+          },
+          {
+            "title": "多重安全防护措施",
+            "icon": "https://cdn.pudutech.com/S2_5_563fa7676b.svg"
+          },
+          {
+            "title": "24/7 全天候持续运作",
+            "icon": "https://cdn.pudutech.com/S2_6_8346eb93b5.svg"
+          },
+          {
+            "title": "端到端开发工具链",
+            "icon": "https://cdn.pudutech.com/S2_7_0b6db5c520.svg"
+          },
+          {
+            "title": "持续模型演进",
+            "icon": "https://cdn.pudutech.com/S2_8_64eb87a306.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "专为真实世界打造，随模型持续演进",
+          "description": "搭载 PuduFM 具身基础模型，汲取全球 16 个产业的专业知识。普渡 D7 基于双晶片平台打造，能透过真实世界的各项任务持续学习与演进。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S3_2ab36a93de.webp",
+            "alt": "专为真实世界打造，随模型持续演进"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双晶片运算力，可靠效能",
+          "description": "NVIDIA Jetson Orin + RK 3588 双晶片平台*提供强大运算能力，确保持续稳定运行。\n*支援客制化升级至更高规格晶片。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_1_29263b59d1.webp",
+            "alt": "双晶片运算力，可靠效能"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自然互动，快速回应",
+          "description": "支援 AI 语音对话，精准理解用户意图并准确执行任务。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/s4_2_EN_b6742b09b9.webp",
+            "alt": "自然互动，快速回应"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "仿生躯体，可靠生产力",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "仿生躯体，全方位作业",
+          "description": "7 自由度仿生手臂，单臂工作半径达 80 厘米，垂直作业范围 0–2 米，总负载最高可达 20 公斤。180° 旋转腰部实现多向作业。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_1_cf5a450284.webp",
+            "alt": "仿生躯体，全方位作业"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "触觉感知，精准控制",
+          "description": "高精度触觉传感器可即时侦测接触位置与力度。毫米级重复定位精度实现精细操作。\n*选配末端执行器包括夹爪与灵巧手。实际传感器配置可能有所不同。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_2_4baf906948.webp",
+            "alt": "触觉感知，精准控制"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "灵活充电，长效续航",
+          "description": "双电池设计提供长达 4 小时的续航时间，支援热插拔、边作业边充电以及自主换电，实现 24/7 全天候运作。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_3_f948f1242a.webp",
+            "alt": "灵活充电，长效续航"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多通道紧急停止，即时关机",
+          "description": "透过硬件按钮、软件指令和外部讯号实现独立紧急停止，可立即释放扭矩。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S5_4_d2da918c28.webp",
+            "alt": "多通道紧急停止，即时关机"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全方位感知，安全协同",
+          "description": "前后激光雷达结合视觉、触觉与听觉感测，可在复杂环境中实现精确导航与即时避障。毫秒级顺应性关节控制进一步提升人机器人协同的安全性。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S6_d61d030cc6.webp",
+            "alt": "全方位感知，安全协同"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "360° 全向机箱，灵动行进",
+          "description": "360° 全向机箱，满载下可穿行 70 厘米宽通道并攀爬 8° 坡度，最高速度可达 2 m/s。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S7_1_2ad95dadbc.webp",
+            "alt": "360° 全向机箱，灵动行进"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/S7_2_c458f8b9e5.webp",
+              "alt": "360° 全向机箱，灵动行进"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "开放生态系，功能灵活扩展",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/S8_ca9963f011.mp4",
+            "alt": "开放生态系，功能灵活扩展"
+          },
+          "bullets": [
+            "通用型开发平台: 提供 SDK 与 API，支援连接各类周边设备及扩充硬件，涵盖运动控制、环境感知、机械操作及人机互动等核心模组。开发者可自行进行软硬件整合开发，快速打造符合特定场景需求的应用。"
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全流程开发工具链",
+          "description": "提供一站式工具链服务，涵盖资料采集、品质检查与清理、模型训练与评估、量化编译及部署等环节，协助客户运用自有资料，完成「资料 → 模型 → 实机」的开发闭环。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S9_EN_0ce9fcd57b.webp",
+            "alt": "全流程开发工具链"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "精致设计，无缝整合",
+          "description": "兼具实用与稳固的外型，融入科技感圆弧轮廓，打造出专业且亲和力十足的机器人伙伴，自然融入各种多元环境。"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "零售",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_1_0a8828a3c5.webp",
+            "alt": "零售"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "工业／物流",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_2_b7c6680a7a.webp",
+            "alt": "工业／物流"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "商业服务",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/S11_3_9da00d5093.webp",
+            "alt": "商业服务"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概观",
+        "image": "https://cdn.pudutech.com/S12_906d45ef10.png",
+        "rows": [
+          [
+            "高度",
+            "68.9 英寸（175 厘米）"
+          ],
+          [
+            "重量",
+            "308.6 磅（140 公斤）"
+          ],
+          [
+            "单臂臂展",
+            "31.5 英寸（80 厘米）"
+          ],
+          [
+            "最大负载",
+            "44.1 磅（20 公斤）"
+          ],
+          [
+            "运作时间",
+            "≥4 小时（支援运作中充电）"
+          ],
+          [
+            "移动模式",
+            "360° 全向机箱"
+          ],
+          [
+            "最高速度",
+            "6.56 英尺/秒（2 米/秒）"
+          ],
+          [
+            "自由度 (DoF) *不包含末端执行器",
+            "23"
+          ],
+          [
+            "运算效能",
+            "275 TOPS"
+          ],
+          [
+            "末端执行器",
+            "可选：夹爪／灵巧手"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "1. 部分功能目前尚未向客户开放；请参阅最新产品说明文件",
+          "2. 产品持续更新，实际交付版本可能与宣传资料略有差异。请向您的业务代表确认详细信息",
+          "3. 所有效能数据均基于实验室测试。实际结果可能会因环境而异。",
+          "4.手部可选配夹爪、灵巧手等末端执行器，传感器配置以实际为准。"
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/S1_banner_D7_h5_e4401e6302.webp"
+  },
+  "kettybot-pro": {
+    "title": "KettyBot Pro",
+    "lead": "广告显示的递送与接待机器人",
+    "image": "https://cdn.pudutech.com/head_pc_206bd3a0ba.webp",
+    "blocks": [
+      {
+        "kind": "highlights",
+        "highlights": [
+          {
+            "title": "卓越机动性",
+            "icon": "https://cdn.pudutech.com/1_23a4f8af41.svg"
+          },
+          {
+            "title": "客制化广告",
+            "icon": "https://cdn.pudutech.com/2_a9c1105602.svg"
+          },
+          {
+            "title": "吸引顾客",
+            "icon": "https://cdn.pudutech.com/3_e09238dd62.svg"
+          },
+          {
+            "title": "迎宾与引导",
+            "icon": "https://cdn.pudutech.com/4_b1f822c0ce.svg"
+          },
+          {
+            "title": "增强稳定性",
+            "icon": "https://cdn.pudutech.com/5_0253a9c28c.svg"
+          },
+          {
+            "title": "多种递送模式",
+            "icon": "https://cdn.pudutech.com/6_0d80c8a958.svg"
+          },
+          {
+            "title": "自动充电",
+            "icon": "https://cdn.pudutech.com/7_7187cd8515.svg"
+          },
+          {
+            "title": "智能托盘检测",
+            "icon": "https://cdn.pudutech.com/8_f6c0057466.svg"
+          }
+        ]
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能托盘检测",
+          "description": "KettyBot Pro 配备360°鱼眼摄像头与智能托盘检测，能自主侦测载重状态，提升递送效率与顾客满意度。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/F1_2_102bb56129.webp",
+            "alt": "智能托盘检测"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "精巧设计提升灵活性",
+          "description": "KettyBot Pro 延续普渡科技极简设计理念。小巧机身与前倾C型结构，仅需51cm间隙即可通过，是复杂拥挤环境的理想选择。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/52cm_pc_e4f129008d.webp",
+            "alt": "精巧设计提升灵活性"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "移动营销专家",
+          "description": "中央广告显示完美适应顾客视角，可在客制区域展示宣传素材，营销效果更吸睛。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_697dc787a1.png",
+            "alt": "移动营销专家"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/2_8b3c4770e7.png",
+              "alt": "移动营销专家"
+            },
+            {
+              "type": "video",
+              "src": "https://cdn.pudutech.com/_cbb5274c57.mp4",
+              "alt": "移动营销专家"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/3_9054177929.png",
+              "alt": "移动营销专家"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "吸引顾客新方式",
+          "description": "KettyBot Pro 利用荧幕内容智能迎宾与互动。如此可爱且智慧的 KettyBot Pro，远比传统方式更能吸引目光！",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/attract_en_ae71822926.mp4",
+            "alt": "吸引顾客新方式"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "客户专属客制化",
+          "description": "PUDU Open Platform 让用户可个性化 KettyBot Pro 表情、语音与内容，操作简便，服务差异化。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_custom_exp_dda697d2be.mp4",
+            "alt": "客户专属客制化"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "专属迎宾员",
+          "description": "KettyBot Pro 可拆式后盖[1]，极简流线且精巧设计。自主路径规划，最佳路径引导顾客至餐桌，提升体验并减轻服务员负担。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/side_yellow_6cd0b0d715.png",
+            "alt": "专属迎宾员"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双型态更灵活",
+          "description": "可即时切换可拆式托盘与后盖[1]。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/rear_yellow_7388a82e8c.png",
+            "alt": "双型态更灵活"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/tray_yellow_ba5572b07a.png",
+              "alt": "双型态更灵活"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多桌递送",
+          "description": "一次可服务多桌，精准定位与最佳路径规划，事半功倍！",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_in1_5e6bd85f02.mp4",
+            "alt": "多桌递送"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "巡航模式",
+          "description": "KettyBot Pro 可在指定区域巡航，为顾客提供免费点心饮品，同时播报服务与促销信息。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/_6b8c9d04f2.mp4",
+            "alt": "巡航模式"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "自动导航规划",
+          "description": "雷射与视觉双导航方案，精准侦测障碍物，提升机器人安全性。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/autonp_pc_35f2802dd2.webp",
+            "alt": "自动导航规划"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多机协作提升效率",
+          "description": "搭载 PUDU Scheduler，KettyBot Pro 可与同网路内任意机器人直接通讯。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_pc_cooperation_en_90da167e58.mp4",
+            "alt": "多机协作提升效率"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全天候自动充电功能",
+          "description": "KettyBot Pro 低电量时提供语音提醒与UI通知，并同时返回充电座[2]。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_reenergy1_2fabda038d.mp4",
+            "alt": "全天候自动充电功能"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多种配色方案",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/white_d25da99db1.webp",
+            "alt": "多种配色方案"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/black_9c8e19971a.webp",
+              "alt": "多种配色方案"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/yellow_e35e0d9b71.webp",
+              "alt": "多种配色方案"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "配件",
+          "description": "多元配件赋予机器人更多可能"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/parameters_robot_29cc804e62.png",
+        "rows": [
+          [
+            "机器尺寸",
+            "43.5*45*112 cm\n（17.13*17.72*44.09 英寸）"
+          ],
+          [
+            "机器重量",
+            "38 kg\n（83.78 磅）"
+          ],
+          [
+            "载重能力",
+            "10 kg/layer\n（22.05 磅/层）"
+          ],
+          [
+            "运行时间",
+            "9 h\n（空载运行）"
+          ],
+          [
+            "巡航速度",
+            "最高 1.2 m/s\n（最高 3.94 ft/s）"
+          ],
+          [
+            "充电时间",
+            "3.5 h"
+          ],
+          [
+            "通过间隙",
+            "≥52 cm\n（≥20.47 英寸）\n（特定情境下）"
+          ],
+          [
+            "广告显示尺寸",
+            "18.5″"
+          ],
+          [
+            "托盘尺寸",
+            "35.20*34.01 cm\n（13.86*13.39 英寸）"
+          ],
+          [
+            "托盘高度",
+            "24.79 cm / 25.30 cm / 22.30 cm\n（9.76 英寸 / 9.96 英寸 / 8.78 英寸）"
+          ]
+        ]
+      },
+      {
+        "kind": "notes",
+        "notes": [
+          "* 特定情境下，机器人可通过仅52cm宽的通道。",
+          "1. 后盖需另行购买。",
+          "2. 充电座需另行购买。"
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/head_h5_3220d6f982.webp",
+    "video": "https://cdn.pudutech.com/_ab613de8dc.mp4"
+  },
+  "bellabot": {
+    "title": "BellaBot",
+    "lead": "高端配送服务机器人",
+    "image": "https://cdn.pudutech.com/head_pc_693fc26cca.webp",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "BellaBot 仿生配送机器人",
+          "description": "BellaBot 保留前代配送能力，采用仿生猫咪外形，并通过多模态交互提升送餐过程中的人机互动。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/video_en_d89a8df7b2.mp4",
+            "alt": "BellaBot 仿生配送机器人"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "双 SLAM 定位方案",
+          "description": "支持激光和视觉 SLAM，根据场景进行定位和导航，两种方案均易于部署。"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "视觉 SLAM",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/slam_81edd07844.mp4",
+            "alt": "视觉 SLAM"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "激光 SLAM",
+          "description": "",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/slam_22da3e581a.mp4",
+            "alt": "激光 SLAM"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "三维全向避障",
+          "description": "使用三台 RGBD 摄像头、激光雷达和模块化底盘，能识别低矮或悬空障碍物，并在发现障碍时停止或绕行。",
+          "media": {
+            "type": "video",
+            "src": "https://cdn.pudutech.com/3_D_2db4d70722.mp4",
+            "alt": "三维全向避障"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "多模态互动",
+          "description": ""
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "灯光互动",
+          "description": "灯光根据机器状态变化，便于识别当前状态。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_f245218cdb.webp",
+            "alt": "灯光互动"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "触觉反馈",
+          "description": "触觉系统为用户提供更丰富的互动反馈。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_699f719ac5.webp",
+            "alt": "触觉反馈"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "智能表情",
+          "description": "数十种原创表情使屏幕上的猫咪拟态更加丰富。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_1f7ef83e10.webp",
+            "alt": "智能表情"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "红外托盘检测",
+          "description": "可快速拆卸的模块和红外传感器使托盘可以检测物品，提高配送效率。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_d939cf225e.png",
+            "alt": "红外托盘检测"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "快速更换电池",
+          "description": "通过快速更换电池支持全天候使用。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_85c30d5acd.png",
+            "alt": "快速更换电池"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "RGBD 感知",
+          "description": "三台 RGBD 摄像头提供三维感知，最快约 0.5 秒识别障碍并停止。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/rgb_aaec744ea4.png",
+            "alt": "RGBD 感知"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "车规级独立悬架",
+          "description": "自适应悬架可根据路面和行驶需求调节阻尼，保持配送平稳。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_abcb3c65b2.png",
+            "alt": "车规级独立悬架"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "远程呼叫和灵活管理",
+          "description": "可通过 Pudu Link、呼叫按钮或 4G 手表呼叫机器人。"
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Pudu Link 应用",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/pdlink_en_6ca59d8ff3.webp",
+            "alt": "Pudu Link 应用"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "呼叫按钮",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/_e9234875d2.webp",
+            "alt": "呼叫按钮"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "4G 手表",
+          "description": "",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/4gwatch_en_750dae7933.webp",
+            "alt": "4G 手表"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "Pudu Link 机器人管理",
+          "description": "通过应用呼叫、监控和配置机器人，并查看运营数据。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/img_pudulink_cb0ddb05b2.webp",
+            "alt": "Pudu Link 机器人管理"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "仿生外观设计",
+          "description": "机身高度、曲线和屏幕倾角结合，呈现猫咪造型。",
+          "media": {
+            "type": "image",
+            "src": "https://cdn.pudutech.com/1_b2dded868b.webp",
+            "alt": "仿生外观设计"
+          },
+          "gallery": [
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/2_8990c758ef.webp",
+              "alt": "仿生外观设计"
+            },
+            {
+              "type": "image",
+              "src": "https://cdn.pudutech.com/3_abe4706be2.webp",
+              "alt": "仿生外观设计"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "配件",
+          "description": "可按应用场景选配相关配件。"
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品概览",
+        "image": "https://cdn.pudutech.com/parameters_robot_6f725d9adf.png",
+        "rows": [
+          [
+            "机身尺寸",
+            "56.5*53.7*129 cm\n(22.24*21.14*50.79 英寸)"
+          ],
+          [
+            "机身材料",
+            "ABS / 航空级铝合金"
+          ],
+          [
+            "续航",
+            "13 小时（空载）"
+          ],
+          [
+            "载重",
+            "最大 40 kg，每层 10 kg\n（最大 88.18 磅，每层 22.05 磅）"
+          ],
+          [
+            "托盘尺寸",
+            "41.00*50.01 cm\n(16.14*19.69 英寸)"
+          ],
+          [
+            "重量",
+            "55 kg\n(121.25 磅)"
+          ],
+          [
+            "充电时间",
+            "4.5 H"
+          ],
+          [
+            "安全参数",
+            "速度：0.5–1.2 m/s（可调）\n最大坡度：5°"
+          ],
+          [
+            "定位方式",
+            "标记定位：最大高度 8 米（可选高位码）\n激光定位：无需定位码，无高度限制"
+          ],
+          [
+            "托盘间距",
+            "23.01 cm/19.99 cm/19.99 cm/18.01 cm\n(9.06 英寸/7.87 英寸/7.87 英寸/7.09 英寸)"
+          ]
+        ]
+      }
+    ],
+    "mobileImage": "https://cdn.pudutech.com/head_h5_94500f41b5.webp"
+  },
+  "tomo-s-series": {
+    "title": "PUDU TOMO S Series",
+    "lead": "自动磨刀割草机器人",
+    "image": "https://www.puduhome.com/cdn/shop/files/pudu_tomo_s_series_robot_mower_v16.jpg",
+    "mobileImage": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-robot-lawn-mower-zm.jpg",
+    "video": "https://www.puduhome.com/cdn/shop/videos/c/vp/fbcf09e52509422b83d816387656166a/fbcf09e52509422b83d816387656166a.HD-1080p-7.2Mbps-99859090.mp4",
+    "notice": "预计 2027 年初上市",
+    "blocks": [
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "SharpLoop™ 自动磨刀",
+          "description": "TOMO 按需在充电站自动打磨旋转刀片，以维持长期割草表现。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-rotary-blades-after-3-years-v2.png",
+            "alt": "SharpLoop™ 自动磨刀"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "提草、切割和排草系统",
+          "description": "双 636 W 电机驱动高升力刀片，转速最高 6,000 rpm。刀盘抬起倒伏的草叶，独立排草通道帮助减少密草或带露水时的堵塞。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-handles-dense-overgrown-grass-01-v2.png",
+            "alt": "提草、切割和排草系统"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "贴边切割",
+          "description": "侧向感知、侧防撞装置和偏置刀盘帮助割草机紧贴草坪边缘切割。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-zero-edge-cutting-01-v2.png",
+            "alt": "贴边切割"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "后轮 180° 零半径转向",
+          "description": "后轮转向可在狭窄位置一次完成掉头，减少反复调整和对草皮的扰动。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-180-degree-rear-wheel-zero-turn-v2.png",
+            "alt": "后轮 180° 零半径转向"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "沿边界返回充电站",
+          "description": "返回时机器沿草坪边界行驶，有助于避免在草坪中央留下车辙。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-border-return-path-v2.png",
+            "alt": "沿边界返回充电站"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "全地形四轮驱动",
+          "description": "四个独立高扭矩电机支持最高 45° 坡面。浮动刀盘适应地面起伏，独立悬架可跨越最高 6 cm 的障碍。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-climbs-slopes-up-to-45-degrees-v2.png",
+            "alt": "全地形四轮驱动"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "一键自动建图",
+          "description": "首次运行时自动识别草坪范围和边界，并规划割草路线，无需铺设边界线。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-triple-sense-navigation-v2.png",
+            "alt": "一键自动建图"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "三重感知精准导航",
+          "description": "双激光雷达支持树木周围和弱光环境测距，AI 视觉识别障碍和草坪边界，网络 RTK 无需本地基站即可提供厘米级定位。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-dual-lidar-v2.png",
+            "alt": "三重感知精准导航"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "快速充电与电池保护",
+          "description": "PUDU 标注电池最大容量为 15 Ah、充电功率最高 315 W，并配有温度自适应充电及电池保护。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-charging-fast.png",
+            "alt": "快速充电与电池保护"
+          }
+        }
+      },
+      {
+        "kind": "feature",
+        "feature": {
+          "title": "应用内管理草坪养护",
+          "description": "应用支持根据天气规划割草、对遗漏区补割，以及调整区域、割草高度、模式和行进角度。",
+          "media": {
+            "type": "image",
+            "src": "https://www.puduhome.com/cdn/shop/files/pudu-tomo-s-ai-mowing-planner-v2.png",
+            "alt": "应用内管理草坪养护"
+          }
+        }
+      },
+      {
+        "kind": "specifications",
+        "title": "产品规格",
+        "image": "https://www.puduhome.com/cdn/shop/files/pudu_tomo_s_series_social_share.jpg?v=1793606156",
+        "rows": [
+          [
+            "系列覆盖面积",
+            "1,500–5,000 m²"
+          ],
+          [
+            "刀片电机功率",
+            "2 × 636 W"
+          ],
+          [
+            "刀片转速",
+            "最高 6,000 rpm"
+          ],
+          [
+            "最大坡度",
+            "45°"
+          ],
+          [
+            "越障高度",
+            "最高 6 cm"
+          ],
+          [
+            "电池容量",
+            "最高 15 Ah"
+          ],
+          [
+            "充电功率",
+            "最高 315 W"
+          ]
+        ]
+      }
+    ]
   }
 }
