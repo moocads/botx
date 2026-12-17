@@ -1,4 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import type { Locale } from "@/i18n/routing";
+import { ProductJsonLd } from "@/lib/localized-metadata";
 import {
   formatProductPrice,
   type ProductId,
@@ -24,7 +26,7 @@ const productIdByNamespace: Record<GtProductNamespace, ProductId> = {
 
 type GtProductPageProps = {
   heroImage: string;
-  locale: string;
+  locale: Locale;
   mobileHeroImage: string;
   namespace: GtProductNamespace;
   specificationsImage: string;
@@ -46,24 +48,36 @@ export async function GtProductPage({
   const features = t.raw("features") as ProductFeature[];
   const highlights = t.raw("highlights") as ProductHighlight[];
   const specifications = t.raw("specifications.rows") as ProductSpecification[];
+  const productId = productIdByNamespace[namespace];
+  const title = t("hero.title");
+  const eyebrow = t("hero.eyebrow");
+  const lead = t("hero.lead");
+  const description = lead || eyebrow;
 
   return (
     <>
+      <ProductJsonLd
+        description={description}
+        locale={locale}
+        models={[{ id: productId, name: title, description, image: heroImage }]}
+        pathname={`/products/${productId}`}
+        title={title}
+      />
       <ProductHeroSection
         bookDemoLabel={common("bookDemo")}
         closeVideoLabel={common("close")}
-        eyebrow={t("hero.eyebrow")}
+        eyebrow={eyebrow}
         image={heroImage}
         imageAlt={t("hero.imageAlt")}
-        lead={t("hero.lead")}
+        lead={lead}
         mobileImage={mobileHeroImage}
         priceLines={[
           formatProductPrice(
-            productIdByNamespace[namespace],
+            productId,
             products("contactForPrice"),
           ),
         ]}
-        title={t("hero.title")}
+        title={title}
         videoUrl={t("hero.video")}
         watchVideoLabel={t("hero.watchVideo")}
       />

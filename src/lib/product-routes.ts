@@ -28,6 +28,11 @@ export const catalogProductSlugs = [
 export type CatalogProductSlug = (typeof catalogProductSlugs)[number];
 export type ProductDetailHref = `/products/${CatalogProductSlug | "gt3" | "gt5" | "gt7" | "et1"}`;
 
+export const bg1ModelImages = {
+  bg1: "https://cdn.pudutech.com/nav_product_BG_1_1_940b41c677.png",
+  bg1Pro: "https://cdn.pudutech.com/nav_product_BG_1_Pro_1_b196fdb002.png",
+};
+
 export function isCatalogProductSlug(value: string): value is CatalogProductSlug {
   return catalogProductSlugs.some((slug) => slug === value);
 }

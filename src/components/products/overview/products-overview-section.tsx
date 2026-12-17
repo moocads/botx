@@ -2,11 +2,12 @@ import { getTranslations } from "next-intl/server";
 import { Container } from "@/components/layout/container";
 import { Reveal } from "@/components/motion/reveal";
 import type { Locale } from "@/i18n/routing";
+import { breadcrumbSchema, JsonLd, localizedUrl, webPageSchema } from "@/lib/localized-metadata";
 import {
   formatProductPrice,
   type ProductId,
 } from "@/lib/product-pricing";
-import type { ProductDetailHref } from "@/lib/product-routes";
+import { bg1ModelImages, type ProductDetailHref } from "@/lib/product-routes";
 import { ProductCard } from "./product-card";
 
 interface ProductOverview {
@@ -50,8 +51,8 @@ const PRODUCTS: ProductOverview[] = [
   { id: "t300", image: "https://cdn.pudutech.com/nav_product_0dd9c73f5a.png", href: "/products/t300" },
   { id: "t600", image: "https://cdn.pudutech.com/nav_product_T600_536ed98413.png", href: "/products/t600" },
   { id: "t600Underride", image: "https://cdn.pudutech.com/nav_T600_09c8d0b9bb.png", href: "/products/t600-underride" },
-  { id: "bg1", image: "https://cdn.pudutech.com/nav_product_BG_1_1_940b41c677.png", href: "/products/pudu-bg1-series" },
-  { id: "bg1Pro", image: "https://cdn.pudutech.com/nav_product_BG_1_Pro_1_b196fdb002.png", href: "/products/pudu-bg1-series" },
+  { id: "bg1", image: bg1ModelImages.bg1, href: "/products/pudu-bg1-series" },
+  { id: "bg1Pro", image: bg1ModelImages.bg1Pro, href: "/products/pudu-bg1-series" },
   { id: "cc1", image: "https://cdn.pudutech.com/C7_puducc1_1f5b17c79f.png", href: "/products/cc1" },
   { id: "cc1Pro", image: "https://cdn.pudutech.com/nav_product_cc1_Pro_7de75f36ae.png", href: "/products/cc1-pro" },
   { id: "d9", image: "https://cdn.pudutech.com/pudu_d9_product_portrait_2026_11_31013b3c2e.png", href: "/products/d9" },
@@ -69,9 +70,33 @@ const PRODUCTS: ProductOverview[] = [
 
 export async function ProductsOverviewSection({ locale }: { locale: Locale }) {
   const t = await getTranslations({ locale, namespace: "Products" });
+  const breadcrumb = breadcrumbSchema(locale, "/products", t("hero.label"));
+  const page = webPageSchema({
+    locale,
+    pathname: "/products",
+    title: t("hero.title"),
+    description: t("hero.description"),
+    type: "CollectionPage",
+  });
+  const itemList = {
+    "@type": "ItemList",
+    "@id": `${page.url}#products`,
+    numberOfItems: PRODUCTS.length,
+    itemListElement: PRODUCTS.map(({ id, href }, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: t(`products.${id}.name`),
+      url: localizedUrl(href, locale),
+    })),
+  };
 
   return (
     <section className="bg-muted py-16">
+      <JsonLd nodes={[
+        { ...page, breadcrumb: { "@id": breadcrumb["@id"] }, mainEntity: { "@id": itemList["@id"] } },
+        breadcrumb,
+        itemList,
+      ]} />
       <Container>
         <Reveal>
           <div className="max-w-3xl">

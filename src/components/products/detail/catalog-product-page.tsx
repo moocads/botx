@@ -1,11 +1,12 @@
 import { getTranslations } from "next-intl/server";
 import { Section } from "@/components/layout/section";
 import type { Locale } from "@/i18n/routing";
+import { ProductJsonLd } from "@/lib/localized-metadata";
 import {
   catalogProductPriceIds,
   formatProductPrice,
 } from "@/lib/product-pricing";
-import type { CatalogProductSlug } from "@/lib/product-routes";
+import { bg1ModelImages, type CatalogProductSlug } from "@/lib/product-routes";
 import type { CatalogProductContent } from "./catalog-product-content";
 import { ProductCtaSection } from "./product-cta-section";
 import { ProductFeatureSection } from "./product-feature-section";
@@ -34,6 +35,17 @@ export async function CatalogProductPage({
       ? `${products(`products.${productId}.name`)} — ${price}`
       : price;
   });
+  const models = priceIds.map((id) => {
+    if (id === "bg1" || id === "bg1Pro") {
+      return {
+        id,
+        name: products(`products.${id}.name`),
+        description: products(`products.${id}.description`),
+        image: bg1ModelImages[id],
+      };
+    }
+    return { id, name: product.title, description: product.lead, image: product.image };
+  });
   const mediaPositions = new Map(
     product.blocks
       .filter((block) => block.kind === "feature" && block.feature.media)
@@ -42,6 +54,13 @@ export async function CatalogProductPage({
 
   return (
     <div className="overflow-x-clip">
+      <ProductJsonLd
+        description={product.lead}
+        locale={locale}
+        models={models}
+        pathname={`/products/${slug}`}
+        title={product.title}
+      />
       <ProductHeroSection
         bookDemoLabel={common("bookDemo")}
         closeVideoLabel={common("close")}
