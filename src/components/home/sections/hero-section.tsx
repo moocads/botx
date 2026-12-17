@@ -12,13 +12,13 @@ const SLIDE_CONFIG = {
   },
   mp2000: {
     id: "mp2000",
-    primaryHref: "/#featured-robots",
+    primaryHref: "/products/mp2000",
     image: "/images/home-slider/pudu-mp2000.jpg",
     mobileImage: "/images/home-slider/pudu-mp2000-mobile.jpg",
   },
   gt: {
     id: "gt-series",
-    primaryHref: "/#featured-robots",
+    primaryHref: "/products",
     image: "/images/home-slider/pudu-gt-series.jpg",
     mobileImage: "/images/home-slider/pudu-gt-series-mobile.jpg",
   },

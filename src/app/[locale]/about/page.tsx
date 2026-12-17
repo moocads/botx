@@ -54,7 +54,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
           mainEntity: { "@id": organizationSchema["@id"] },
           breadcrumb: { "@id": breadcrumb["@id"] },
         },
-        { ...organizationSchema, description: { "@value": description, "@language": page.inLanguage } },
+        organizationSchema,
         breadcrumb,
       ]} />
       <AboutHeroSection locale={locale} />

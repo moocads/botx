@@ -3,10 +3,19 @@ export const INTRO_CRITICAL_CSS = `
     position: fixed;
     inset: 0;
     z-index: 100;
-    display: grid;
+    display: none;
     place-items: center;
     overflow: hidden;
     background: #ffffff;
+  }
+
+  @media (scripting: enabled) {
+    .botx-intro { display: grid; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .botx-intro__wordmark { clip-path: none !important; }
+    .botx-intro__slogan, .botx-intro__caret { display: none; }
   }
 
   .botx-intro__content {

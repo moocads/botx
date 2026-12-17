@@ -31,7 +31,13 @@ export default async function BookDemoPage({ params }: BookDemoPageProps) {
   const t = await getTranslations({ locale, namespace: "BookDemo" });
   const title = t("eyebrow");
   const breadcrumb = breadcrumbSchema(locale, "/book-demo", title);
-  const page = webPageSchema({ locale, pathname: "/book-demo", title, description: t("bannerDescription") });
+  const page = webPageSchema({
+    locale,
+    pathname: "/book-demo",
+    title,
+    description: t("bannerDescription"),
+    type: "ContactPage",
+  });
 
   return (
     <>

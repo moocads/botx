@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import { ExternalLink, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import { siteConfig } from "@/lib/site-config";
@@ -8,15 +8,15 @@ import { Container } from "./container";
 import { SubscribeForm } from "./subscribe-form";
 
 const EXPLORE_LINKS = [
-  { key: "products", href: "/#products" },
+  { key: "products", href: "/products" },
   { key: "industries", href: "/#industries" },
   { key: "about", href: "/about" },
 ] as const;
 
 const SOLUTION_LINKS = [
-  { key: "cleaning", href: "/#products" },
-  { key: "materialHandling", href: "/#products" },
-  { key: "groundsCare", href: "/#products" },
+  { key: "cleaning", href: "/products/cc1" },
+  { key: "materialHandling", href: "/products/t300" },
+  { key: "groundsCare", href: "/products/gt7" },
 ] as const;
 
 export async function SiteFooter({ locale }: { locale: Locale }) {
@@ -45,13 +45,6 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
                 <MapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-brand-300" />
                 {t("location")}
               </span>
-              {/* <a
-                href={siteConfig.contact.phoneHref}
-                className="flex items-center gap-3 transition-colors hover:text-white"
-              >
-                <Phone aria-hidden="true" className="size-4 text-brand-300" />
-                {siteConfig.contact.phoneDisplay}
-              </a> */}
               <a
                 href={`mailto:${siteConfig.contact.email}`}
                 className="flex items-center gap-3 transition-colors hover:text-white"
@@ -100,17 +93,6 @@ export async function SiteFooter({ locale }: { locale: Locale }) {
                   >
                     {t(`solutionLinks.${item.key}`)}
                   </Link>
-                </li>
-              ))}
-            </ul>
-            <h2 className="mt-8 text-sm font-semibold tracking-widest uppercase">{t("socialMedia")}</h2>
-            <ul className="mt-4 flex flex-wrap gap-4 text-sm text-white/65">
-              {siteConfig.social.map((item) => (
-                <li key={item.label}>
-                  <a href={item.href} className="inline-flex items-center gap-1 transition-colors hover:text-white">
-                    {item.label}
-                    <ExternalLink aria-hidden="true" className="size-3" />
-                  </a>
                 </li>
               ))}
             </ul>

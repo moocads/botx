@@ -17,7 +17,7 @@ import {
   Warehouse,
   type LucideIcon,
 } from "lucide-react";
-import { motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { Button } from "@/components/ui/button";
 import { INDUSTRY_SHOWCASE } from "@/lib/motion";
 import { cn } from "@/lib/utils";
@@ -186,43 +186,45 @@ export function IndustriesShowcase({ items, intro, labels }: IndustriesShowcaseP
         aria-live={isPaused || reduceMotion ? "polite" : "off"}
         className="overflow-hidden bg-card lg:mt-8"
       >
-        <motion.div
-          key={activeItem.key}
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: reduceMotion ? 0 : INDUSTRY_SHOWCASE.fadeDuration }}
-        >
-          <div className="relative aspect-[4/3] overflow-hidden bg-muted">
-            <Image
-              src={activeItem.image}
-              alt={activeItem.imageAlt}
-              fill
-              sizes="(min-width: 1024px) 38vw, 100vw"
-              className="object-cover rounded-xl"
-            />
-          </div>
-
-          <div className="min-h-48 p-6 sm:p-8">
-            <div className="flex items-start justify-between gap-6">
-              <div>
-                <h3 className="mt-3 text-2xl font-semibold tracking-tight">
-                  {activeItem.name}
-                </h3>
-              </div>
-              <Button
-                type="button"
-                variant="ghost"
-                size="icon-sm"
-                aria-label={isPaused ? labels.playCarousel : labels.pauseCarousel}
-                onClick={() => setIsPaused((paused) => !paused)}
-                className="hidden lg:inline-flex"
-              >
-                {isPaused ? <Play aria-hidden="true" /> : <CirclePause aria-hidden="true" />}
-              </Button>
+        <AnimatePresence initial={false}>
+          <motion.div
+            key={activeItem.key}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: reduceMotion ? 0 : INDUSTRY_SHOWCASE.fadeDuration }}
+          >
+            <div className="relative aspect-[4/3] overflow-hidden bg-muted">
+              <Image
+                src={activeItem.image}
+                alt={activeItem.imageAlt}
+                fill
+                sizes="(min-width: 1024px) 38vw, 100vw"
+                className="object-cover rounded-xl"
+              />
             </div>
-            <p className="mt-4 leading-7 text-muted-foreground">{activeItem.description}</p>
-          </div>
-        </motion.div>
+
+            <div className="min-h-48 p-6 sm:p-8">
+              <div className="flex items-start justify-between gap-6">
+                <div>
+                  <h3 className="mt-3 text-2xl font-semibold tracking-tight">
+                    {activeItem.name}
+                  </h3>
+                </div>
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="icon-sm"
+                  aria-label={isPaused ? labels.playCarousel : labels.pauseCarousel}
+                  onClick={() => setIsPaused((paused) => !paused)}
+                  className="hidden lg:inline-flex"
+                >
+                  {isPaused ? <Play aria-hidden="true" /> : <CirclePause aria-hidden="true" />}
+                </Button>
+              </div>
+              <p className="mt-4 leading-7 text-muted-foreground">{activeItem.description}</p>
+            </div>
+          </motion.div>
+        </AnimatePresence>
       </div>
     </div>
   );

@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { BrandsSection } from "@/components/home/sections/brands-section";
-import { CategoriesSection } from "@/components/home/sections/categories-section";
 import { CtaSection } from "@/components/home/sections/cta-section";
 import { FeaturedProductsSection } from "@/components/home/sections/featured-products-section";
 import { HeroSection } from "@/components/home/sections/hero-section";

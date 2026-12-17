@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "BotX Robotics | 商用服务机器人",
-    "description": "面向清洁、配送、工业运输和场地养护场景的商用服务机器人解决方案。",
+    "title": "BOTX Robotics 加拿大 | 商用机器人与自动化",
+    "description": "BOTX 为加拿大企业提供商用清洁机器人、配送机器人、工业自动化与机器人集成服务。",
     "gt7Title": "PUDU GT7",
     "gt7Description": "了解 PUDU GT7 精密剪切滚刀式机器人割草机，以及 BotX Robotics 提供的部署与支持服务。",
     "gt5Title": "PUDU GT5",
@@ -128,8 +128,8 @@
   },
   "WhyBotx": {
     "label": "为什么选择 BotX",
-    "title": "从选型到支持的一站式机器人服务。",
-    "description": "从选择合适的平台，到部署和持续支持，BotX 帮助团队更有信心地将自动化投入实际运营。",
+    "title": "面向加拿大企业的商用机器人与自动化解决方案",
+    "description": "BOTX Robotics 由 {company} 运营，帮助加拿大各地的企业将机器人应用于日常运营。我们为商用清洁、物料搬运、配送和场地养护提供设备演示、部署、操作培训与持续技术支持。",
     "cta": "与我们的机器人团队交流",
     "services": {
       "selection": {

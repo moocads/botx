@@ -68,8 +68,8 @@ export function BookDemoForm({ products }: { products: ProductOption[] }) {
   const [step, setStep] = useState<1 | 2>(1);
   const [selectedProducts, setSelectedProducts] = useState<string[]>([]);
   const [submissionState, setSubmissionState] = useState<SubmissionState>("idle");
+  const [minimumDate, setMinimumDate] = useState<string>();
   const shouldReduceMotion = useReducedMotion();
-  const minimumDate = getTorontoDateString();
 
   function continueToBusinessDetails() {
     const form = formRef.current;
@@ -84,6 +84,7 @@ export function BookDemoForm({ products }: { products: ProductOption[] }) {
     }
 
     setSubmissionState("idle");
+    setMinimumDate(getTorontoDateString());
     setStep(2);
   }
 

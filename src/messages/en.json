@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "BotX Robotics | Commercial Service Robots",
-    "description": "Commercial service robots for cleaning, delivery, industrial, and groundskeeping applications.",
+    "title": "BOTX Robotics Canada | Commercial Robots & Automation",
+    "description": "BOTX provides commercial cleaning robots, delivery robots, industrial automation and robotics integration services for businesses across Canada.",
     "gt7Title": "PUDU GT7",
     "gt7Description": "Explore the PUDU GT7 precision-cut robotic reel mower, available with deployment and support from BotX Robotics.",
     "gt5Title": "PUDU GT5",
@@ -128,8 +128,8 @@
   },
   "WhyBotx": {
     "label": "Why BotX",
-    "title": "Robotics, delivered as a complete service.",
-    "description": "From choosing the right platform to deployment and ongoing support, BotX helps teams put automation to work with confidence.",
+    "title": "Commercial Robotics and Automation Solutions in Canada",
+    "description": "BOTX Robotics, operated by {company}, helps businesses across Canada integrate robots into their operations. We provide demonstrations, deployment, operator training and ongoing support for commercial cleaning, material handling, delivery and grounds maintenance.",
     "cta": "Talk to our robotics team",
     "services": {
       "selection": {

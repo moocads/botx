@@ -8,13 +8,14 @@ import { siteConfig } from "@/lib/site-config";
 import { cn } from "@/lib/utils";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Container } from "@/components/layout/container";
+import type { ProductDetailHref } from "@/lib/product-routes";
 
 export type HeroSlide = {
   id: string;
   title: string;
   description: string;
   primaryLabel: string;
-  primaryHref: "/products/et1" | "/#featured-robots";
+  primaryHref: ProductDetailHref | "/products";
   secondaryLabel: string;
   image: string;
   mobileImage: string;
@@ -80,7 +81,6 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
     >
       {slides.map((slide, index) => {
         const isActive = index === activeIndex;
-        const Heading = index === 0 ? "h1" : "h2";
         const desktopImage = getImageProps({
           alt: slide.imageAlt,
           height: 1800,
@@ -119,9 +119,9 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
      
             <Container className="absolute inset-x-0 top-1/3 z-10 -translate-y-1/2 sm:relative sm:inset-x-auto sm:top-auto sm:translate-y-0 sm:pb-16 sm:pt-12">
               <div className="mx-auto max-w-2xl text-center sm:mx-0 sm:text-left">
-                <Heading className="text-4xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
+                <h2 className="text-4xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
                   {slide.title}
-                </Heading>
+                </h2>
                 <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-white/80 sm:mx-0 sm:text-xl">
                   {slide.description}
                 </p>

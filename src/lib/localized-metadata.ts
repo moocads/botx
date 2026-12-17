@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { createElement } from "react";
+import { getPathname } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import { productPrices, type ProductId } from "@/lib/product-pricing";
 import { siteConfig } from "@/lib/site-config";
@@ -12,14 +13,15 @@ interface LocalizedMetadataOptions {
   description: string;
 }
 
-function localizedPath(pathname: string, locale: Locale) {
-  return locale === routing.defaultLocale
-    ? pathname
-    : `/${locale}${pathname === "/" ? "" : pathname}`;
+export function localizedUrl(pathname: string, locale: Locale) {
+  return new URL(getPathname({ href: pathname, locale }), siteConfig.url).toString();
 }
 
-export function localizedUrl(pathname: string, locale: Locale) {
-  return new URL(localizedPath(pathname, locale), siteConfig.url).toString();
+export function localizedAlternates(pathname: string) {
+  return Object.fromEntries([
+    ...routing.locales.map((locale) => [locale, localizedUrl(pathname, locale)]),
+    ["x-default", localizedUrl(pathname, routing.defaultLocale)],
+  ]);
 }
 
 export function createLocalizedMetadata({
@@ -28,7 +30,7 @@ export function createLocalizedMetadata({
   title,
   description,
 }: LocalizedMetadataOptions): Metadata {
-  const canonical = localizedPath(pathname, locale);
+  const canonical = localizedUrl(pathname, locale);
   const ogImage = new URL(siteConfig.ogImage, siteConfig.url).toString();
 
   return {
@@ -36,17 +38,14 @@ export function createLocalizedMetadata({
     description,
     alternates: {
       canonical,
-      languages: {
-        en: localizedPath(pathname, "en"),
-        zh: localizedPath(pathname, "zh"),
-        fr: localizedPath(pathname, "fr"),
-        "x-default": localizedPath(pathname, routing.defaultLocale),
-      },
+      languages: localizedAlternates(pathname),
     },
     openGraph: {
+      type: "website",
+      siteName: siteConfig.name,
       title,
       description,
-      url: localizedUrl(pathname, locale),
+      url: canonical,
       locale: locale === "zh" ? "zh_CN" : locale === "fr" ? "fr_CA" : "en_CA",
       images: [{ url: ogImage, alt: title }],
     },
@@ -77,18 +76,28 @@ export function JsonLd({ nodes }: { nodes: readonly SchemaNode[] }) {
 export const organizationSchema = {
   "@type": "Organization",
   "@id": organizationId,
-  name: siteConfig.name,
-  alternateName: siteConfig.shortName,
+  name: "BOTX Robotics",
+  legalName: siteConfig.legalName,
+  alternateName: [siteConfig.shortName, siteConfig.name],
   url: homeUrl,
   logo: new URL("/botx-logo.svg", siteConfig.url).toString(),
   email: siteConfig.contact.email,
+  description: "BOTX Robotics provides commercial robots, deployment, operator training and technical support for businesses across Canada.",
   areaServed: { "@type": "Country", name: "Canada" },
+  knowsAbout: [
+    "Commercial cleaning robots",
+    "Delivery robots",
+    "Industrial automation",
+    "Robotic material handling",
+    "Robotics integration",
+    "Grounds maintenance robots",
+  ],
 };
 
 export const websiteSchema = {
   "@type": "WebSite",
   "@id": websiteId,
-  name: siteConfig.name,
+  name: organizationSchema.name,
   alternateName: siteConfig.shortName,
   url: homeUrl,
   publisher: { "@id": organizationId },
@@ -101,7 +110,7 @@ export function webPageSchema({
   title,
   description,
   type = "WebPage",
-}: LocalizedMetadataOptions & { type?: "WebPage" | "AboutPage" | "CollectionPage" }) {
+}: LocalizedMetadataOptions & { type?: "WebPage" | "AboutPage" | "CollectionPage" | "ContactPage" }) {
   const url = localizedUrl(pathname, locale);
   return {
     "@type": type,
@@ -111,6 +120,7 @@ export function webPageSchema({
     description,
     inLanguage: schemaLanguages[locale],
     isPartOf: { "@id": websiteId },
+    publisher: { "@id": organizationId },
   };
 }
 
@@ -169,13 +179,14 @@ export async function ProductJsonLd({
       description,
       image: new URL(image, siteConfig.url).toString(),
       brand: { "@type": "Brand", name: "PUDU" },
+      manufacturer: { "@type": "Organization", name: "Pudu Robotics", url: "https://www.pudurobotics.com/" },
       ...(price !== null ? {
         offers: {
           "@type": "Offer",
           url: page.url,
           price,
           priceCurrency: "CAD",
-          seller: { "@type": "Organization", "@id": organizationId, name: siteConfig.name },
+          seller: { "@type": "Organization", "@id": organizationId, name: organizationSchema.name },
         },
       } : {}),
     };

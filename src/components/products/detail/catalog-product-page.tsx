@@ -113,6 +113,8 @@ export async function CatalogProductPage({
                 </ul>
               </Section>
             );
+          default:
+            throw new Error(`Invalid catalog block at position ${index + 1} for ${locale}/${slug}`);
         }
       })}
       <ProductCtaSection

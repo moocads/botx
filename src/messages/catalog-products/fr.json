@@ -7,7 +7,7 @@
     "video": "https://cdn.pudutech.com/PUDU_MP_2000_1080_aa11ea505a.mp4",
     "blocks": [
       {
-        "kind": "Faits saillants",
+        "kind": "highlights",
         "highlights": [
           {
             "title": "Plug-and-Play",
@@ -36,7 +36,7 @@
         ]
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Plug-and-Play, déploiement rapide",
           "description": "Grâce à la navigation multi-capteurs et à l’intelligence en périphérie, aucune modification du site, intégration de plateforme ou mise en œuvre complexe n’est nécessaire. La cartographie et la configuration rapides raccourcissent le déploiement et accélèrent la création de valeur.",
@@ -48,7 +48,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Intelligence AI-native, opérations autonomes",
           "description": "L’intelligence AI-native permet de détecter l’occupation des emplacements de stockage, de reconnaître les supports de charge et d’évaluer le gabarit de passage pour un fonctionnement autonome dans des entrepôts dynamiques. Elle réduit les contrôles manuels, les modifications du site et les opérations de mise en service.",
@@ -60,7 +60,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Reconnaissance IA des supports de charge",
           "description": "Prend en charge la palette standard à trois pistes et la palette à base périmétrique tout en apprenant automatiquement à reconnaître les supports de charge non standard pour un engagement précis des fourches et un transport stable. Compatible avec les palettes à trois pistes et à base périmétrique",
@@ -72,7 +72,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Reconnaissance IA des supports de charge",
           "description": "Compatible avec les supports de charge non standard",
@@ -84,7 +84,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Détection IA des emplacements, manutention fluide des palettes",
           "description": "Détecte l’occupation des emplacements de stockage et la position des palettes, puis sélectionne la bonne cible de prise ou de dépose et planifie l’itinéraire selon la tâche, afin de réaliser tout le cycle sans confirmation manuelle.",
@@ -96,7 +96,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Alignement adaptatif, insertion précise des fourches",
           "description": "S'adapte automatiquement aux palettes placées manuellement décalées jusqu'à 15 cm et inclinées jusqu'à 15°, minimisant ainsi l'intervention manuelle pour un fonctionnement fiable dans des environnements complexes.",
@@ -108,7 +108,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Évaluation intelligente du gabarit de passage",
           "description": "Détecte les dimensions et le contour de la charge afin de calculer en temps réel l’espace nécessaire à un passage sûr. Franchit des seuils jusqu’à 10 mm et des interstices jusqu’à 35 mm, même dans des environnements complexes.",
@@ -120,7 +120,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Orchestration intelligente de flotte",
           "description": "L’orchestration distribuée permet à chaque robot de prendre ses décisions et de planifier ses itinéraires de manière autonome, tandis que la communication entre robots assure une coordination efficace. Même hors ligne, la flotte continue de fonctionner de façon synchronisée.",
@@ -132,7 +132,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Insertion des fourches en 20 s, prise rapide",
           "description": "L’insertion des fourches s’effectue en 20 s. Avec une vitesse pouvant atteindre 1,6 m/s à vide et 1,2 m/s en charge, le robot réduit les temps de cycle, accélère le flux de matières et augmente le débit.",
@@ -144,7 +144,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Plus de capacité en allées étroites",
           "description": "Permet la prise de palettes à 90° dans des allées de seulement 2 m de large, avec un espacement entre palettes réduit à 15 cm. Optimise l’espace de stockage et accompagne la croissance sans extension du site.",
@@ -156,7 +156,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Sécurité par détection à 360°",
           "description": "Les caméras de profondeur, le LiDAR 3D et d'autres capteurs forment un système de sécurité multicouche qui détecte les personnes, l'équipement et les obstacles en temps réel. Même dans des environnements complexes à trafic mixte, il identifie les risques, évite les dangers et émet des avertissements clairs. Perception à 360° pour une navigation plus sûre",
@@ -168,7 +168,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Sécurité par détection à 360°",
           "description": "Obstacles dynamiques, évitement intelligent et arrêt",
@@ -180,7 +180,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Sécurité par détection à 360°",
           "description": "Obstacles statiques, recalcul autonome de l’itinéraire",
@@ -192,7 +192,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement flexible à deux modes",
           "description": "Bascule facilement entre les modes autonome et manuel : les tâches courantes sont exécutées de manière autonome, avec intervention de l’opérateur si nécessaire. Il combine ainsi efficacité de l’automatisation et maîtrise sur site pour un fonctionnement continu et fiable.",
@@ -204,7 +204,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement flexible à deux modes",
           "description": "",
@@ -216,7 +216,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Intégration IoT et contrôle flexible",
           "description": "Les tâches peuvent être lancées via PUDU Link, des API, des commandes vocales ou des boutons de tâche. L’intégration optionnelle avec les commandes d’ascenseur, les portes automatiques et d’autres équipements IoT permet un déclenchement flexible des tâches et une coordination des équipements selon les scénarios.",
@@ -228,7 +228,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Intégration IoT et contrôle flexible",
           "description": "",
@@ -240,7 +240,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Intégration IoT et contrôle flexible",
           "description": "",
@@ -252,7 +252,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Intégration IoT et contrôle flexible",
           "description": "",
@@ -264,7 +264,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fabrication",
           "description": "Alimenter le flux de matériaux aux points de contact critiques Livraison de matériel en bord de ligne",
@@ -277,7 +277,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Entrepôt",
           "description": "Manutention des palettes",
@@ -290,7 +290,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Logistique",
           "description": "Transfert en centre de distribution",
@@ -303,7 +303,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Aperçu du produit - Norme MP2000",
         "image": "https://cdn.pudutech.com/S14_fb76ac7a7e.webp",
         "rows": [
@@ -358,7 +358,7 @@
         ]
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Aperçu du produit - MP2000 Narrow Fork",
         "image": "https://cdn.pudutech.com/S14_fb76ac7a7e.webp",
         "rows": [
@@ -422,7 +422,7 @@
     "video": "https://cdn.pudutech.com/official-website/mt1/video_mt1_en.mp4",
     "blocks": [
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU MT1 : « Élimine » la saleté et les déchets",
           "description": "",
@@ -434,7 +434,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Aucun débris trop gros ou trop petit",
           "description": "Les brosses à double disque gèrent facilement les déchets plus gros, tels que les feuilles et les bouteilles. Elles ballaient dans le même temps efficacement les fines poussières et saletés afin de garantir qu’aucune petite particule ne subsiste suite au passage du robot.",
@@ -456,7 +456,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle actif de la poussière",
           "description": "Utilise une ventilation à pression négative à haut débit et un filtre efficace pour piéger les particules dans le bac à débris et éviter ainsi efficacement la pollution secondaire.",
@@ -468,7 +468,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Conçu pour les vastes sites",
           "description": "Ce robot est pensé pour traiter des surfaces allant jusqu’à 100 000 mètres carrés en offrant un nettoyage à sec de qualité professionnelle.",
@@ -480,7 +480,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Reconnaissance des déchets par l’IA",
           "description": "Le PUDU MT1 est équipé de caméras reposant sur l’IA capables de reconnaître et d’identifier différents types de déchets en temps réel. Il apprend et évolue donc en continu grâce à l’apprentissage profond et aux mises à jour de la base de données.",
@@ -492,7 +492,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage localisé par l’IA",
           "description": "Augmentation d'efficacité de 5 fois Ciblé et précis : le PUDU MT1 dispose d'un champ de vision ultra-large qui couvre aisément de vastes zones. Lors des patrouilles de routine, il détecte et nettoie efficacement les déchets, rendant le nettoyage plus intelligent et pratique.",
@@ -510,7 +510,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Adaptation parfaite aux environnements dynamiques",
           "description": "Positionnement intégré LiDAR SLAM + VSLAM : Le PUDU MT1 assure un fonctionnement flexible et adaptatif, s’ajustant rapidement aux environnements dynamiques.",
@@ -522,7 +522,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Sécurité multi-capteur",
           "description": "Grâce à sa perception tridimensionnelle des profondeurs et à la fusion de ses multiples capteurs pour la navigation et l’évitement des obstacles, le MT1 est capable de naviguer facilement dans les espaces complexes.",
@@ -534,7 +534,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Navigation dans les passages étroits",
           "description": "",
@@ -553,7 +553,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage des bords sans espace",
           "description": "",
@@ -566,7 +566,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Poignée de direction extensible",
           "description": "Cette fonctionnalité est particulièrement utile pour les interventions manuelles, permettant au personnel de déplacer sans effort le robot entre les zones.",
@@ -579,7 +579,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Conception modulaire",
           "description": "Le bac à déchets et autres consommables de nettoyage sont dotés de conceptions modulaires à dégagement rapide pour un entretien et un remplacement faciles.",
@@ -599,7 +599,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Station à vidage automatique",
           "description": "Vidage déclenché → Retour à la station → Vidage automatique → Reprise du nettoyage\nLe PUDU MT1 rejoint automatiquement la station et vide les déchets dans une poubelle installée sur site. Il retourne ensuite sur sa zone de travail et reprend le nettoyage sans intervention manuelle.",
@@ -611,7 +611,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement continu 24h/24 et 7j/7",
           "description": "Avec sa longue autonomie, sa charge rapide et son retour à la base automatisé, le PUDU MT1 fonctionne 24 heures/24 et 7 jours/7, complétant trois cycles de charge complète par jour pour assurer un nettoyage continu.",
@@ -633,7 +633,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Ascenseurs",
           "description": "",
@@ -646,7 +646,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Portes électroniques",
           "description": "",
@@ -659,7 +659,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU Link",
           "description": "",
@@ -672,7 +672,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "设计美学",
           "description": "Ce produit intègre habilement des formes carrées et circulaires, mettant en valeur une esthétique technologique minimaliste. Les lignes lisses et le design courbé des côtés de la carrosserie confèrent un fort sentiment de performance. En termes de composants fonctionnels, la connexion fluide entre la poubelle et la carrosserie met en valeur sa grande capacité. Le schéma de couleurs entièrement noir, combiné à divers matériaux et un savoir-faire artisanal, crée une riche impression de superposition, améliorant la texture et la durabilité. Dans l'interaction homme-robot, la poignée rétractable innovante et le design de l'écran à décollage rapide améliorent considérablement le confort et la commodité de l'utilisateur. La couverture avant rabattable optimise encore davantage l'expérience de maintenance. Le design global atteint un équilibre parfait entre fonctionnalité et esthétique.",
@@ -696,7 +696,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Présentation du produit",
         "image": "https://cdn.pudutech.com/official-website/mt1/S13-1.webp",
         "rows": [
@@ -735,7 +735,7 @@
         ]
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Station de vidage automatique",
         "image": "https://cdn.pudutech.com/Auto_dumping_Station_2_65c3d0c98c.webp",
         "rows": [
@@ -774,7 +774,7 @@
         ]
       },
       {
-        "kind": "Notes",
+        "kind": "notes",
         "notes": [
           "Station à vidage automatique et boîte à déchets sont des accessoires associés optionnels."
         ]
@@ -789,7 +789,7 @@
     "video": "https://cdn.pudutech.com/mt1_max_en_e4929448aa.mp4",
     "blocks": [
       {
-        "kind": "Faits saillants",
+        "kind": "highlights",
         "highlights": [
           {
             "title": "Intégration de la perception 3D",
@@ -826,7 +826,7 @@
         ]
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Perception 3D améliorée",
           "description": "Équipé d'un système de perception 3D (3D LiDAR + fusion multi-capteurs), MT1 Max cartographie précisément les environnements, détecte les obstacles en temps réel et navigue efficacement même sous de hauts plafonds, la nuit ou en cas de fortes interférences, garantissant des performances fiables pour les tâches de nettoyage complexes.",
@@ -838,7 +838,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Élimine toute saleté et déchet de l'établissement",
           "description": "MT1 Max élimine tout, des mégots de cigarette et bouts de papier aux grandes bouteilles, en un seul passage.",
@@ -864,7 +864,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage automatique du filtre",
           "description": "Nettoie automatiquement le filtre pour une boucle intégrée d'opération et de maintenance, minimisant l'intervention manuelle et maximisant la productivité continue.",
@@ -876,7 +876,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage Magique",
           "description": "MT1 Max dispose d'une architecture double puce pour un traitement IA plus rapide et précis avec redondance intégrée. La collaboration matériel-logiciel synchronise capteurs et moteurs, permettant nettoyage adaptatif IA, reconnaissance des déchets et nettoyage ciblé.",
@@ -888,7 +888,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Stratégie de nettoyage adaptatif IA",
           "description": "Adaptation du mode de nettoyage : Mode léger déclenchent une réduction automatique de puissance pour éviter la dispersion ; mode lourd augmentent la puissance pour un nettoyage en profondeur.\nAdaptation de la posture : Ajuste automatiquement l'angle pour guider les débris dans l'espace entre les deux brosses, réduisant les oublis.",
@@ -900,7 +900,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Évitement dynamique des véhicules",
           "description": "MT1 Max propose un système d'évitement d'obstacles entièrement amélioré avec LiDAR 3D, permettant une évitement dynamique plus intelligente et des stratégies différenciées. MT1 Max peut s'arrêter pour laisser passer les véhicules, s'arrêter aux entrées de voie ou s'écarter tout en gardant l'itinéraire dégagé et la circulation intacte.",
@@ -913,7 +913,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Évitement des piétons et animaux",
           "description": "Réagit rapidement aux mouvements soudains ou au passage d'animaux, renforçant la sécurité globale.",
@@ -926,7 +926,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Station de vidage automatique",
           "description": "Vidage déclenché → Retour à la station → Vidage automatique → Reprise du nettoyage\nLe PUDU MT1 rejoint automatiquement la station et vide les déchets dans une poubelle installée sur site. Il retourne ensuite sur sa zone de travail et reprend le nettoyage sans intervention manuelle.",
@@ -938,7 +938,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Interaction Active Intelligente",
           "description": "MT1 Max propose des améliorations multidimensionnelles de sécurité. Alliant protection structurelle à des réponses intelligentes, ainsi qu'aux alertes sonores et visuelles, à la montée de pente et au dépassement des obstacles, ainsi qu'à l'évitement proactif de la pluie, il détecte activement son environnement et y réagit intelligemment. Une étanchéité IP54 complète protège contre l'entrée de poussière et les pulvérisations d'eau pour une fiabilité constante. Capteur de gouttes d'eau* : détecte automatiquement les gouttes d'eau et déclenche un mode d'évitement protecteur, guidant le robot vers des zones sûres tout en réduisant les risques électriques.",
@@ -950,7 +950,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Interaction Active Intelligente",
           "description": "Équipé d'un gyrophare de 1,2 mètre et d'un projecteur de sécurité, associés à des alarmes sonores et visuelles, MT1 Max améliore la visibilité pour piétons et véhicules, prévenant activement les risques potentiels.",
@@ -962,7 +962,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement continu 24h/24 et 7j/7",
           "description": "Batteries haute capacité, charge rapide et technologie d'auto-docking assurent un fonctionnement continu 24h/24 pour répondre aux besoins de nettoyage intensif sans interruption.",
@@ -974,7 +974,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Ascenseurs",
           "description": "",
@@ -987,7 +987,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Portes électroniques",
           "description": "",
@@ -1000,7 +1000,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU Link",
           "description": "",
@@ -1013,7 +1013,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Présentation du produit",
         "image": "https://cdn.pudutech.com/parameters_robot_db8ac9e6cc.png",
         "rows": [
@@ -1064,13 +1064,13 @@
         ]
       },
       {
-        "kind": "Notes",
+        "kind": "notes",
         "notes": [
           "*Ne pas effectuer de nettoyage par temps extrême."
         ]
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Spécifications de la station à vidage automatique",
         "image": "https://cdn.pudutech.com/Auto_dumping_Station_2_1c1016d164.webp",
         "rows": [
@@ -1118,7 +1118,7 @@
     "video": "https://cdn.pudutech.com/mt1_vac_en_2782175e1b.mp4",
     "blocks": [
       {
-        "kind": "Faits saillants",
+        "kind": "highlights",
         "highlights": [
           {
             "title": "Aspiration puissante",
@@ -1147,7 +1147,7 @@
         ]
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Double efficacité, nettoyage sans poussière",
           "description": "Aspirations profonde à double ventilateur : dotée d'un nouveau système à double conduit d'air indépendant, l'efficacité d'aspiration est augmentée de 200 %. La forte aspiration empêche la poussière de se diffuser, permettant de gérer efficacement divers sols complexes.",
@@ -1159,7 +1159,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Aspiration puissante pour un nettoyage en profondeur",
           "description": "Une puissance d'aspiration élevée élimine facilement la saleté incrustée et les débris tenaces.",
@@ -1171,7 +1171,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Large couverture de nettoyage",
           "description": "Largeur d'aspiration extra-large de 55 cm : par rapport à la plupart des aspirateurs commerciaux traditionnels, chaque passage couvre deux fois plus de surface, réduisant considérablement le temps de nettoyage et améliorant l'efficacité.",
@@ -1183,7 +1183,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Séparation poussière/déchets, nettoyage longue durée",
           "description": "Le système de grande capacité gère le nettoyage de grandes surfaces en un seul passage, réduisant significativement les vidanges fréquentes.",
@@ -1205,7 +1205,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Filtration de l'air ultra‑fine",
           "description": "Le système de filtration de qualité HEPA capture plus de 98 % des particules aussi petites que 0,3 μm, aidant à maintenir un air pur tout au long du processus de nettoyage. Pour des besoins de filtration plus élevés, un filtre HEPA 13 en option est disponible, offrant un rendement allant jusqu'à 99,97 %.",
@@ -1217,7 +1217,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Adaptation parfaite aux environnements dynamiques",
           "description": "Positionnement intégré LiDAR SLAM + VSLAM : Le PUDU MT1 assure un fonctionnement flexible et adaptatif, s’ajustant rapidement aux environnements dynamiques.",
@@ -1229,7 +1229,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Pour tapis et sols durs",
           "description": "La reconnaissance des sols par IA identifie en temps réel tapis et sols durs, ajustant automatiquement l'aspiration et la vitesse des brosses. Elle protège les surfaces délicates tout en assurant un nettoyage efficace et puissant.",
@@ -1241,7 +1241,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage ciblé intelligent",
           "description": "Détection par vision IA et planification intelligente de trajectoire : avec un large champ de vision, le MT1 Vac peut scanner de grandes zones, détecter les déchets lors de l'inspection et les nettoyer immédiatement — rendant le nettoyage plus intelligent et pratique.",
@@ -1253,7 +1253,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Maintenance aisée, remplacements sans outils",
           "description": "Les composants modulaires sont conçus pour un remplacement rapide. Serpillière à poussière, bac à poussière, poubelle, brosse à rouleau et brosses latérales se changent en quelques secondes sans outil — réduisant le temps et le coût de maintenance.",
@@ -1265,7 +1265,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage bord à bord",
           "description": "Propulsé par des capteurs de haute précision et des algorithmes dynamiques, il reste au plus près des murs et des piliers pour assurer un nettoyage bord à bord sans zone manquée.",
@@ -1277,7 +1277,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement à faible dégagement de 52 cm",
           "description": "Se glisse facilement sous les étagères et les canapés pour nettoyer les zones difficiles d'accès et les coins.",
@@ -1289,7 +1289,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Dégagement de chemin de 75 cm et évitement intelligent des obstacles",
           "description": "Navigue aisément dans les allées étroites. Combine reconnaissance d'obstacles en temps réel et reroutage intelligent pour gérer en toute sécurité des agencements complexes.",
@@ -1301,7 +1301,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "kit d'aspiration manuelle",
           "description": "L'extension à aspirateur manuel permet de nettoyer les flancs, les murs et les surfaces vitrées du canapé. Une portée flexible vers les bords, les surfaces hautes et les objets de meublesse — des zones auxquelles les robots ordinaires ont du mal à accéder — pour un nettoyage sur tout l'espace.",
@@ -1313,7 +1313,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Autonomie prolongée, performance continue",
           "description": "Avec une grande batterie, un système de charge rapide et une station de charge automatique, le MT1 Vac prend en charge un fonctionnement 24/7 — toujours prêt pour des besoins de nettoyage fréquents.",
@@ -1325,7 +1325,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Ascenseurs",
           "description": "",
@@ -1338,7 +1338,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Portes électroniques",
           "description": "",
@@ -1351,7 +1351,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU Link",
           "description": "",
@@ -1364,7 +1364,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Présentation du produit",
         "image": "https://cdn.pudutech.com/product_overview_e76e5ebf8c.png",
         "rows": [
@@ -1436,7 +1436,7 @@
     "video": "https://cdn.pudutech.com/D5_1080p_eefa98e614.mp4",
     "blocks": [
       {
-        "kind": "Faits saillants",
+        "kind": "highlights",
         "highlights": [
           {
             "title": "Plateforme informatique haute performance de 275 TOPS",
@@ -1465,7 +1465,7 @@
         ]
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Navigation autonome avec perception 360°",
           "description": "",
@@ -1477,7 +1477,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Informatique haute performance",
           "description": "Basé sur l’architecture double processeur NVIDIA Orin + RK3588, offrant jusqu’à 275 TOPS de puissance de calcul. Système à chambre à vapeur et double ventilation pour un fonctionnement stable même sous forte charge continue.",
@@ -1489,7 +1489,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Perception de précision 360°",
           "description": "Deux LiDARs sphériques 96 lignes* combinés à quatre caméras fisheye créent un système de perception à couverture complète, permettant un positionnement centimétrique et une évitement dynamique précis des obstacles.",
@@ -1501,7 +1501,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mobilité tout-terrain adaptée aux environnements complexes",
           "description": "Franchit facilement des marches de 25 cm et des pentes de 45°. Vitesse jusqu’à 5 m/s pour des déplacements rapides et stables en milieu urbain ou hors route.",
@@ -1513,7 +1513,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Conçu pour fonctionner de manière fiable dans des conditions extérieures exigeantes",
           "description": "Le PUDU D5 fonctionne dans une large plage de températures, prend en charge les démarrages à froid jusqu'à -10°C et bénéficie d'une protection IP67 pour garantir des performances fiables sous la pluie, la neige, la poussière et dans des conditions climatiques variables.",
@@ -1525,7 +1525,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Conçu pour fonctionner de manière fiable dans des conditions extérieures exigeantes",
           "description": "",
@@ -1537,7 +1537,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Interaction multimodale",
           "description": "D5 combine commande vocale et gestuelle avec plus de 10 gestes naturels, via détection profonde et matrice de 6 micros. Réduction de bruit AI et localisation sonore pour des réponses précises même en environnement bruyant.",
@@ -1550,7 +1550,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Suivi intelligent",
           "description": "Avec évitement dynamique et prédiction de trajectoire, D5 suit précisément l’utilisateur en zone dense, adaptant sa trajectoire en temps réel pour un déplacement fluide et sûr.",
@@ -1563,7 +1563,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Vision & contrôle à distance, toujours sous contrôle",
           "description": "Système de contrôle RCOS : surveillez l’état en temps réel et envoyez des commandes instantanément.\nFlux vidéo : vues panoramiques en direct des caméras pour une visibilité complète sur site.",
@@ -1575,7 +1575,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Caisse de livraison métallique",
           "description": "Architecture ouverte compatible avec modules tels que caisses de livraison et nacelles d’inspection—idéal pour sécurité, inspection, logistique, recherche, etc.",
@@ -1588,7 +1588,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Kit d’inspection",
           "description": "",
@@ -1601,7 +1601,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Station de charge",
           "description": "",
@@ -1614,7 +1614,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Deux formes, maîtrise totale du terrain",
           "description": "",
@@ -1626,7 +1626,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "PUDU D5",
         "image": "https://cdn.pudutech.com/PUDU_D5_567f811337.png",
         "rows": [
@@ -1693,7 +1693,7 @@
         ]
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "PUDU D5-W",
         "image": "https://cdn.pudutech.com/PUDU_D5_W_f7d5d1671d.png",
         "rows": [
@@ -1760,7 +1760,7 @@
         ]
       },
       {
-        "kind": "Notes",
+        "kind": "notes",
         "notes": [
           "1. Certaines fonctionnalités ne sont pas encore disponibles ; veuillez consulter la documentation produit la plus récente.",
           "2. Le produit est mis à jour en continu. La version livrée peut différer légèrement des supports promotionnels. Veuillez confirmer les détails avec votre commercial.",
@@ -1779,7 +1779,7 @@
     "video": "https://cdn.pudutech.com/official-website/pudush/screen01/video_pudush1.mp4",
     "blocks": [
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Ne laisse aucune saleté derrière lui",
           "description": "Comparé à une serpillière classique, SH1 économise 80 % sur l'utilisation d'eau et de produits nettoyants et réduit le temps de nettoyage de 70 %. Un nettoyage puissant à haute pression et haute fréquence dissout rapidement même les taches les plus dures, restaurant instantanément le sol à un état impeccable. 27 KG Pression de la brosse 350 tr/min Vitesse de la brosse 70% Efficacité de nettoyage 80% Utilisation de l'eau et des solutions",
@@ -1791,7 +1791,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Capacité de nettoyage et séchage instantané",
           "description": "20000pa Puissance d'aspiration Le puissant moteur sans balais et la raclette sèchent le sol rapidement et efficacement, évitant la pollution secondaire et offrant un excellent résultat de nettoyage.",
@@ -1803,7 +1803,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Séparation air-liquide-débris",
           "description": "Le PUDU SH1 dispose d'un réservoir d'eaux usées pionnière sur le marché avec un système de séparation air-solide-liquide, séparant sans effort les gaz, liquides et particules solides, facilitant un traitement fluide pour les déchets humides et secs, et éliminant le risque d'obstructions des drains. [*]",
@@ -1815,7 +1815,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage multidimensionnel",
           "description": "",
@@ -1827,7 +1827,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage vertical des surfaces",
           "description": "Équipé d’accessoires innovants, le PUDU SH1 excelle dans le nettoyage des surfaces verticales et élimine efficacement la saleté des vitrines en verre, des murs carrelés, des miroirs et des fenêtres, tout cela en toute simplicité et avec une grande précision.",
@@ -1840,7 +1840,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage des zones mortes",
           "description": "Équipé de accessoires spécialisés, le PUDU SH1 étend sans effort ses capacités de nettoyage, garantissant que même les zones les plus difficiles d'accès restent impeccables.",
@@ -1853,7 +1853,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage horizontal des surfaces",
           "description": "",
@@ -1866,7 +1866,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage des espaces à profil bas",
           "description": "",
@@ -1879,7 +1879,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage Surround à 360°",
           "description": "",
@@ -1892,7 +1892,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage des bords",
           "description": "",
@@ -1905,7 +1905,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Normal",
           "description": "",
@@ -1918,7 +1918,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Intense",
           "description": "",
@@ -1931,7 +1931,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "ÉCO",
           "description": "",
@@ -1944,7 +1944,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Accessoire ÉCO",
           "description": "",
@@ -1957,7 +1957,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Peu de résidus",
           "description": "",
@@ -1970,7 +1970,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Trempage",
           "description": "",
@@ -1983,7 +1983,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "产品配件",
           "description": "",
@@ -1996,7 +1996,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Aspiration d’eau",
           "description": "",
@@ -2009,7 +2009,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Brosse max.",
           "description": "",
@@ -2022,7 +2022,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Restauration",
           "description": "",
@@ -2035,7 +2035,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyeur sous contrat",
           "description": "",
@@ -2048,7 +2048,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Supermarché",
           "description": "",
@@ -2061,7 +2061,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Soins de Santé",
           "description": "",
@@ -2074,7 +2074,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Vente au détail",
           "description": "",
@@ -2087,7 +2087,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Transport",
           "description": "",
@@ -2100,7 +2100,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Hôtels",
           "description": "",
@@ -2113,7 +2113,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fabrication",
           "description": "",
@@ -2126,7 +2126,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Éducation",
           "description": "",
@@ -2139,7 +2139,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Plus",
           "description": "",
@@ -2152,7 +2152,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Surveillance des composants",
           "description": "Réservoir de récupération plein, réservoir de solution faible, défaillance moteur à vide, défaillance moteur de balaise.",
@@ -2165,7 +2165,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Surveillance des consommables",
           "description": "Brosses à récurer, tampons de polissage, lames de raclette.",
@@ -2178,7 +2178,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Formation à l’écran",
           "description": "Fournit des instructions complètes à l’utilisateur, notamment pour l’entretien de la batterie, la sélection du type de brosse, la fonctionnalité de la raclette et l’entretien du réservoir d’eau, avec des manuels d’installation intuitifs et des vidéos d’instruction.",
@@ -2191,7 +2191,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Rapport de nettoyage PUDU",
           "description": "Recevez des notifications post-nettoyage qui fournissent des informations sur votre session de nettoyage. Vous obtiendrez des rapports détaillés sur la durée du nettoyage, l’utilisation d’eau et la zone nettoyée, pour obtenir une vue d’ensemble de vos performances de nettoyage une fois le travail terminé.",
@@ -2203,7 +2203,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Conception modulaire",
           "description": "La conception à dégagement rapide du PUDU SH1 simplifie le processus de nettoyage et d’entretien. Les brosses à récurer, les raclettes, les réservoirs d’eau et les batteries sont tous conçus pour être facilement retirés et remis en place, permettant un entretien sans tracas et un délai d’exécution efficace.",
@@ -2215,7 +2215,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Présentation du produit",
         "image": "https://cdn.pudutech.com/official-website/pudush/robot-pudush.png",
         "rows": [
@@ -2270,7 +2270,7 @@
         ]
       },
       {
-        "kind": "Notes",
+        "kind": "notes",
         "notes": [
           "* : Le panier du filtre interne doit être acheté séparément."
         ]
@@ -2284,7 +2284,7 @@
     "mobileImage": "https://cdn.pudutech.com/S1_head_h5_3dceffdaea.webp",
     "blocks": [
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU T150 Lifting",
           "description": "Le PUDU T150 Lifting présente une hauteur maximale de levage de 2,36 in (60 mm), conçue pour les tâches de levage et de transport de matériaux dans des environnements industriels et d'entrepôt, offrant une performance automatisée de manipulation efficace et stable.\nPropulsé par une fusion multi-capteurs, il perçoit en continu les caractéristiques environnementales et la distribution des obstacles pour construire des cartes de haute précision permettant une localisation et une navigation autonomes. Lors de l'attribution des tâches, le système planifie de manière autonome les itinéraires optimaux basés sur des trajectoires cartographiées et des points de passage, et exécute des opérations de transport stables, permettant un flux continu et automatisé des matériaux dans des environnements complexes.",
@@ -2296,7 +2296,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU T150 Standard",
           "description": "Le PUDU T150 est un robot de livraison industrielle conçu pour des applications de charge utile pesant 330 lb (150 kg), axé sur un déploiement rapide, un fonctionnement stable et un haut rendement, abaissant efficacement la barrière à l'automatisation industrielle pour les fabricants et les opérateurs logistiques.\nConstruit autour d'un châssis porteur de haute résistance, il présente une architecture très ouverte et une interface tactile intuitive pour une utilisation facile et une intégration rapide. Il convient parfaitement aux environnements d'entreposage de petits articles et à l'intralogistique dans des secteurs tels que l'électronique 3C, les composants plastiques, les biens de consommation à grande rotation, les cosmétiques et la mode rapide.\nLe T150 intègre des fonctionnalités IoT fondamentales, incluant l'accès autonome aux ascenseurs, le passage des portails/tourniquets et les fonctions d'appel à distance, permettant une opération flexible dans des environnements industriels complexes. Il offre également des interfaces matérielles et logicielles étendues pour l'intégration et l'expansion matérielle, aidant les utilisateurs à construire rapidement un système logistique automatisé stable et évolutif.",
@@ -2308,7 +2308,7 @@
         }
       },
       {
-        "kind": "Faits saillants",
+        "kind": "highlights",
         "highlights": [
           {
             "title": "Déploiement rapide d'une heure",
@@ -2337,7 +2337,7 @@
         ]
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Installation et lancement en 60 minutes ou moins",
           "description": "Aucune modification du site requise. Cartographie embarquée avec auto-réseautage multi-robot—sans serveurs locaux ni déploiement réseau. Véritable robotique industrielle plug-and-play.",
@@ -2363,7 +2363,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Navigation de précision et stabilité",
           "description": "La localisation VSLAM + LiDAR SLAM permet une adaptation en temps réel à des environnements dynamiques, offrant un positionnement précis et un fonctionnement stable dans des conditions complexes pour une production ininterrompue.",
@@ -2375,7 +2375,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Conception monocoque de qualité aérospatiale",
           "description": "Des matériaux aérospatiaux à haute résistance et une conception monocoque assurent une résistance supérieure aux chocs. Conçu pour des cycles de travail intensifs, il garantit 5 ans de fonctionnement fiable et à haute efficacité.",
@@ -2387,7 +2387,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement intuitif, utilisabilité instantanée",
           "description": "Le T150 dispose d'un écran tactile intégré alimenté par un système d'exploitation propriétaire pour la distribution directe des tâches, le changement de mode et la configuration, supportant les pagers-boutons, le lien PUDU et l'intégration API pour un fonctionnement intuitif et efficace.",
@@ -2399,7 +2399,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Navigation stable dans les rayons à allées étroites",
           "description": "Intégrant deux caméras RGBD et un LiDAR double 360° avec une navigation multi-niveaux pilotée par IA et une capacité d'évitement d'obstacles, ce robot assure un positionnement précis et un fonctionnement fluide et stable dans des environnements industriels complexes.",
@@ -2412,7 +2412,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement flexible dans des voies non standard",
           "description": "",
@@ -2425,7 +2425,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement sécurisé dans le trafic mixte homme-robot",
           "description": "",
@@ -2438,7 +2438,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Évitement rapide des obstacles dans les passages confinés",
           "description": "",
@@ -2451,7 +2451,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Certifié de qualité industrielle",
           "description": "Respectant les normes rigoureuses ISO 3691-4 et détenant une certification CE spécifique à l'industrie, ce robot garantit la sécurité opérationnelle et la stabilité de la production grâce à une conformité professionnelle et à l'assurance qualité.",
@@ -2464,7 +2464,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Échange rapide de batteries",
           "description": "Avec un échange rapide de batterie, une recharge automatique et des options d'alimentation filaire, le T150 offre une disponibilité 24h/24 et 7j/7. Cet écosystème d'alimentation flexible optimise le débit d'usine et maximise le retour sur investissement de la production.",
@@ -2477,7 +2477,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Charge automatique",
           "description": "",
@@ -2490,7 +2490,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Chargement filaire",
           "description": "",
@@ -2503,7 +2503,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des portiques",
           "description": "",
@@ -2516,7 +2516,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des ascenseurs",
           "description": "",
@@ -2529,7 +2529,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Appel par téléavertisseur",
           "description": "",
@@ -2542,7 +2542,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU Link",
           "description": "",
@@ -2555,7 +2555,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Livraison en boucle intralogistique",
           "description": "",
@@ -2568,7 +2568,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Réapprovisionnement et récupération de matériel",
           "description": "",
@@ -2581,7 +2581,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Manutention inter-lignes des matériaux",
           "description": "",
@@ -2594,7 +2594,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Livraison de composants et pièces",
           "description": "",
@@ -2607,7 +2607,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Collecte et distribution en entrepôt",
           "description": "",
@@ -2620,7 +2620,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Aperçu du produit - T150 Lifiting",
         "image": "https://cdn.pudutech.com/S11_1_parameters_robot_6d20b37304.png",
         "rows": [
@@ -2683,7 +2683,7 @@
         ]
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Aperçu du produit - Norme T150",
         "image": "https://cdn.pudutech.com/S11_1_parameters_robot_385c810393.png",
         "rows": [
@@ -2751,7 +2751,7 @@
     "video": "https://cdn.pudutech.com/official-website/pudut300/t300_en.mp4",
     "blocks": [
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU T300 Standard",
           "description": "Le PUDU T300 Standard est un robot de transport conçu pour la manutention de matériaux industriels et la livraison commerciale de charges lourdes. Il offre des performances efficaces et stables pour les opérations intensives.\n Conçu autour d'un châssis porteur haute résistance, il offre une grande ouverture et une excellente évolutivité. Son écran tactile interactif améliore la facilité d'utilisation et l'efficacité opérationnelle.\n Avec une charge utile maximale de 661 lbs (300 kg), il prend en charge l'accès aux ascenseurs, l'intégration aux portes et portiques ainsi que l'appel à distance, permettant des opérations continues entre différents espaces. Il propose également de nombreuses interfaces matérielles et logicielles pour une intégration aisée aux systèmes d'entreprise, ainsi que des possibilités d'extension et de développement secondaire afin de répondre à des besoins sectoriels variés.",
@@ -2763,7 +2763,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU T300 Lifting",
           "description": "Le PUDU T300 à levage offre une hauteur de levage maximale de 60 mm (2.36 in). Il est conçu pour les opérations de levage et de transfert de matériaux dans les environnements industriels et commerciaux, permettant une manutention automatisée efficace et flexible.\n Grâce à la fusion multisensorielle, il perçoit les caractéristiques de l'environnement et la répartition des obstacles afin de construire des cartes haute précision pour la localisation et la navigation autonomes. Une fois la tâche attribuée, le système planifie de manière autonome l'itinéraire optimal à partir des chemins et points de passage de la carte, puis exécute le transport pour assurer un flux de matériaux continu et automatisé.",
@@ -2775,7 +2775,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Intégration du T300 aux processus de livraison industrielle",
           "description": "",
@@ -2787,7 +2787,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Spécifications clés",
           "description": "500 mm\n835 mm\n1350 mm",
@@ -2817,7 +2817,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mode de livraison automatique",
           "description": "Le T300 peut naviguer de manière autonome et livrer des marchandises vers toute destination définie. Les cartes peuvent également être ajustées rapidement afin de s'adapter aux changements de la ligne de production.",
@@ -2830,7 +2830,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mode de suivi",
           "description": "Le T300 utilise la reconnaissance visuelle pour permettre à plusieurs robots de se mettre en file et de se suivre de manière ordonnée. Ce système est principalement utilisé pour la préparation des matériaux et le transport de marchandises diverses.",
@@ -2843,7 +2843,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mode d'assistance électrique",
           "description": "Lorsqu'une intervention manuelle est nécessaire pour certaines tâches ou pour la création de cartes, le système d'assistance électrique du T300 facilite la poussée manuelle et améliore l'efficacité ainsi que le confort de livraison.",
@@ -2856,7 +2856,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mode standard",
           "description": "La diversification des applications améliore considérablement l'adaptabilité et la polyvalence du robot, tout en augmentant l'efficacité opérationnelle et en simplifiant les procédures afin d'assurer un processus de livraison plus efficace, fluide et continu.",
@@ -2869,7 +2869,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mode étagère",
           "description": "",
@@ -2882,7 +2882,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mode de levage",
           "description": "",
@@ -2895,7 +2895,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mode de remorquage",
           "description": "",
@@ -2908,7 +2908,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU VSLAM+",
           "description": "Cela permet au PUDU T300 de s'adapter rapidement aux changements de configuration de la production sans nécessiter de reconfiguration ou de rénovation d'installations chronophages.",
@@ -2920,7 +2920,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Protection de sécurité complète",
           "description": "Conforme à la norme ISO 3691-4, le T300 dispose de plusieurs dispositifs de sécurité, notamment des capteurs LiDAR, des caméras de profondeur, des capteurs anticollision et des boutons d'arrêt d'urgence. Il peut détecter différents obstacles bas ou suspendus et reconnaître les lignes de sécurité jaunes au sol, répondant ainsi aux exigences de gestion de la sécurité des usines.",
@@ -2932,7 +2932,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Largeur de passage exceptionnelle de 60 cm",
           "description": "Le T300 se déplace avec agilité dans les espaces étroits partagés par les humains et les robots",
@@ -2944,7 +2944,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Franchit facilement des seuils de 20 mm et des rainures de 35 mm",
           "description": "Il facilite le transport précis des matériaux entre les lignes de production et répond aux exigences de commande des ascenseurs.",
@@ -2956,7 +2956,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Batterie facilement remplaçable",
           "description": "8 heures de travail continu, 2 heures de recharge rapide\nLe T300 offre une autonomie de 8 heures et permet une recharge rapide de 2 heures. Doté à la fois d'options de recharge automatique et de remplacement de batterie, il assure un service ininterrompu pour répondre aux exigences opérationnelles 24h/24.",
@@ -2969,7 +2969,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Recharge automatique",
           "description": "",
@@ -2982,7 +2982,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Des voyants de fonctionnement haute luminosité indiquent clairement la position du robot",
           "description": "",
@@ -2995,7 +2995,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "La conception des feux de signalisation indique visuellement les intentions de déplacement",
           "description": "",
@@ -3008,7 +3008,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Boutons personnalisables pour une collaboration mieux organisée.",
           "description": "",
@@ -3021,7 +3021,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Alertes sonores pour des rappels efficaces.",
           "description": "",
@@ -3034,7 +3034,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des portiques",
           "description": "Aucune opération complexe d'ouverture du système n'est nécessaire : le robot peut être connecté de façon modulaire au processus de production et utilisé efficacement.",
@@ -3047,7 +3047,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des ascenseurs",
           "description": "",
@@ -3060,7 +3060,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Appel par téléavertisseur",
           "description": "",
@@ -3073,7 +3073,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Gestion avec l'application Pudu Link",
           "description": "",
@@ -3086,7 +3086,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "PUDU T300 Standard",
         "image": "https://cdn.pudutech.com/official-website/pudut300/parameters_robot.png",
         "rows": [
@@ -3141,7 +3141,7 @@
         ]
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "PUDU T300 Lifting",
         "image": "https://cdn.pudutech.com/official-website/pudut300/parameters_PUDUT300Lifting.png",
         "rows": [
@@ -3209,7 +3209,7 @@
     "video": "https://cdn.pudutech.com/pudu_t600_series_en_25f62f37d8.mp4",
     "blocks": [
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU T600 Upright",
           "description": "La version PUDU T600 Upright est un robot de transport robuste conçu pour des applications industrielles, avec une hauteur de levage pouvant atteindre 60 mm (2,36 in). Centré autour d'un châssis mobile robuste, il dispose d'un écran tactile et d'une poignée pour une utilisation conviviale.\nCaractéristiques :\nÉquipé d'un écran intégré, il peut être utilisé directement sans système de contrôle centralisé.\nComprend un interrupteur d'assistance électrique, des boutons d'accès rapide et des feux indicateurs avant pour une utilisation simple et efficace.",
@@ -3221,7 +3221,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Capacité de charge de 600 kg",
           "description": "Avec une capacité de 600 kg, la série T600 est conçue pour le transport de charges lourdes, réduisant fortement la fréquence des livraisons et améliorant l’efficacité par trajet.",
@@ -3233,7 +3233,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Reconnaissance des groupes de racks",
           "description": "Grâce à des systèmes avancés de navigation et de perception, la série T600 identifie intelligemment les emplacements de stockage cibles et exécute de manière autonome les opérations de prise et de dépose. Cela permet des flux de travail entièrement sans opérateur, garantissant une exploitation de l’entrepôt efficace et fiable.",
@@ -3245,7 +3245,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Ordonnancement prioritaire des ascenseurs disponibles",
           "description": "Dans les scénarios multi‑ascenseurs très fréquentés, le système appelle en priorité les ascenseurs inoccupés. L’algorithme de planification intelligent surveille en temps réel l’état des ascenseurs et privilégie ceux disponibles pour éviter la congestion aux heures de pointe et le gaspillage de ressources, améliorant considérablement l’efficacité des livraisons inter‑étages.",
@@ -3257,7 +3257,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Stratégie de trafic intelligente dans les allées étroites",
           "description": "En fonction de la largeur du chemin et des dimensions de charge en temps réel des robots, le système détermine intelligemment s’il faut appliquer un mode de circulation à voie unique ou double. Il ajuste dynamiquement les stratégies d’itinéraire pour maximiser l’utilisation de l’espace et améliorer la coordination multi‑robots dans les environnements étroits.",
@@ -3269,7 +3269,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Stratégie de trafic intelligente dans les allées étroites",
           "description": "",
@@ -3281,7 +3281,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Déploiement flexible",
           "description": "La série T600 peut s’adapter rapidement aux changements de configuration de production sans nécessiter de reconfigurations longues ni de modifications d’infrastructure.",
@@ -3293,7 +3293,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Protocole VDA5050",
           "description": "Compatible avec le protocole de communication standard VDA5050, permettant une planification collaborative avec d’autres robots et systèmes conformes. Aucun développement personnalisé ni intégration d’interface complexe n’est requis, permettant un déploiement rapide d’un réseau logistique unifié, efficace et évolutif.",
@@ -3305,7 +3305,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Déploiement sur site",
           "description": "Le système prend en charge un déploiement sur site afin de créer un environnement d’exploitation entièrement contrôlé et sécurisé.",
@@ -3317,7 +3317,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Projection au sol[1]",
           "description": "Projette un marquage linéaire d’avertissement devant le T600 pour indiquer la zone de déplacement, créant un espace de collaboration homme‑robot sécurisé.",
@@ -3329,7 +3329,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Évitement dynamique des obstacles",
           "description": "Détecte de façon autonome les obstacles bas et les évite avec flexibilité afin d’assurer un fonctionnement sûr.",
@@ -3341,7 +3341,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonction d’évitement des catastrophes",
           "description": "La série PUDU T600 est équipée d’un module dédié à l’évitement des catastrophes, capable de recevoir intelligemment des signaux tels que les alarmes incendie et les séismes, puis d’exécuter automatiquement des plans d’évacuation :\nNavigation autonome vers une zone sûre.\nDécision intelligente d’arrêt et de stationnement dans un endroit sécurisé.",
@@ -3353,7 +3353,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Interrupteur d’assistance à la poignée[2]",
           "description": "Équipé d’un interrupteur d’assistance ergonomique sur la poignée, l’opérateur peut contrôler facilement le T600 en appuyant simplement sur l’interrupteur, même lors de la poussée de charges lourdes.",
@@ -3365,7 +3365,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement continu 24 h/24, 7 j/7",
           "description": "La série T600 offre une autonomie de 12 heures et prend en charge une charge rapide de 2 heures. Avec des options de recharge automatique et de remplacement de batterie, elle assure un service ininterrompu pour répondre aux exigences opérationnelles en continu.",
@@ -3377,7 +3377,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des portiques",
           "description": "",
@@ -3390,7 +3390,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des ascenseurs",
           "description": "",
@@ -3403,7 +3403,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Appel par téléavertisseur",
           "description": "",
@@ -3416,7 +3416,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Gestion avec l'application Pudu Link",
           "description": "",
@@ -3429,7 +3429,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Vue d’ensemble du produit - PUDU T600 Upright",
         "image": "https://cdn.pudutech.com/S13_1_ce64885ae7.png",
         "rows": [
@@ -3492,7 +3492,7 @@
         ]
       },
       {
-        "kind": "Notes",
+        "kind": "notes",
         "notes": [
           "1 : La version Underride ne prend pas en charge la projection au sol.",
           "2 : La version Underride ne prend pas en charge l’interrupteur d’assistance à la poignée."
@@ -3508,7 +3508,7 @@
     "video": "https://cdn.pudutech.com/pudu_t600_series_en_25f62f37d8.mp4",
     "blocks": [
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU T600 Underride",
           "description": "Le PUDU T600 Underride est un robot industriel compact à transport sous la caisse, doté d'une base purement mobile. Avec une hauteur de levage allant jusqu'à 60 mm et un profil ultra-bas, il peut glisser sous les étagères pour soulever et transporter des charges. Sa capacité de rotation sur place permet une manœuvre fluide sans nécessiter de marge de dégagement supplémentaire pour les rotations.\nQu'il s'agisse de fonctionner sous les rayons ou de naviguer dans des allées étroites, le sous-circuit T600 peut ajuster son orientation sur place pour une entrée et une sortie flexibles. Cela minimise les exigences d'espace dans les allées et améliore l'efficacité opérationnelle dans des espaces confinés.\nCaractéristiques clés : conception ultra-basse, rotation sur place, navigation agile dans des allées étroites, fonctionnement fluide sous étagère",
@@ -3520,7 +3520,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Capacité de charge de 600 kg",
           "description": "Avec une capacité de 600 kg, la série T600 est conçue pour le transport de charges lourdes, réduisant fortement la fréquence des livraisons et améliorant l’efficacité par trajet.",
@@ -3532,7 +3532,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Reconnaissance des groupes de racks",
           "description": "Grâce à des systèmes avancés de navigation et de perception, la série T600 identifie intelligemment les emplacements de stockage cibles et exécute de manière autonome les opérations de prise et de dépose. Cela permet des flux de travail entièrement sans opérateur, garantissant une exploitation de l’entrepôt efficace et fiable.",
@@ -3544,7 +3544,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Ordonnancement prioritaire des ascenseurs disponibles",
           "description": "Dans les scénarios multi‑ascenseurs très fréquentés, le système appelle en priorité les ascenseurs inoccupés. L’algorithme de planification intelligent surveille en temps réel l’état des ascenseurs et privilégie ceux disponibles pour éviter la congestion aux heures de pointe et le gaspillage de ressources, améliorant considérablement l’efficacité des livraisons inter‑étages.",
@@ -3556,7 +3556,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Stratégie de trafic intelligente dans les allées étroites",
           "description": "En fonction de la largeur du chemin et des dimensions de charge en temps réel des robots, le système détermine intelligemment s’il faut appliquer un mode de circulation à voie unique ou double. Il ajuste dynamiquement les stratégies d’itinéraire pour maximiser l’utilisation de l’espace et améliorer la coordination multi‑robots dans les environnements étroits.",
@@ -3568,7 +3568,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Stratégie de trafic intelligente dans les allées étroites",
           "description": "",
@@ -3580,7 +3580,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Déploiement flexible",
           "description": "La série T600 peut s’adapter rapidement aux changements de configuration de production sans nécessiter de reconfigurations longues ni de modifications d’infrastructure.",
@@ -3592,7 +3592,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Protocole VDA5050",
           "description": "Compatible avec le protocole de communication standard VDA5050, permettant une planification collaborative avec d’autres robots et systèmes conformes. Aucun développement personnalisé ni intégration d’interface complexe n’est requis, permettant un déploiement rapide d’un réseau logistique unifié, efficace et évolutif.",
@@ -3604,7 +3604,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Déploiement sur site",
           "description": "Le système prend en charge un déploiement sur site afin de créer un environnement d’exploitation entièrement contrôlé et sécurisé.",
@@ -3616,7 +3616,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Évitement dynamique des obstacles",
           "description": "Détecte de façon autonome les obstacles bas et les évite avec flexibilité afin d’assurer un fonctionnement sûr.",
@@ -3628,7 +3628,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonction d’évitement des catastrophes",
           "description": "La série PUDU T600 est équipée d’un module dédié à l’évitement des catastrophes, capable de recevoir intelligemment des signaux tels que les alarmes incendie et les séismes, puis d’exécuter automatiquement des plans d’évacuation :\nNavigation autonome vers une zone sûre.\nDécision intelligente d’arrêt et de stationnement dans un endroit sécurisé.",
@@ -3640,7 +3640,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement continu 24 h/24, 7 j/7",
           "description": "La série T600 offre une autonomie de 12 heures et prend en charge une charge rapide de 2 heures. Avec des options de recharge automatique et de remplacement de batterie, elle assure un service ininterrompu pour répondre aux exigences opérationnelles en continu.",
@@ -3652,7 +3652,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des portiques",
           "description": "",
@@ -3665,7 +3665,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des ascenseurs",
           "description": "",
@@ -3678,7 +3678,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Appel par téléavertisseur",
           "description": "",
@@ -3691,7 +3691,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Gestion avec l'application Pudu Link",
           "description": "",
@@ -3704,7 +3704,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Vue d’ensemble du produit - PUDU T600 Underride",
         "image": "https://cdn.pudutech.com/T600_1bed7544c5.png",
         "rows": [
@@ -3767,7 +3767,7 @@
         ]
       },
       {
-        "kind": "Notes",
+        "kind": "notes",
         "notes": [
           "1 : La version Underride ne prend pas en charge la projection au sol.",
           "2 : La version Underride ne prend pas en charge l’interrupteur d’assistance à la poignée."
@@ -3783,7 +3783,7 @@
     "video": "https://cdn.pudutech.com/final_version_en_d5a38ba7c7.mp4",
     "blocks": [
       {
-        "kind": "Faits saillants",
+        "kind": "highlights",
         "highlights": [
           {
             "title": "Balayage et lavage en un seul passage",
@@ -3812,7 +3812,7 @@
         ]
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Balayage et lavage en un seul passage",
           "description": "Combine le balayage et le récurage intensif en un flux de travail efficace. Grâce au dosage intelligent, à une pression supérieure et à une largeur de travail étendue, couvrez plus de surface en moins de temps.",
@@ -3838,7 +3838,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage des bords extensible",
           "description": "La brosse de lavage peut s'étendre physiquement pour atteindre les murs et les bords des étagères, éliminant ainsi la poussière et la saleté le long des bords, améliorant la couverture et minimisant les retouches manuelles.",
@@ -3850,7 +3850,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Perception 3D améliorée",
           "description": "La série PUDU BG1 intègre une détection 3D et un calcul IA hautes performances pour une reconnaissance précise et un évitement dynamique. Elle assure un mapping et une localisation stables dans des scénarios de grand dégagement, nocturnes et à fortes interférences, maximisant ainsi l'efficacité du nettoyage autonome.",
@@ -3862,7 +3862,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mécanisme adaptatif AI-Native",
           "description": "Dès la détection des déversements humides, il rétracte instantanément les modules de balayage pour éviter la propagation secondaire. Pour les taches tenaces, il augmente automatiquement la pression de la brosse pour un nettoyage impeccable en un seul passage.",
@@ -3875,7 +3875,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Système de dosage automatique AI-Native",
           "description": "Réservoirs de 7 L avec une précision au millilitre. Il adapte automatiquement la concentration du détergent aux conditions du sol, maximisant l'impact du nettoyage tout en minimisant le gaspillage.",
@@ -3888,7 +3888,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage ciblé AI-Native",
           "description": "Propulsée par un champ de vision ultra-large et la vision IA, la série PUDU BG1 détecte et cible les salissures en temps réel. Cette approche « Voir et Nettoyer » transforme les opérations de passives à proactives, garantissant des sols impeccables dans les zones à fort trafic avec des temps de réponse infimes.",
@@ -3901,7 +3901,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Maintenance instantanée et conviviale",
           "description": "La série PUDU BG1 est dotée d'une fixation automatique de la brosse à disque, éliminant le positionnement et le réglage manuels. Associé à une conception ergonomique à encliquetage pour tous les consommables critiques, l'entretien courant peut être effectué en moins d'une minute. Cette approche rationalisée minimise les temps d'arrêt et maximise la disponibilité opérationnelle de la machine.",
@@ -3913,7 +3913,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fonctionnement continu 24h/24 et 7j/7",
           "description": "La station tout-en-un automatise le remplissage, la vidange et la charge, garantissant une disponibilité 24h/24 et 7j/7. En bouclant la boucle entre l'exécution des tâches et la maintenance, le système évite l'accumulation de résidus et les odeurs, permettant un flux de travail transparent et sans intervention.",
@@ -3925,7 +3925,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mode conduite",
           "description": "Déployez la plateforme pour un contrôle manuel instantané. Il accélère le mapping du site et les transitions longue distance, assurant une réponse rapide aux situations imprévues au-delà de l'opération autonome.",
@@ -3938,7 +3938,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Alertes audio-visuelles",
           "description": "Les signaux lumineux et sonores intégrés communiquent les intentions du robot. Il avertit de manière proactive les piétons ou les véhicules pour garantir un droit de passage sûr et une interaction harmonieuse dans les espaces publics très fréquentés.",
@@ -3951,7 +3951,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des portiques",
           "description": "",
@@ -3964,7 +3964,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des ascenseurs",
           "description": "",
@@ -3977,7 +3977,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Appel par téléavertisseur",
           "description": "",
@@ -3990,7 +3990,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU Link",
           "description": "",
@@ -4003,7 +4003,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Brosse disque de lavage",
           "description": "",
@@ -4016,7 +4016,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Lame en caoutchouc",
           "description": "",
@@ -4029,7 +4029,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Tampon de récurage",
           "description": "",
@@ -4042,7 +4042,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Brosse latérale",
           "description": "",
@@ -4055,7 +4055,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Brosse rouleau de balayage",
           "description": "",
@@ -4068,7 +4068,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Bac à déchets",
           "description": "",
@@ -4081,7 +4081,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "PUDU BG1 Pro",
         "image": "https://cdn.pudutech.com/S13_1_bed357081a.png",
         "rows": [
@@ -4152,7 +4152,7 @@
         ]
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "PUDU BG1",
         "image": "https://cdn.pudutech.com/S13_2_79f275001a.png",
         "rows": [
@@ -4223,7 +4223,7 @@
         ]
       },
       {
-        "kind": "Notes",
+        "kind": "notes",
         "notes": [
           "Le modèle présenté sur les visuels du site est le PUDU BG1 Pro. Pour consulter les différences de spécifications et de fonctionnalités entre les modèles de la série PUDU BG1, veuillez vous référer au tableau des spécifications."
         ]
@@ -4239,7 +4239,7 @@
     "video": "https://cdn.pudutech.com/puducc1_en_ec4c1c8f24.mp4",
     "blocks": [
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage polyvalent quatre-en-un",
           "description": "Fonctions de balayage, lavage, aspiration et Récurage réunies. Répondez à tous vos besoins de nettoyage avec une seule machine.",
@@ -4251,7 +4251,7 @@
         }
       },
       {
-        "kind": "Faits saillants",
+        "kind": "highlights",
         "highlights": [
           {
             "title": "Récurage",
@@ -4272,7 +4272,7 @@
         ]
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Puissance d'aspiration super 17000 PA",
           "description": "Aucune tache laissée",
@@ -4284,7 +4284,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Adapté à divers types de sols",
           "description": "Convient aux sols durs et aux moquettes",
@@ -4296,7 +4296,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Poignée de direction extensible pour une utilisation facile",
           "description": "La poignée extensible facilite la création de cartes de nettoyage et la gestion des urgences imprévues",
@@ -4308,7 +4308,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Poignée de direction extensible pour une utilisation facile",
           "description": "",
@@ -4320,7 +4320,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Reprise du nettoyage au point d'arrêt",
           "description": "Si la batterie est faible mais que la tâche n'est pas terminée, le CC1 mémorise la progression et reprend le nettoyage après recharge complète.",
@@ -4332,7 +4332,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle intelligent de la levée",
           "description": "",
@@ -4344,7 +4344,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU SLAM Navigation Solution",
           "description": "Propulsé par le système de positionnement PUDU SLAM, le CC1 prend en charge le VSLAM et laser pour plus d'efficacité dans des environnements complexes.",
@@ -4356,7 +4356,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Ajout et vidange d'eau automatiques",
           "description": "Station d'accueil + station d'eau mobile :\nAucune modification de plomberie requise, prise en charge de la recharge, alimentation et vidange d'eau, ajout de détergent automatiques.",
@@ -4368,7 +4368,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Recharge automatique",
           "description": "Station de charge :\nLe robot retourne automatiquement à la station de charge lorsque la batterie est faible.",
@@ -4380,7 +4380,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage numérique",
           "description": "Recevez des notifications en temps réel concernant la performance du nettoyage, telles que l'heure et la surface de nettoyage.",
@@ -4392,7 +4392,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Numérisation et visualisation des résultats de nettoyage",
           "description": "Synthétise l'état de chaque unité et génère automatiquement un rapport de nettoyage.",
@@ -4404,7 +4404,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "产品配件",
           "description": "激发无限可能",
@@ -4415,7 +4415,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Bureaux",
           "description": "",
@@ -4428,7 +4428,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Éducation",
           "description": "",
@@ -4441,7 +4441,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Vente au détail",
           "description": "",
@@ -4454,7 +4454,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Restauration",
           "description": "",
@@ -4467,7 +4467,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Transports publics",
           "description": "",
@@ -4480,7 +4480,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Soins de Santé",
           "description": "",
@@ -4493,7 +4493,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Fabrication",
           "description": "",
@@ -4506,7 +4506,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Hôtels",
           "description": "",
@@ -4519,7 +4519,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Présentation du produit",
         "image": "https://cdn.pudutech.com/parameters_robot_en_4ad12f66a7.png",
         "rows": [
@@ -4558,7 +4558,7 @@
         ]
       },
       {
-        "kind": "Notes",
+        "kind": "notes",
         "notes": [
           "1. Pour nettoyer les tapis mous, le CC1 doit être fixé à l'assemblage aspirateur de moquette, et l'unité de nettoyage de tapis doit être achetée séparément.",
           "2. ＜2cm bord à bord.",
@@ -4576,7 +4576,7 @@
     "video": "https://cdn.pudutech.com/official-website/product/CC1Pro/S1-4-en.mp4",
     "blocks": [
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU CC1 Pro en action",
           "description": "",
@@ -4588,7 +4588,7 @@
         }
       },
       {
-        "kind": "Faits saillants",
+        "kind": "highlights",
         "highlights": [
           {
             "title": "Récurage localisé piloté par IA",
@@ -4625,7 +4625,7 @@
         ]
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "PUDU VSLAM+",
           "description": "Illimité par l'espace, inégalé en propreté : propulsé par une fusion de VSLAM et de LiDAR, le robot navigue dans des environnements complexes avec une grande précision — aucun code QR requis. Associé au nettoyage spot alimenté par l'IA, il couvre entre 5 000 et 8 000 m², permettant des améliorations intelligentes dans des espaces à grande échelle.",
@@ -4637,7 +4637,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Récurage localisé piloté par IA",
           "description": "1500–3000㎡/h\nTaux de nettoyage\nNettoyage ciblé pour la précision et l'efficacité : Combinant la reconnaissance visuelle IA et la planification dynamique du chemin, le système détecte en temps réel les taches humides courantes — comme les déversements de café, les sauces et les flaques d'eau — lors des inspections et génère instantanément des itinéraires de nettoyage optimaux. Avec un taux de nettoyage de 1 500 à 3 000 m²/h, il offre des temps de réponse plus rapides et une couverture plus efficace.",
@@ -4649,7 +4649,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle de l’intensité de nettoyage par IA",
           "description": "Détection de taches tenaces\nDétecte les taches tenaces et augmente la puissance nettoyante selon les besoins, assurant un nettoyage plus profond et approfondi.\nSurveillance de la propreté des sols\nDétecte les niveaux de propreté et change automatiquement de mode — mode éco pour les zones propres, nettoyage en profondeur pour les zones sales afin d'optimiser la consommation d'énergie et d'eau.\nDétection de type de sol\nAjuste automatiquement les modes de nettoyage en fonction du type de sol — active le balai et aspirateur sur les sols durs et passe à l'aspirateur uniquement sur les moquettes pour un élimination efficace de la poussière et des débris.",
@@ -4661,7 +4661,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Détection des performances de nettoyage en temps réel par IA",
           "description": "Le CC1 Pro est doté de la première caméra IA arrière au monde pour surveiller les performances de nettoyage en temps réel. Il détecte les taches tenaces, déclenche un nouveau nettoyage localisé et génère des cartes thermiques après chaque tache pour visualiser clairement le résultat du nettoyage.",
@@ -4673,7 +4673,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Auto-surveillance des composants par IA",
           "description": "La surveillance en temps réel élimine tout nettoyage inefficace : le système d’IA arrière du CC1 Pro surveille les composants de nettoyage en temps réel, détecte les problèmes liés à l’entretien qui provoquent une contamination secondaire, et déclenche le marquage automatique, le nettoyage de retouche ou l’auto-nettoyage pour une boucle de nettoyage fiable et intelligente.",
@@ -4685,7 +4685,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Sécurité par détection à 360°",
           "description": "La surveillance en temps réel élimine tout nettoyage inefficace : le CC1 Pro dispose d’un système de perception pilotée par IA qui détecte en permanence les obstacles statiques et en mouvement pour un fonctionnement en toute sécurité et une couverture de nettoyage complète. Son modèle de reconnaissance évolue en permanence et offre des types d’obstacles de plus en plus nombreux pour s’adapter à différents environnements.",
@@ -4697,7 +4697,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Nettoyage polyvalent",
           "description": "Solution de nettoyage tout-en-un : balayage, récurage, aspiration et nettoyage à la serpillière",
@@ -4709,7 +4709,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Transformation des données en informations exploitables",
           "description": "Carte des points chauds des déchets\nMet en lumière les zones avec la plus forte accumulation de déchets, permettant une planification précise des opérations de nettoyage.\nCarte thermique des performances de nettoyage\nMarque les taches tenaces qui restent après plusieurs cycles de nettoyage, facilitant ainsi l'inspection manuelle et le nettoyage supplémentaire.\nTableau de bord opérationnel\nVisualise des indicateurs clés — taux d'exécution et d'achèvement des tâches, fréquence de maintenance — et émet des alertes en temps réel pour toute anomalie d'équipement.",
@@ -4728,7 +4728,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Mise à niveau du système de nettoyage",
           "description": "Conforme aux normes IEC 63327\nDurabilité et entretien améliorés\nPuissance de nettoyage améliorée",
@@ -4740,7 +4740,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Gestion avec l'application Pudu Link",
           "description": "Aucune opération complexe d'ouverture du système n'est nécessaire : le robot peut être connecté de façon modulaire au processus de production et utilisé efficacement.",
@@ -4753,7 +4753,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des portiques",
           "description": "",
@@ -4766,7 +4766,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Contrôle des ascenseurs",
           "description": "",
@@ -4779,7 +4779,7 @@
         }
       },
       {
-        "kind": "Fonctionnalité",
+        "kind": "feature",
         "feature": {
           "title": "Série pour poste de travail",
           "description": "Recharge d'eau et drainage automatiques\nPrend en charge automatiquement le remplissage et le drainage d'eau pour une expérience de nettoyage plus efficace et sans effort.\nCharge automatique de l'alimentation\nRetourne automatiquement à la station d'accueil pour la charge, garantissant une durée d'exécution prolongée.\nAuto-nettoyage\nPermet l'autonettoyage de la brosse à rouleaux et de la raclette.",
@@ -4791,7 +4791,7 @@
         }
       },
       {
-        "kind": "Spécifications",
+        "kind": "specifications",
         "title": "Présentation du produit",
         "image": "https://cdn.pudutech.com/official-website/product/CC1Pro/S15.webp",
         "rows": [

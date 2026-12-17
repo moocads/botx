@@ -1,12 +1,13 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
+import type { ProductDetailHref } from "@/lib/product-routes";
 
 type FeaturedProductCardProps = {
   name: string;
   category: string;
   description: string;
-  href: "/book-demo";
+  href: ProductDetailHref;
   locale: Locale;
   linkLabel: string;
   video: string;

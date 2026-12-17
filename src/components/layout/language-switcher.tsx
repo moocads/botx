@@ -3,7 +3,7 @@
 import { Suspense, useTransition } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Check, ChevronDown, Languages } from "lucide-react";
-import { usePathname, useRouter } from "@/i18n/navigation";
+import { getPathname, usePathname, useRouter } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
@@ -22,6 +22,7 @@ const LOCALE_LABELS: Record<Locale, { short: string; full: string }> = {
 
 interface LanguageSwitcherProps {
   className?: string;
+  onNavigate?: () => void;
 }
 
 export function LanguageSwitcher(props: LanguageSwitcherProps) {
@@ -32,7 +33,7 @@ export function LanguageSwitcher(props: LanguageSwitcherProps) {
   );
 }
 
-function LanguageSwitcherInner({ className }: LanguageSwitcherProps) {
+function LanguageSwitcherInner({ className, onNavigate }: LanguageSwitcherProps) {
   const t = useTranslations("Common");
   const locale = useLocale();
   const pathname = usePathname();
@@ -57,9 +58,13 @@ function LanguageSwitcherInner({ className }: LanguageSwitcherProps) {
           <DropdownMenuItem
             key={target}
             disabled={isPending}
-            onClick={() =>
-              startTransition(() => router.replace(pathname, { locale: target }))
-            }
+            render={<a href={getPathname({ href: pathname, locale: target })} hrefLang={target} />}
+            onClick={(event) => {
+              if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+              event.preventDefault();
+              onNavigate?.();
+              startTransition(() => router.replace(pathname, { locale: target }));
+            }}
             className="justify-between px-3 py-2"
           >
             {LOCALE_LABELS[target].full}

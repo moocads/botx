@@ -26,7 +26,8 @@ export const catalogProductSlugs = [
 ] as const;
 
 export type CatalogProductSlug = (typeof catalogProductSlugs)[number];
-export type ProductDetailHref = `/products/${CatalogProductSlug | "gt3" | "gt5" | "gt7" | "et1"}`;
+export const dedicatedProductSlugs = ["gt7", "gt5", "gt3", "et1"] as const;
+export type ProductDetailHref = `/products/${CatalogProductSlug | (typeof dedicatedProductSlugs)[number]}`;
 
 export const bg1ModelImages = {
   bg1: "https://cdn.pudutech.com/nav_product_BG_1_1_940b41c677.png",

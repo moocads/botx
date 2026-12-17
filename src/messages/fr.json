@@ -1,7 +1,7 @@
 {
   "Metadata": {
-    "title": "BotX Robotics | Robots de service commerciaux",
-    "description": "Robots de service commerciaux pour le nettoyage, la livraison, les applications industrielles et l’entretien des espaces extérieurs.",
+    "title": "BOTX Robotics Canada | Robots commerciaux et automatisation",
+    "description": "BOTX fournit des robots de nettoyage et de livraison, des solutions d’automatisation industrielle et des services d’intégration robotique aux entreprises partout au Canada.",
     "gt7Title": "PUDU GT7",
     "gt7Description": "Découvrez la tondeuse robotisée de précision à cylindres PUDU GT7, offerte avec le déploiement et le soutien de BotX Robotics.",
     "gt5Title": "PUDU GT5",
@@ -128,8 +128,8 @@
   },
   "WhyBotx": {
     "label": "Pourquoi BotX",
-    "title": "Une solution robotique complète, de bout en bout.",
-    "description": "Du choix de la plateforme au déploiement et au soutien continu, BotX aide les équipes à adopter l’automatisation en toute confiance.",
+    "title": "Solutions de robotique commerciale et d’automatisation au Canada",
+    "description": "BOTX Robotics, exploitée par {company}, aide les entreprises partout au Canada à intégrer la robotique à leurs activités. Nous offrons des démonstrations, des services de déploiement, de la formation et du soutien technique continu pour le nettoyage commercial, la manutention, la livraison et l’entretien des espaces extérieurs.",
     "cta": "Parlez à notre équipe robotique",
     "services": {
       "selection": {

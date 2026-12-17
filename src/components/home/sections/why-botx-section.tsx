@@ -19,10 +19,12 @@ export async function WhyBotxSection({ locale }: { locale: Locale }) {
       <Reveal direction="left">
         <div className="lg:sticky lg:top-32">
           <p className="mb-3 text-sm font-semibold tracking-widest text-primary uppercase">{t("label")}</p>
-          <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
+          <h1 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
             {t("title")}
-          </h2>
-          <p className="mt-6 max-w-xl text-lg leading-8 text-muted-foreground">{t("description")}</p>
+          </h1>
+          <p className="mt-6 max-w-xl text-lg leading-8 text-muted-foreground">
+            {t("description", { company: siteConfig.legalName })}
+          </p>
           <Link
             href={siteConfig.bookDemoPath}
             locale={locale === routing.defaultLocale ? undefined : locale}
@@ -39,7 +41,7 @@ export async function WhyBotxSection({ locale }: { locale: Locale }) {
             <article key={key} className="grid grid-cols-[2rem_1fr] gap-6 border-b py-8">
               <Icon aria-hidden="true" className="size-7 text-primary" strokeWidth={1.6} />
               <div>
-                <h3 className="text-xl font-semibold">{t(`services.${key}.title`)}</h3>
+                <h2 className="text-xl font-semibold">{t(`services.${key}.title`)}</h2>
                 <p className="mt-3 leading-7 text-muted-foreground">
                   {t(`services.${key}.description`)}
                 </p>
