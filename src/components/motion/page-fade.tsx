@@ -11,7 +11,7 @@ export function PageFade({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (reduceMotion || !scope.current) return;
     const animation = animate(scope.current, { opacity: [0, 1] }, PAGE_FADE);
-    return () => animation.complete();
+    return () => animation.stop();
   }, [animate, reduceMotion, scope]);
 
   return <div ref={scope} className="flex flex-1 flex-col">{children}</div>;

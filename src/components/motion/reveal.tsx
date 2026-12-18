@@ -30,7 +30,7 @@ export function Reveal({ direction = "up", delay = 0, children, ...props }: Reve
       { opacity: [0, 1], x: [x, 0], y: [y, 0] },
       { duration: SCROLL_REVEAL.duration, ease: EASE_OUT, delay },
     );
-    return () => animation.complete();
+    return () => animation.stop();
   }, [animate, delay, direction, isInView, reduceMotion, scope]);
 
   return <motion.div {...props} ref={scope}>{children}</motion.div>;
