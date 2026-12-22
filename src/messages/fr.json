@@ -38,28 +38,15 @@
     "pauseCarousel": "Mettre le carrousel en pause",
     "slidePosition": "{current} sur {total}",
     "showSlide": "Afficher {title}",
+    "viewProducts": "Voir les produits",
+    "requestQuote": "Demander un devis",
     "slides": {
-      "et1": {
-        "title": "Série ET1",
-        "description": "Robot autolaveuse compact AI-native",
-        "primaryLabel": "Découvrir le robot ET1",
-        "secondaryLabel": "Demander un devis",
-        "imageAlt": "Robots de nettoyage commercial de la série ET1"
-      },
-      "mp2000": {
-        "title": "PUDU MP 2000",
-        "description": "Robot mobile autonome",
-        "primaryLabel": "Découvrir le MP 2000",
-        "secondaryLabel": "Demander un devis",
-        "imageAlt": "Robots mobiles autonomes PUDU MP 2000"
-      },
-      "gt": {
-        "title": "PUDU GT SERIES",
-        "description": "Tondeuses robotisées commerciales",
-        "primaryLabel": "Découvrir la série GT",
-        "secondaryLabel": "Demander un devis",
-        "imageAlt": "Tondeuses robotisées commerciales PUDU GT Series"
-      }
+      "cleaning": "Robots de nettoyage des sols pour professionnels",
+      "sweeping": "Robots de balayage et d’aspiration pour professionnels",
+      "humanoid": "Robots humanoïdes, quadrupèdes et manipulateurs mobiles",
+      "mowers": "Tondeuses robotisées",
+      "delivery": "Robots pour l’hôtellerie et la livraison intérieure",
+      "transport": "Robots de transport industriel"
     }
   },
   "Categories": {
@@ -365,6 +352,16 @@
       "label": "Produits",
       "title": "Des robots faits pour le vrai travail.",
       "description": "Découvrez des plateformes robotiques éprouvées pour le nettoyage commercial, la livraison industrielle et l’entretien des espaces extérieurs."
+    },
+    "categoryTabs": {
+      "label": "Catégories de produits",
+      "all": "Tous les produits",
+      "floorCleaning": "Nettoyage des sols",
+      "sweeping": "Balayage et aspiration",
+      "humanoid": "Humanoïdes, quadrupèdes et manipulation",
+      "mowers": "Tondeuses robotisées",
+      "delivery": "Hôtellerie et livraison intérieure",
+      "industrial": "Transport industriel"
     },
     "viewProduct": "Voir le produit",
     "contactForPrice": "Veuillez nous contacter",

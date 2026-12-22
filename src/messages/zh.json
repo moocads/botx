@@ -38,28 +38,15 @@
     "pauseCarousel": "暂停轮播",
     "slidePosition": "第 {current} 张，共 {total} 张",
     "showSlide": "显示 {title}",
+    "viewProducts": "查看产品",
+    "requestQuote": "索取报价",
     "slides": {
-      "et1": {
-        "title": "ET1 系列",
-        "description": "AI 原生紧凑型洗地机器人",
-        "primaryLabel": "探索 ET1 机器人",
-        "secondaryLabel": "索取报价",
-        "imageAlt": "ET1 系列商用清洁机器人"
-      },
-      "mp2000": {
-        "title": "PUDU MP 2000",
-        "description": "自主移动机器人",
-        "primaryLabel": "探索 MP 2000",
-        "secondaryLabel": "索取报价",
-        "imageAlt": "PUDU MP 2000 自主移动机器人"
-      },
-      "gt": {
-        "title": "PUDU GT 系列",
-        "description": "商用机器人割草机",
-        "primaryLabel": "探索 GT 系列",
-        "secondaryLabel": "索取报价",
-        "imageAlt": "PUDU GT 系列商用机器人割草机"
-      }
+      "cleaning": "商用地面清洁机器人",
+      "sweeping": "商用扫地与吸尘机器人",
+      "humanoid": "人形、四足与移动操作机器人",
+      "mowers": "割草机器人",
+      "delivery": "酒店服务与室内配送机器人",
+      "transport": "工业搬运机器人"
     }
   },
   "Categories": {
@@ -365,6 +352,16 @@
       "label": "产品",
       "title": "为实际工作而生的机器人。",
       "description": "探索适用于商用清洁、工业配送与场地养护的成熟机器人平台。"
+    },
+    "categoryTabs": {
+      "label": "产品分类",
+      "all": "全部产品",
+      "floorCleaning": "地面清洁",
+      "sweeping": "扫地与吸尘",
+      "humanoid": "人形、四足与移动操作",
+      "mowers": "机器人割草机",
+      "delivery": "酒店与室内配送",
+      "industrial": "工业搬运"
     },
     "viewProduct": "查看产品",
     "contactForPrice": "请联系我们",

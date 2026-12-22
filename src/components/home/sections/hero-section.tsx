@@ -1,44 +1,52 @@
 import { getTranslations } from "next-intl/server";
 import { HeroCarousel, type HeroSlide } from "@/components/home/hero-carousel";
 
-const SLIDE_KEYS = ["et1", "mp2000", "gt"] as const;
-
-const SLIDE_CONFIG = {
-  et1: {
-    id: "et1-series",
-    primaryHref: "/products/et1",
-    image: "/images/home-slider/pudu-et-series.jpg",
-    mobileImage: "/images/home-slider/pudu-et-series-mobile.jpg",
+const SLIDE_CONFIG = [
+  {
+    id: "cleaning",
+    image: "/images/home-slider/commercial-floor-cleaning.jpg",
+    models: "CC1, CC1 Pro, CC1 Disc, BG1, BG1 Pro, ET1",
   },
-  mp2000: {
-    id: "mp2000",
-    primaryHref: "/products/mp2000",
-    image: "/images/home-slider/pudu-mp2000.jpg",
-    mobileImage: "/images/home-slider/pudu-mp2000-mobile.jpg",
+  {
+    id: "sweeping",
+    image: "/images/home-slider/commercial-sweeping-vacuuming-robot.jpg",
+    models: "MT1, MT1 Vac, MT1 Max",
   },
-  gt: {
-    id: "gt-series",
-    primaryHref: "/products",
-    image: "/images/home-slider/pudu-gt-series.jpg",
-    mobileImage: "/images/home-slider/pudu-gt-series-mobile.jpg",
+  {
+    id: "humanoid",
+    image: "/images/home-slider/humanoid-quadruped.jpg",
+    models: "D9, D7, D5, D5-W, FlashBot Arm",
   },
-} as const;
+  {
+    id: "mowers",
+    image: "/images/home-slider/lawn-mowers.jpg",
+    models: "GT7, GT5, GT3, TOMO S",
+  },
+  {
+    id: "delivery",
+    image: "/images/home-slider/hospitality-indoor-delivery.jpg",
+    models: "BellaBot Pro, PuduBot 2, FlashBot, KettyBot",
+  },
+  {
+    id: "transport",
+    image: "/images/home-slider/industrial-transport-robot.jpg",
+    models: "T150, T300, T600, T600 Underride, MP2000",
+  },
+] as const;
 
 export async function HeroSection({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: "HomeHero" });
-  const slides: HeroSlide[] = SLIDE_KEYS.map((key) => ({
-    ...SLIDE_CONFIG[key],
-    title: t(`slides.${key}.title`),
-    description: t(`slides.${key}.description`),
-    primaryLabel: t(`slides.${key}.primaryLabel`),
-    secondaryLabel: t(`slides.${key}.secondaryLabel`),
-    imageAlt: t(`slides.${key}.imageAlt`),
+  const slides: HeroSlide[] = SLIDE_CONFIG.map((slide) => ({
+    ...slide,
+    title: t(`slides.${slide.id}`),
   }));
 
   return (
     <HeroCarousel
       slides={slides}
       labels={{
+        viewProducts: t("viewProducts"),
+        requestQuote: t("requestQuote"),
         ariaLabel: t("ariaLabel"),
         chooseSlide: t("chooseSlide"),
         previousSlide: t("previousSlide"),

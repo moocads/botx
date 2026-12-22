@@ -1,6 +1,6 @@
 "use client";
 
-import { getImageProps } from "next/image";
+import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, CirclePause, Play } from "lucide-react";
 import { Link } from "@/i18n/navigation";
@@ -8,21 +8,17 @@ import { siteConfig } from "@/lib/site-config";
 import { cn } from "@/lib/utils";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Container } from "@/components/layout/container";
-import type { ProductDetailHref } from "@/lib/product-routes";
 
 export type HeroSlide = {
   id: string;
   title: string;
-  description: string;
-  primaryLabel: string;
-  primaryHref: ProductDetailHref | "/products";
-  secondaryLabel: string;
   image: string;
-  mobileImage: string;
-  imageAlt: string;
+  models: string;
 };
 
 type CarouselLabels = {
+  viewProducts: string;
+  requestQuote: string;
   ariaLabel: string;
   chooseSlide: string;
   previousSlide: string;
@@ -65,7 +61,7 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
 
   return (
     <section
-      className="relative min-h-[calc(80dvh-5rem)] overflow-hidden text-white"
+      className="relative grid overflow-hidden bg-black text-white lg:min-h-[calc(80dvh-5rem)]"
       aria-roledescription="carousel"
       aria-label={labels.ariaLabel}
       onFocus={() => setIsInteracting(true)}
@@ -81,59 +77,49 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
     >
       {slides.map((slide, index) => {
         const isActive = index === activeIndex;
-        const desktopImage = getImageProps({
-          alt: slide.imageAlt,
-          height: 1800,
-          sizes: "100vw",
-          src: slide.image,
-          width: 4000,
-        }).props.srcSet;
-        const mobileImage = getImageProps({
-          alt: slide.imageAlt,
-          height: 2000,
-          sizes: "100vw",
-          src: slide.mobileImage,
-          width: 1200,
-        }).props;
-
         return (
           <article
             key={slide.id}
             aria-hidden={!isActive}
+            inert={!isActive}
             aria-label={labels.slidePositions[index]}
             aria-roledescription="slide"
             className={cn(
-              "absolute inset-0 grid items-center transition-opacity duration-700 ease-out",
+              "relative col-start-1 row-start-1 flex flex-col transition-opacity duration-700 ease-out lg:justify-center",
               isActive ? "z-10 opacity-100" : "pointer-events-none opacity-0",
             )}
           >
-            <picture className="absolute inset-0">
-              <source media="(min-width: 640px)" srcSet={desktopImage} />
-              <img
-                {...mobileImage}
-                alt={slide.imageAlt}
+            <div className="relative order-last mx-auto mt-auto aspect-[10/9] w-full max-w-[30rem] lg:absolute lg:inset-0 lg:aspect-auto lg:max-w-none">
+              <Image
+                src={slide.image}
+                alt=""
+                width={4000}
+                height={1800}
+                sizes="(min-width: 1024px) 100vw, (min-width: 480px) 960px, 200vw"
+                loading={index === 0 ? "eager" : "lazy"}
                 fetchPriority={index === 0 ? "high" : undefined}
-                className="size-full object-cover object-center"
+                className="absolute inset-0 size-full object-cover object-right"
               />
-            </picture>
-     
-            <Container className="absolute inset-x-0 top-1/3 z-10 -translate-y-1/2 sm:relative sm:inset-x-auto sm:top-auto sm:translate-y-0 sm:pb-16 sm:pt-12">
-              <div className="mx-auto max-w-2xl text-center sm:mx-0 sm:text-left">
-                <h2 className="text-4xl font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
+              <div className="absolute inset-0 bg-linear-to-b from-black via-transparent via-20% to-black/40 lg:bg-linear-to-r lg:from-black/75 lg:via-black/15 lg:via-45% lg:to-transparent" />
+            </div>
+
+            <Container className="relative z-10 pb-4 pt-8 lg:pb-16 lg:pt-12">
+              <div className="mx-auto max-w-xl text-center lg:mx-0 lg:w-1/2 lg:text-left">
+                <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl xl:text-5xl">
                   {slide.title}
                 </h2>
-                <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-white/80 sm:mx-0 sm:text-xl">
-                  {slide.description}
+                <p className="mt-4 text-base leading-relaxed text-white/80 lg:mt-6 lg:text-xl">
+                  {slide.models}
                 </p>
-                <div className="mt-8 flex flex-wrap justify-center gap-3 sm:justify-start">
-                  <Link href={slide.primaryHref} className={buttonVariants({ size: "lg" })}>
-                    {slide.primaryLabel}
+                <div className="mt-6 flex flex-wrap justify-center gap-3 lg:mt-8 lg:justify-start">
+                  <Link href="/products" className={buttonVariants({ size: "lg" })}>
+                    {labels.viewProducts}
                   </Link>
                   <Link
                     href={siteConfig.bookDemoPath}
                     className={buttonVariants({ variant: "light", size: "lg" })}
                   >
-                    {slide.secondaryLabel}
+                    {labels.requestQuote}
                   </Link>
                 </div>
               </div>
@@ -142,8 +128,8 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
         );
       })}
 
-      <Container className="absolute inset-x-0 bottom-6 z-20 flex items-center justify-between">
-        <div className="flex items-center gap-2" role="tablist" aria-label={labels.chooseSlide}>
+      <Container className="z-20 flex items-center justify-between gap-2 py-4 lg:absolute lg:inset-x-0 lg:bottom-6 lg:py-0">
+        <div className="flex items-center gap-1 sm:gap-2" role="tablist" aria-label={labels.chooseSlide}>
           {slides.map((slide, index) => (
             <button
               key={slide.id}
@@ -152,11 +138,13 @@ export function HeroCarousel({ slides, labels }: { slides: HeroSlide[]; labels: 
               aria-label={labels.showSlides[index]}
               aria-selected={index === activeIndex}
               onClick={() => goTo(index)}
-              className={cn(
-                "h-1 rounded-full bg-white/40 transition-all duration-300",
-                index === activeIndex ? "w-12 bg-white" : "w-8",
-              )}
-            />
+              className="grid h-8 place-items-center"
+            >
+              <span className={cn(
+                "h-1 rounded-full transition-all duration-300",
+                index === activeIndex ? "w-6 bg-white sm:w-12" : "w-4 bg-white/40 sm:w-8",
+              )} />
+            </button>
           ))}
         </div>
         <div className="flex items-center gap-2">

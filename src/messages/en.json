@@ -38,28 +38,15 @@
     "pauseCarousel": "Pause carousel",
     "slidePosition": "{current} of {total}",
     "showSlide": "Show {title}",
+    "viewProducts": "Explore Products",
+    "requestQuote": "Request a Quote",
     "slides": {
-      "et1": {
-        "title": "ET1-Series",
-        "description": "AI-Native Compact Scrubber-Dryer Robot",
-        "primaryLabel": "Explore ET1 Robot",
-        "secondaryLabel": "Request a Quote",
-        "imageAlt": "ET1-Series commercial cleaning robots"
-      },
-      "mp2000": {
-        "title": "PUDU MP 2000",
-        "description": "Autonomous Mobile Robot",
-        "primaryLabel": "Explore MP 2000",
-        "secondaryLabel": "Request a Quote",
-        "imageAlt": "PUDU MP 2000 autonomous mobile robots"
-      },
-      "gt": {
-        "title": "PUDU GT SERIES",
-        "description": "Commercial Robotic Mowers",
-        "primaryLabel": "Explore GT Series",
-        "secondaryLabel": "Request a Quote",
-        "imageAlt": "PUDU GT Series commercial robotic mowers"
-      }
+      "cleaning": "Commercial Floor-Cleaning Robots",
+      "sweeping": "Commercial Sweeping & Vacuuming Robots",
+      "humanoid": "Humanoid, Quadruped & Mobile Manipulation Robots",
+      "mowers": "Robotic Lawn Mowers",
+      "delivery": "Hospitality & Indoor Delivery Robots",
+      "transport": "Industrial Transport Robots"
     }
   },
   "Categories": {
@@ -365,6 +352,16 @@
       "label": "Products",
       "title": "Robots built for real work.",
       "description": "Explore proven robotic platforms for commercial cleaning, industrial delivery, and groundskeeping."
+    },
+    "categoryTabs": {
+      "label": "Product categories",
+      "all": "All Products",
+      "floorCleaning": "Floor Cleaning",
+      "sweeping": "Sweeping & Vacuuming",
+      "humanoid": "Humanoid, Quadruped & Manipulation",
+      "mowers": "Robotic Mowers",
+      "delivery": "Hospitality & Indoor Delivery",
+      "industrial": "Industrial Transport"
     },
     "viewProduct": "View Product",
     "contactForPrice": "Please contact",
